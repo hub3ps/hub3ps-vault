@@ -1,6 +1,6 @@
 ---
 tipo: agencia
-atualizado: 2026-11-09
+atualizado: 2026-11-29
 ---
 # Stack
 
@@ -30,6 +30,13 @@ atualizado: 2026-11-09
 
 - No celular: Obsidian Sync, opcional
 - O Claude na nuvem e as rotinas leem o vault pelo GitHub
+
+## Ferramentas avaliadas
+O que foi analisado e ficou de fora, com o motivo e quando rever. Uma nota por ferramenta em `01-agencia/ferramentas-avaliadas/`.
+
+| Ferramenta | Decisão | Nota |
+|---|---|---|
+| OpenBot | Não adotar agora (29/11/2026): licença não comercial, assinatura do Claude fora do uso previsto pela Anthropic e acesso total ao Mac | [[01-agencia/ferramentas-avaliadas/openbot\|openbot]] |
 
 ## Plugins do Obsidian
 - **Obsidian Git**: commit, pull e push automáticos
