@@ -81,7 +81,7 @@ Nunca guarde senha aqui. As variáveis ficam no EasyPanel.
 | Plano por fases | `docs/PLANO-IMPLEMENTACAO.md` |
 | Decisões (ADRs) | `docs/decisions/` |
 | Briefing original de julho | [[04-clientes/apex/fontes/2026-07-27-briefing\|fontes/2026-07-27-briefing]] (migrado do `agencia_marketing` em 27/11/2026) |
-| FAQ de 47 itens (`base_conhecimento_studio_apex.xlsx`) | Drive, pasta 15. Apex Wellness Club (TODO: subir) |
+| FAQ de 47 itens (`base_conhecimento_studio_apex.xlsx`) | O xlsx segue em `agencia_marketing/clients/apex/source/`. No Drive há uma cópia em planilha Google, `base_conhecimento_studio_apex` (de 12/11/2025), fora da pasta 15 |
 
 ## Links
 - Tarefas: [[04-clientes/apex/tarefas.base|quadro de tarefas]]

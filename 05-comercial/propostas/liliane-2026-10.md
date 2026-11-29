@@ -28,4 +28,4 @@ YouTube, Instagram, canal e comunidade no WhatsApp. Fora das duas opções, orç
 
 ## Arquivos
 - Fonte editável: `liliane-2026-10.html`, nesta pasta. O PDF sai dela com o Chrome em modo headless (`--print-to-pdf`)
-- PDF enviado: no `~/Downloads` como `proposta-automacao-gabinete.pdf`. Vai para o Drive, em `2. AGÊNCIA DE TRÁFEGO/2 CLIENTES INATIVOS/` (TODO: subir)
+- PDF enviado: Drive, em `2. AGÊNCIA DE TRÁFEGO/2 CLIENTES INATIVOS/12. Liliane Fontenele/proposta-automacao-gabinete.pdf` (subido em 29/11/2026)
