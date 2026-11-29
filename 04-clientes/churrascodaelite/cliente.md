@@ -23,7 +23,7 @@ autor: claude
 ---
 # Churrasco da Elite
 
-> **Estado atual:** Fechamento cumprido em 13/11: meta de 12 vendas na Black Friday a 67 € (preço fixado em 16/11, baixado para 49,90 € em 26/11), sem contrato, mês de novembro pago. Escopo ampliado com tracking e criativos. Em 13/11, LP refeita do zero na Vercel e primeiras campanhas na CA02 (EUR), com a lista de espera. Em 16/11: LP aprovada pelo Lucas, cartão dele cadastrado na CA01 e grupo novo da Black criado. A lista de espera vai para esse grupo no WhatsApp, em teste nesta semana; se não for bem, a venda vai direto pela LP (Guilherme). Painel na semana de 16/11. Em 12/02/2027, rediscutir setup e 10%.
+> **Estado atual:** Fechamento cumprido em 13/11: meta de 12 vendas na Black Friday a 67 € (preço fixado em 16/11, baixado para 49,90 € em 26/11), sem contrato, mês de novembro pago. Escopo ampliado com tracking e criativos. Em 13/11, LP refeita do zero na Vercel e primeiras campanhas na CA02 (EUR), com a lista de espera. Em 16/11: LP aprovada pelo Lucas, cartão dele cadastrado na CA01 e grupo novo da Black criado. A lista de espera vai para esse grupo no WhatsApp, em teste nesta semana; se não for bem, a venda vai direto pela LP (Guilherme). Painel na semana de 16/11. Carrinho aberto da Black desde 27/11, sem venda até 27/11, 17h51. Desde 29/11 no ar a campanha `Vendas | Quente | Black Week`, só para os seguidores, 10 € por dia e sem data de fim; o Guilherme pausa à mão ([[campanhas/vendas-quente-black-week|ficha]]). Em 12/02/2027, rediscutir setup e 10%.
 
 ## Quem é
 - **Negócio:** eventos e catering de churrasco brasileiro em Portugal (Lisboa, Porto e Algarve), com loja em churrascodaelite.pt. O Lucas está em Portugal há 10 anos (03/11, call de diagnóstico).

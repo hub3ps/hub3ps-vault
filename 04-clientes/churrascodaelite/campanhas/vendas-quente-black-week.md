@@ -3,8 +3,8 @@ tipo: campanha
 cliente: churrascodaelite
 nome-campanha: Vendas | Quente | Black Week
 plataforma: meta
-id-campanha: "120250867134260559"
-status: criada pausada pela API (29/11), anúncios em análise; falta ativar a campanha e os conjuntos
+id-campanha: "120250866939150559"
+status: no ar desde 29/11 (publicada pelo Guilherme no Ads Manager)
 inicio: 2026-11-29
 verba-diaria: 10
 evento-otimizacao: InitiateCheckout (Pixel 333549951080063)
@@ -16,21 +16,34 @@ autor: claude
 
 Carrinho aberto da Black Week, só para quem segue o @churrasco_da_elite. Pedida pelo Guilherme em 29/11 ("urgente"), com os últimos vídeos do Lucas no grupo (27/11). Montada pelo Claude pelo MCP em rascunho, na CA01 `1295259920836612`.
 
-## Estrutura (no Ads Manager, pausada, 29/11)
-| Conjunto | ID do conjunto | Anúncio | ID do anúncio | Criativo | Vídeo | Capa |
-|---|---|---|---|---|---|---|
-| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-14` | `120250867134400559` | `VL-14 \| Vídeo \| Abriu as vagas longo` | `120250867136600559` | `1673512310841215` | `1155223757374160` | `bbddac992e6209aeee265e26cc6acd65` |
-| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-15` | `120250867135000559` | `VL-15 \| Vídeo \| Abriu as vagas curto` | `120250867137950559` | `1616757146889047` | `1472905521652133` | `979df00f71c7546abfb9b2e016ca0aa8` |
+## No ar (API, 29/11)
+O Guilherme corrigiu o rascunho no Ads Manager e publicou em 29/11, por volta das 14h UTC. Campanha `120250866939150559`, `ACTIVE`.
 
-**Por que a API e não o rascunho do MCP:** a primeira versão (`120250866939150559`) foi montada em rascunho pelo MCP. O rascunho guardava o público `Seguidores IG` e o Advantage+ público desligado, mas o Ads Manager mostrava "Advantage+ ativado" e "Públicos personalizados" vazio, e o `Seguidores IG` nem aparece na lista de públicos da tela de edição. Publicar pela tela sairia sem o público. Abrir o campo na tela também religou a expansão de público (`custom_audience = 1`) no rascunho. Por isso, em 29/11, campanha e conjuntos foram criados pausados direto pela Marketing API (token da BM), e conferidos na leitura: só `Seguidores IG`, `advantage_audience = 0`, expansão `0`, sem catálogo, sem data de fim. Os anúncios não saem pelo token da BM (erro 200/3858756, sem acesso à Página) e foram criados pelo MCP com os mesmos criativos, publicados dentro dos conjuntos pausados: em análise (`IN_PROCESS`) às 10h50 de 29/11.
+| Conjunto | ID do conjunto | Anúncio | ID do anúncio | Criativo | Vídeo |
+|---|---|---|---|---|---|
+| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-14` | `120250866941170559` | `VL-14 \| Vídeo \| Abriu as vagas longo` | `120250867402900559` | `1701731241524062` | `1155223757374160` |
+| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-15` | `120250866942600559` | `VL-15 \| Vídeo \| Abriu as vagas curto` | `120250866948450559` | `1152512174455649` | `1472905521652133` |
+
+Na leitura, os anúncios estavam em análise (`IN_PROCESS` e `PENDING_REVIEW`).
+
+### Revisão do Claude na API (29/11)
+- **Certo:** só o público `Seguidores IG`, Portugal, 18 a 65, Advantage+ público desligado (`advantage_audience = 0`). Vendas, otimizando pelo `InitiateCheckout` do Pixel `333549951080063`, 5 € por dia em cada conjunto, sem data de fim, sem catálogo. Os 5 textos, títulos e descrições são os da copy abaixo. Link `https://curso.churrascodaelite.pt/black` (sem a barra final, abre igual e carrega fotos e script), link de exibição `churrascodaelite.pt`. Comentários relevantes ligado
+- **Fora da regra de montagem:**
+  - **Expansão do público ligada nos dois conjuntos** (`targeting_relaxation_types.custom_audience = 1`; no VL-15 também `targeting_optimization: expansion_all`). Entrega além dos seguidores, contra o item 6 da regra e o pedido de rodar só para seguidores
+  - **UTM do VL-14 errada:** `utm_content=vl-15`. Na Hotmart, as vendas dos dois anúncios vão aparecer como `vl-15`. Corrigir exige criativo novo, e o anúncio volta para análise
+  - **"image_animation" ligado nos dois** (sem efeito em vídeo, como na campanha da lista) e `pac_relaxation` ligado no VL-14
+- **Mudou à mão, sem problema:** botão "Saiba mais" (`LEARN_MORE`), no lugar de "Comprar agora". Capas trocadas (`f9743c0a…` e `f55e00c7…`)
+
+### Campanha duplicada, pausada
+`120250867134260559`, com o mesmo nome, foi criada pelo Claude pela Marketing API em 29/11, quando o rascunho aparecia sem o público no Ads Manager do perfil do Gustavo. Conjuntos `120250867134400559` e `120250867135000559` e anúncios `120250867136600559` e `120250867137950559`, tudo pausado, com expansão desligada e UTM certa. Não roda. Arquivar ou excluir, com o OK do Guilherme
 
 ## Configuração
 - **Objetivo:** Vendas (`OUTCOME_SALES`), conversão no site, otimizando pelo `InitiateCheckout` do Pixel `333549951080063` (o clique no botão da página de vendas). A `Purchase` não chega a este Pixel (é o da Hotmart), e não há compra para otimizar
-- **Catálogo:** nenhum. No rascunho do MCP o catálogo do Shopify (`597402544929215`) entrou sozinho; a campanha criada pela API não tem
+- **Catálogo:** nenhum. O MCP vinculou sozinho o catálogo do Shopify (`597402544929215`) ao criar a campanha, e o Claude removeu antes de publicar
 - **Orçamento:** por conjunto (ABO), 5 € por dia em cada, 10 € no total (Guilherme). **Sem data de fim:** o Guilherme pausa à mão
 - **Público:** só `Seguidores IG` (`120250644113480559`, 18,9 a 22,2 mil), Portugal (mora ou esteve há pouco), 18 a 65. Advantage+ público desligado e expansão desligada (`custom_audience = 0`)
 - **Posicionamentos:** Advantage+. **Atribuição:** 7 dias clique e 1 visualização
-- **Botão:** Comprar agora (`SHOP_NOW`). URL `https://curso.churrascodaelite.pt/black/`, link de exibição `churrascodaelite.pt`
+- **Botão:** Saiba mais (`LEARN_MORE`, escolha do Guilherme ao publicar; o Claude tinha montado com Comprar agora). URL `https://curso.churrascodaelite.pt/black`, link de exibição `churrascodaelite.pt`
 - **UTM:** `utm_source=meta&utm_medium=paid&utm_campaign=vendas-quente-black-week&utm_content=vl-14` (ou `vl-15`) `&utm_term=seguidores-ig`. A página passa a `utm_source` como `src` e a `utm_content` como `sck` para a Hotmart
 - **Aprimoramentos:** todos desligados, só Comentários relevantes (`inline_comment`) ligado. Destaques e links de site e extensões de produto desligados no pedido. **Conferir a tela "Configuração do criativo" no Ads Manager antes de publicar** (regra de montagem, item 3)
 - **Declaração de IA:** não marcada. Os vídeos são gravações reais do Lucas
@@ -57,4 +70,4 @@ Carrinho aberto da Black Week, só para quem segue o @churrasco_da_elite. Pedida
 
 Sem preço, sem data (a campanha não tem fim marcado) e sem "renda extra".
 
-Ads Manager: [campanha](https://adsmanager.facebook.com/adsmanager/manage/adsets?act=1295259920836612&selected_campaign_ids=120250867134260559)
+Ads Manager: [campanha](https://adsmanager.facebook.com/adsmanager/manage/adsets?act=1295259920836612&selected_campaign_ids=120250866939150559)
