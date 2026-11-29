@@ -295,3 +295,10 @@ Formato:
 
 ## 27/11 · Vendas da Black na Hotmart
 - **O que:** a pedido do Guilherme, conferi a conta da Hotmart do Lucas (Chrome, perfil do Gustavo, já logada como Lucas Oliveira) às 17h51. Zero transações de 28/10 a 27/11, com todos os status marcados (aprovada, completa, aguardando pagamento, iniciada, cancelada etc.), e zero em recuperação de vendas
+
+## 29/11 · Campanha de carrinho aberto, só seguidores
+- **O que:** a pedido do Guilherme ("urgente"), campanha `Vendas | Quente | Black Week` (`120250866939150559`) montada em rascunho pelo MCP na CA01, com os dois vídeos curtos do Lucas de 27/11 (VL-14 e VL-15), um conjunto por vídeo, só o público `Seguidores IG`. Ficha em [[campanhas/vendas-quente-black-week]]
+- **Decisões (Guilherme, 29/11):** 10 € por dia (5 € por conjunto), sem data de fim, ele pausa à mão. Otimiza pelo `InitiateCheckout` da página de vendas
+- **Fora:** o VL-16 (`IMG_2915`, 70 s), gravado para o grupo, com preço, "hoje é sexta" e a promessa de um encontro presencial em fevereiro
+- **Correção:** 30/11/2026 é segunda-feira, não domingo. A mensagem do grupo de 27/11 dizia "domingo, 30 de novembro", e o Lucas diz "até domingo" no vídeo. A página conta até 30/11 às 24h
+- **Próximo passo:** Guilherme confere a "Configuração do criativo" no Ads Manager e publica (ou dá o OK para o Claude publicar)
