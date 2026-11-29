@@ -3,8 +3,8 @@ tipo: campanha
 cliente: churrascodaelite
 nome-campanha: Vendas | Quente | Black Week
 plataforma: meta
-id-campanha: "120250866939150559"
-status: rascunho no Ads Manager (29/11), à espera da revisão e publicação do Guilherme
+id-campanha: "120250867134260559"
+status: criada pausada pela API (29/11), anúncios em análise; falta ativar a campanha e os conjuntos
 inicio: 2026-11-29
 verba-diaria: 10
 evento-otimizacao: InitiateCheckout (Pixel 333549951080063)
@@ -16,15 +16,17 @@ autor: claude
 
 Carrinho aberto da Black Week, só para quem segue o @churrasco_da_elite. Pedida pelo Guilherme em 29/11 ("urgente"), com os últimos vídeos do Lucas no grupo (27/11). Montada pelo Claude pelo MCP em rascunho, na CA01 `1295259920836612`.
 
-## Estrutura (rascunho, 29/11)
+## Estrutura (no Ads Manager, pausada, 29/11)
 | Conjunto | ID do conjunto | Anúncio | ID do anúncio | Criativo | Vídeo | Capa |
 |---|---|---|---|---|---|---|
-| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-14` | `120250866941170559` | `VL-14 \| Vídeo \| Abriu as vagas longo` | `120250866948370559` | `1673512310841215` | `1155223757374160` | `bbddac992e6209aeee265e26cc6acd65` |
-| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-15` | `120250866942600559` | `VL-15 \| Vídeo \| Abriu as vagas curto` | `120250866948450559` | `1616757146889047` | `1472905521652133` | `979df00f71c7546abfb9b2e016ca0aa8` |
+| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-14` | `120250867134400559` | `VL-14 \| Vídeo \| Abriu as vagas longo` | `120250867136600559` | `1673512310841215` | `1155223757374160` | `bbddac992e6209aeee265e26cc6acd65` |
+| `Seguidores IG \| Portugal \| InitiateCheckout \| VL-15` | `120250867135000559` | `VL-15 \| Vídeo \| Abriu as vagas curto` | `120250867137950559` | `1616757146889047` | `1472905521652133` | `979df00f71c7546abfb9b2e016ca0aa8` |
+
+**Por que a API e não o rascunho do MCP:** a primeira versão (`120250866939150559`) foi montada em rascunho pelo MCP. O rascunho guardava o público `Seguidores IG` e o Advantage+ público desligado, mas o Ads Manager mostrava "Advantage+ ativado" e "Públicos personalizados" vazio, e o `Seguidores IG` nem aparece na lista de públicos da tela de edição. Publicar pela tela sairia sem o público. Abrir o campo na tela também religou a expansão de público (`custom_audience = 1`) no rascunho. Por isso, em 29/11, campanha e conjuntos foram criados pausados direto pela Marketing API (token da BM), e conferidos na leitura: só `Seguidores IG`, `advantage_audience = 0`, expansão `0`, sem catálogo, sem data de fim. Os anúncios não saem pelo token da BM (erro 200/3858756, sem acesso à Página) e foram criados pelo MCP com os mesmos criativos, publicados dentro dos conjuntos pausados: em análise (`IN_PROCESS`) às 10h50 de 29/11.
 
 ## Configuração
 - **Objetivo:** Vendas (`OUTCOME_SALES`), conversão no site, otimizando pelo `InitiateCheckout` do Pixel `333549951080063` (o clique no botão da página de vendas). A `Purchase` não chega a este Pixel (é o da Hotmart), e não há compra para otimizar
-- **Catálogo:** o MCP vinculou sozinho o catálogo do Shopify (`597402544929215`) à campanha. Removido pelo Claude (`promoted_object` vazio) e conferido no rascunho
+- **Catálogo:** nenhum. No rascunho do MCP o catálogo do Shopify (`597402544929215`) entrou sozinho; a campanha criada pela API não tem
 - **Orçamento:** por conjunto (ABO), 5 € por dia em cada, 10 € no total (Guilherme). **Sem data de fim:** o Guilherme pausa à mão
 - **Público:** só `Seguidores IG` (`120250644113480559`, 18,9 a 22,2 mil), Portugal (mora ou esteve há pouco), 18 a 65. Advantage+ público desligado e expansão desligada (`custom_audience = 0`)
 - **Posicionamentos:** Advantage+. **Atribuição:** 7 dias clique e 1 visualização
@@ -55,4 +57,4 @@ Carrinho aberto da Black Week, só para quem segue o @churrasco_da_elite. Pedida
 
 Sem preço, sem data (a campanha não tem fim marcado) e sem "renda extra".
 
-Ads Manager: [rascunho](https://www.facebook.com/adsmanager/manage/campaigns/edit?act=1295259920836612&selected_campaign_ids=120250866939150559)
+Ads Manager: [campanha](https://adsmanager.facebook.com/adsmanager/manage/adsets?act=1295259920836612&selected_campaign_ids=120250867134260559)

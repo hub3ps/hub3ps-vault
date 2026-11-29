@@ -302,3 +302,4 @@ Formato:
 - **Fora:** o VL-16 (`IMG_2915`, 70 s), gravado para o grupo, com preço, "hoje é sexta" e a promessa de um encontro presencial em fevereiro
 - **Correção:** 30/11/2026 é segunda-feira, não domingo. A mensagem do grupo de 27/11 dizia "domingo, 30 de novembro", e o Lucas diz "até domingo" no vídeo. A página conta até 30/11 às 24h
 - **Próximo passo:** Guilherme confere a "Configuração do criativo" no Ads Manager e publica (ou dá o OK para o Claude publicar)
+- **Correção (29/11, Guilherme):** o rascunho aparecia no Ads Manager sem o público de seguidores e com o Advantage+ ativado. A campanha foi refeita pausada pela Marketing API (`120250867134260559`), com público e Advantage+ conferidos na leitura, e os anúncios estão em análise. O rascunho antigo (`120250866939150559`) fica para descartar com o OK do Guilherme. Detalhe na ficha
