@@ -6,6 +6,15 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · Grupo de 27 a 29/11, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 27/11, 09h15, a 29/11, 15h08
+- **Resultado em:** `fontes/2026-11-30-whatsapp-grupo.md`
+- **Arquivo da lista:** a Julia mandou o CSV em 27/11, 09h25 ("é pra ter 483 contatos"). É o mesmo arquivo que virou o público `Lista de espera Zero to Hero` no conjunto do carrinho, na sessão de 27/11. A Julia sugeriu usar junto a lista dos compradores do curso antigo (09h38), e o Guilherme respondeu que já está criada na conta (09h44)
+- **Público por país:** a Marjorie, em tom de brincadeira, pediu para apagar da lista quem for da Índia, Marrocos e Paquistão (09h28). Depois, em áudio (09h33), disse que esses leads não convertem e cansam, e que seria bom deixar só EUA, Europa, Canadá, Reino Unido, Austrália e Nova Zelândia. Também levantou o risco de imigrantes nos EUA marcarem o país de origem (09h44). O Guilherme respondeu em áudio (09h41) que os anúncios rodaram só nos EUA, que o público ruim deve vir do orgânico, e que vai ver como bloquear mais e acompanhar todo dia a qualidade dos seguidores novos do tráfego
+- **Vendas (ditas no grupo):** "batemos 5 membros" (Marjorie, 27/11, 17h29), "Mais ummmm" (Julia, 19h00) e "foram 8 compras no total até agora" (Julia, 29/11, 15h08). A expectativa delas era de 5 (Julia, 26/11)
+- **Decisões:** nenhuma nova. O filtro de país do carrinho segue sem decisão registrada
+- **Próximo passo:** o Guilherme decide o filtro de país e começa a leitura diária dos seguidores novos. O carrinho e o preço promocional acabam hoje, 30/11. Invoice em USD amanhã, 01/12
+
 ### 2026-11-27 · IG-17 pausado e IG-16 no ar
 - **O que fiz:** a pedido do Guilherme, pausei pelo MCP o conjunto do IG-17 na [[seguidores-frio-perfil]] e subi o #16, o próximo da fila, num conjunto copiado do IG-12 (US$ 5 por dia). Publiquei pelo MCP e conferi na API: conjunto do IG-16 ativo, anúncio em análise, IG-17 pausado e rascunho vazio.
 - **O que achei:** o IG-17 gastou US$ 9,30 em 26 e 27/11 e trouxe 12 visitas ao perfil e 1 seguidor (US$ 9,30 por seguidor, conta nossa). O IG-12, no mesmo período, gastou US$ 5,70 e trouxe 63 visitas e 2 seguidores (US$ 2,85, conta nossa), bem acima dos US$ 0,71 da vida toda. O IG-20 segue reprovado.

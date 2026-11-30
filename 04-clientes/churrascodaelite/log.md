@@ -12,6 +12,17 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-11-30 · Grupo de 27 e 28/11, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 27/11, 14h11, a 28/11, 12h34. Os três vídeos de 27/11 são os VL-14 a VL-16, já tratados na [[campanhas/vendas-quente-black-week|ficha da campanha]]
+- **Resultado em:** `fontes/2026-11-30-whatsapp-grupo.md`
+- **Grupo VIP:** o Lucas mandou um vídeo no grupo (27/11, 14h12) e disse "Já soltei o link" às 17h17, com a mensagem pronta do Guilherme. Saiu depois do meio-dia combinado
+- **Vídeos de vagas abertas:** chegaram três (VL-14 a VL-16). O Lucas disse que fez "os outros" para o anúncio, um com uns 20 segundos (15h08). O Guilherme: "quanto mais curto, melhor"
+- **Escassez:** o Guilherme pediu, em áudio (27/11, 17h39), 2 ou 3 vídeos no grupo em 28/11 (manhã, tarde e noite) falando de poucas vagas e carrinho fechando, mais story com link na bio. O Lucas achou tarde para postar às 23h dele (19h47). Em 28/11, 12h34, mandou um vídeo no grupo "pra aquecer"
+- **Público:** o Lucas mandou print de um interessado que quer o preço da Black, mas só recebe no 5º dia útil (28/11, 12h23). Para ele, a galera é assalariada e só tem dinheiro no começo do mês, "mais tá dando efeito". Disse que ia tentar fechar com esse interessado até 29/11. O Guilherme: mapear isso para ajustar o funil e deixar no perpétuo
+- **Vendas:** nenhum número de venda dito no grupo no período
+- **Decisões:** nenhuma nova
+- **Próximo passo:** a Black acaba hoje, 30/11. Fechamento e relatório ao Lucas em 01/12, com o que o grupo mostrou sobre o dia do pagamento
+
 ### 2026-11-27 · Grupo de 25 a 27/11, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 25/11, 11h39, a 27/11, 08h13. Os três vídeos de 25/11 são os VL-11 a VL-13, já tratados em [[entregas/2026-11-26-videos-do-lucas]]
 - **Resultado em:** `fontes/2026-11-27-whatsapp-grupo.md`
