@@ -1,6 +1,6 @@
 ---
 tipo: processo
-atualizado: 2026-11-27
+atualizado: 2026-11-30
 autor: claude
 origem: agencia_marketing/docs/processos/nova-campanha.md (migrado em 27/11/2026)
 ---
@@ -66,3 +66,10 @@ Modelo pronto: [[04-clientes/juria/campanhas/juria-leads-br-2708]].
   deste repo para quando destravar.
 - **App Meta em modo de desenvolvimento** faz a API recusar criação de anúncio
   em alguns conjuntos. Mesmo contorno: montar à mão.
+
+## Armadilhas conhecidas (conta 655460083083584, 30/11/2026)
+
+- **`ads_create_ad` do MCP cria rascunho** quando a conta está em modo rascunho: o anúncio fica no Ads Manager até alguém publicar, e o criativo usado nele não serve mais para a API. Caminho que funcionou: criativo pelo MCP (`ads_create_creative`) e anúncio pela Marketing API com o token da BM, usando um criativo que nunca passou pelo `ads_create_ad`
+- **Upload de vídeo pelo MCP bloqueado** ("gradually rolled out"): subir pela Marketing API, em `act_<id>/advideos`
+- **Conjunto na União Europeia** pede anunciante e pagador (`dsa_beneficiary` e `dsa_payor`)
+

@@ -11,7 +11,7 @@ autor: claude
 ---
 # Hub3Ps (cliente 0)
 
-> **Estado atual:** o [[04-clientes/hub3ps/site-guimiguel|guimiguel.site]] é o site de captação (decisão de 27/11) e foi revisado e publicado em 30/11, com planilha de leads, UTM e Pixel testados. A campanha de captação no Meta espera o Guilherme definir conta, verba, público, oferta e criativos.
+> **Estado atual:** o [[04-clientes/hub3ps/site-guimiguel|guimiguel.site]] é o site de captação, revisado e publicado em 30/11. A [[04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes|campanha de captação]] foi criada pausada em 30/11, com Brasil e Portugal, e espera o Guilherme ajustar o público e ativar. Falta o site em pt-PT.
 
 A agência roda os próprios playbooks.
 
