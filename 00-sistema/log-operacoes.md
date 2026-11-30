@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-11-30 · hub3ps · Funil do formulário do guimiguel.site: abas Funil e Resumo na planilha, eventos AbriuFormulario e RespondeuPergunta no Pixel, modo ?teste; Apps Script republicado pelo Guilherme, site publicado e testado em produção com a campanha no ar · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-11-30 · hub3ps · Fonte do guimiguel.site movida de `~/Desktop/site-guimiguelmkt` (sem Git) para `agencia_marketing/clients/hub3ps/site-guimiguel/`, commit `d6a8834` e push na main; caminhos antigos corrigidos no vault · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-11-30 · hub3ps · Campanha de captação ativada pelo Guilherme (11h42) e conferida na API: Brasil e Portugal, 22 a 55, CAP-01 e CAP-05 ativos, CAP-02 a 04 arquivados, rascunho duplicado descartado; ficha e tarefas atualizadas, leitura marcada para 03/12 · `04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes.md`
 - 2026-11-30 · hub3ps · guimiguel.site em pt-BR e pt-PT, com seletor de bandeiras no topo e idioma automático pelo navegador; publicado e conferido no ar · `04-clientes/hub3ps/site-guimiguel.md`
