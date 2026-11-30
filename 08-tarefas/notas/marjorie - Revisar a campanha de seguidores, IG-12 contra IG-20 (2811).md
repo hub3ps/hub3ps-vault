@@ -21,3 +21,5 @@ Pedido do Guilherme em 25/11: lembrar dele em 3 dias para revisar a [[seguidores
 27/11: o IG-17 foi pausado (US$ 9,30 e 1 seguidor em dois dias) e o #16 (`DVKEn2njVkr`) entrou no lugar, publicado pelo MCP e em análise. Na revisão, comparar o IG-12 com o IG-16. O IG-12 caiu para US$ 2,85 por seguidor em 26 e 27/11 (2 seguidores), conta nossa. O próximo da fila agora é o #15 (3 novidades do DentalCAD 3.3), cuja legenda começa em português, com o convite do CIOSP: conferir o idioma antes de subir.
 
 30/11: revisão feita, sem mudança. O IG-16 foi aprovado. De 27 a 30/11, IG-16 a US$ 5,23 e IG-12 a US$ 7,97 por seguidor (conta nossa). A conversão de visita em seguidor caiu nos dois desde 25/11, quando as vendas abriram. Segue em [[marjorie - Reler a campanha de seguidores em 0312, com o perfil fora do modo de venda]].
+
+30/11: correção. O Guilherme não pediu a revisão do IG-20 à Meta, preferiu não arriscar, e o IG-20 ficou de lado.

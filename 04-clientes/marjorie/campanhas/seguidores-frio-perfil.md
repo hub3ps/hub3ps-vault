@@ -35,7 +35,7 @@ Conferida na API em 09/11/2026.
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-12` | `120250969998310554` | `IG-12 \| Reels \| Setup em casa` | `120250969998320554` | ativo desde 12/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-14` | `120251042926820554` | `IG-14 \| Reels \| Modo sobrevivência` | `120251042926830554` | pausado em 19/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-24` | `120251098026000554` | `IG-24 \| Reels \| Candy Coating` | `120251098025990554` | pausado em 25/11 |
-| `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-20` | `120251186839450554` | `IG-20 \| Reels \| Calculadora` | `120251186840330554` | reprovado pela Meta, revisão pedida pelo Guilherme em 26/11 |
+| `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-20` | `120251186839450554` | `IG-20 \| Reels \| Calculadora` | `120251186840330554` | reprovado pela Meta em 26/11, sem pedido de revisão, pausado pelo Guilherme em 27/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-17` | `120251196326530554` | `IG-17 \| Reels \| Ferramentas escondidas` | `120251196329060554` | pausado em 27/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-16` | `120251222317360554` | `IG-16 \| Reels \| Estratificação de cerâmica` | `120251222321970554` | ativo desde 27/11, aprovado |
 
@@ -43,7 +43,6 @@ Conferida na API em 09/11/2026.
 | ID | Anúncio | Desde |
 |---|---|---|
 | IG-12 | `IG-12 \| Reels \| Setup em casa` | 12/11/2026 |
-| IG-20 | `IG-20 \| Reels \| Calculadora` | 25/11/2026, reprovado, em revisão |
 | IG-16 | `IG-16 \| Reels \| Estratificação de cerâmica` | 27/11/2026 |
 
 Regra (Guilherme, 25/11): na captação de seguidores não entra vídeo que explica o curso ou a comunidade. Por isso o #27 e o #31 ficam fora desta campanha.
@@ -103,3 +102,4 @@ Rodada 5, de 19 a 23/11/2026, com o dia 23 ainda aberto. Valores da API em 23/11
 - 2026-11-26 · IG-17 publicado pelo MCP, com o ok do Guilherme · conferido na API: conjunto ativo, US$ 5 por dia, `PROFILE_AND_PAGE_ENGAGEMENT` para o perfil, e anúncio em análise (criativo `1145636471661626`, post do #17, botão "Ver perfil do Instagram", sem aprimoramentos). Com o IG-20 reprovado, entregam o IG-12 e, depois da análise, o IG-17
 - 2026-11-27 · IG-17 pausado pelo MCP e IG-16 publicado pelo MCP, a pedido do Guilherme · o IG-17 gastou US$ 9,30 em dois dias e trouxe 12 visitas ao perfil e 1 seguidor (US$ 9,30 por seguidor, conta nossa), contra US$ 5,70, 63 visitas e 2 seguidores do IG-12 no mesmo período. Entra o #16 ("Por que uma CAD designer remota estudou estratificação de cerâmica", `DVKEn2njVkr`, mídia `18074830334528749`). Conjunto `120251222317360554` copiado do IG-12, com a mesma configuração e US$ 5 por dia. Anúncio `120251222321970554` (criativo `1096437650109988`) com o post orgânico, botão "Ver perfil do Instagram" e link do perfil, montado igual ao IG-17. Conferido na API: conjunto do IG-16 ativo, anúncio em análise, conjunto do IG-17 pausado e rascunho vazio. Com o IG-20 reprovado, entregam o IG-12 e, depois da análise, o IG-16. A campanha segue a US$ 10 por dia
 - 2026-11-30 · leitura de 27 a 30/11, sem mudança · o IG-16 foi aprovado e entrega. No período, o IG-16 gastou US$ 15,68 e trouxe 42 visitas e 3 seguidores (US$ 5,23 por seguidor), e o IG-12 gastou US$ 15,93 e trouxe 195 visitas e 2 seguidores (US$ 7,97). No IG-12, dia a dia: de 18 a 24/11, 210 visitas e 41 seguidores com US$ 35,19 (20% das visitas viravam seguidor, US$ 0,86 cada); de 25 a 30/11, 290 visitas e 7 seguidores com US$ 25,82 (2%, US$ 3,69 cada). CPM e frequência estáveis (US$ 11 e 1,0). Contas nossas. A queda começa em 25/11, quando as vendas abriram, e pega os dois anúncios, então a hipótese é o perfil em modo de venda, não o criativo. O campo de seguidores da API também pode subcontar; falta conferir com o crescimento real do perfil
+- 2026-11-30 · IG-20 deixado de lado · correção: o Guilherme não mandou o IG-20 para a revisão da Meta, para não arriscar a conta, e o post sai do rodízio. O registro de 26/11 dizia que a revisão tinha sido pedida. O conjunto `120251186839450554` foi pausado pelo Guilherme em 27/11 (`PAUSED` na API, atualizado às 04h28 do Pacífico)

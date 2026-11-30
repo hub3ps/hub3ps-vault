@@ -13,6 +13,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **Carrinho:** US$ 35,57, 286 visualizações da página e 7 cliques no checkout até 30/11 (parcial). O conjunto acaba em 01/12, 00h00 do Pacífico, três horas depois do fim do preço promocional (23h59 de Nova York)
 - **Grupo (30/11):** 11 compras até 10h41 (Julia). Se chegar a 14, são 3% dos 470 leads, faltam 3 (Julia, 11h15). O preço da Black acaba às 23h59 de Nova York e depois volta o normal (Julia, 10h40)
 - **Tarefas:** fechei três vencidas e já resolvidas (Pixel na LP, LP publicada e Ad 1 da lista de espera) e a revisão de 28/11. Abri a releitura de seguidores em 03/12
+- **IG-20:** correção do registro de 26/11. O Guilherme não pediu revisão à Meta, preferiu não arriscar, e deixou o IG-20 de lado (30/11). O conjunto já estava pausado pelo Guilherme desde 27/11, conferido na API
 - **Decisões:** o carrinho termina no horário atual, 01/12, 00h00 do Pacífico, sem antecipar para 23h59 de Nova York (Guilherme). Seguidores sem troca de criativo até a releitura de 03/12
 - **Próximo passo:** Invoice em USD amanhã, 01/12. Depois do carrinho, o combinado em 26/11 é dezembro para captação e janeiro para venda
 
