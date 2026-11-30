@@ -6,6 +6,13 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · Abordagens no WhatsApp para os leads do teste
+- **Pedido (Guilherme, 30/11):** a Isadora pediu mensagens para chamar no WhatsApp quem acaba o cadastro, em dois cenários, quem importou e quem não importou, para testar ao longo de dezembro. A Mobiletec decidiu implementar o contato logo depois do cadastro (reunião de 24/11, decisões ainda não registradas aqui).
+- **O que fiz:** duas abordagens por cenário, cada uma com a primeira mensagem e um lembrete, mais as regras de envio e o que anotar por lead.
+- **Resultado em:** [[04-clientes/juria/whatsapp/abordagens-onboarding]]
+- **O que achei:** só quem salva o WhatsApp, a última tela do cadastro, deixa número. O cenário 1 vai ter poucos leads no mês (3 importaram de 27 escritórios criados de 09 a 23/11), então a leitura vai ser pelas respostas. Três pontos a confirmar com a Isadora: de qual número ela manda, se salvar o WhatsApp já liga a Jú, e o uso de "gerente da conta", que o plano Sob consulta vende como diferencial.
+- **Próximo passo:** o Guilherme revisa e manda para a Isadora.
+
 ### 2026-11-27 · Documentos do repo migrados para o vault
 - **Decisões (Guilherme, 27/11, pela central):** todo texto vai para o vault; o repo guarda só código e o que script lê; binários vão para o Drive pela central. Migrar é mover e deixar ponteiro.
 - **O que fiz:** dos 69 `.md` de `clients/juria/`, 33 foram para o vault (brief, marca, `site/`, `campanhas/`, `copies/`, `criativos/`, `instagram/`, `helena/`, `email/`, `funil/`, relatórios, análises e a revisão de 21/10), 3 foram juntados a notas que já existiam (fichas 1310 e 2810, reunião de 17/09) e 11 foram para `_arquivo/juria/` (plano do site, rascunhos das páginas, tracking antigo, pendências das LPs antigas, pasta vazia de contencioso). Cada um deixou no repo um ponteiro de 2 linhas. Links relativos viraram wikilink ou caminho do repo. Atualizei a tabela "Onde está cada documento" desta nota, os processos que citavam os caminhos antigos (`nova-campanha`, `post-instagram-juria`, `video-juria`, `publicar-lp-juria`), as notas da Mobiletec, o `CLAUDE.md` e a memória.
