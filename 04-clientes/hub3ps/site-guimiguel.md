@@ -37,6 +37,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 ## Prova social no site
 - Bandeiras do Brasil, EUA, Portugal e Nova Zelândia, "clientes em 4 países" (pedido do Guilherme em 27/11)
 - "Tech Provider da Meta, com a API oficial do WhatsApp": o app da Hub3Ps foi aprovado em 17/11/2026 ([[08-tarefas/notas/apex - App da Hub3Ps aprovado pela Meta como Tech Provider|tarefa]]). **Não chamar de "parceiro da Meta"**: é outro programa da Meta
+- Símbolo da Meta, em azul, ao lado da frase do Tech Provider no topo (pedido do Guilherme em 30/11, que consultou as regras de marca da Meta)
 - "+R$ 15 milhões investidos": confirmado pelo Guilherme em 27/11
 - Depoimentos e cases: TODO, só reais e com autorização
 
