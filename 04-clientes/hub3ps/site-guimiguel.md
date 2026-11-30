@@ -23,7 +23,7 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **UTM e `fbclid`:** guardados na sessão e gravados na planilha (desde 30/11)
 
 ## Idiomas (desde 30/11)
-- **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Ordem: escolha salva no seletor > navegador em pt-PT ou fuso de Portugal > pt-BR
+- **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Abre no idioma do aparelho (pedido do Guilherme em 30/11): vale a escolha salva no seletor; sem ela, o primeiro português da lista do aparelho (pt-PT ou pt-BR); se o aparelho diz só "pt" ou não está em português, o fuso de Portugal decide; no resto, pt-BR
 - A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
 - Em pt-PT, o formulário mostra faturação e orçamento em euro e aceita telefone com indicativo (+351). A planilha e o WhatsApp recebem os valores em euro
 

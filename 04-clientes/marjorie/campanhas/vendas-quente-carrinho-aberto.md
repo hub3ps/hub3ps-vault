@@ -10,7 +10,7 @@ fim: 2026-11-30
 verba-diaria: 10
 evento-otimizacao: LANDING_PAGE_VIEWS
 lp: https://www.marjoriedentalcad.com/zero-to-hero
-atualizado: 2026-11-27
+atualizado: 2026-11-30
 autor: claude
 ---
 # Vendas | Quente | Carrinho aberto
@@ -75,3 +75,4 @@ Descrição: Launch pricing ends November 30.
 - 2026-11-26 · campanha, conjunto e os 3 anúncios criados pelo MCP em rascunho, a pedido do Guilherme, e validados sem erro · falta o público da lista de espera no conjunto, e depois a publicação
 - 2026-11-26 · conjunto renomeado para só seguidores e campanha publicada pelo MCP, com o ok do Guilherme · verba de US$ 10 por dia, vinda do Gerenciador · conferido na API: conjunto ativo de 27/11 a 30/11, anúncios em análise, rascunho vazio
 - 2026-11-27 · público da lista de espera criado com o arquivo da Julia (483 e-mails, 0 inválidos), e conjunto passou a ter seguidores, lista e compradores do curso antigo, a pedido do Guilherme · publicado pelo MCP, conjunto em nova análise
+- 2026-11-30 · leitura de 27 a 30/11 (30/11 parcial), sem mudança · US$ 35,57 gastos, 286 visualizações da página e 7 `InitiateCheckout` (US$ 5,08 por clique no checkout, conta nossa). Por anúncio: VID-04 US$ 19,64, 157 visualizações e 3 cliques no checkout; VID-03 US$ 9,18, 68 e 0; VID-05 US$ 6,75, 61 e 4. Frequência de 2,3 a 3,1 e CPM perto de US$ 2. Vendas ditas no grupo: 11 até 30/11, 10h41 (Julia), sem separar o que veio do anúncio. O preço promocional acaba às 23h59 de Nova York (Julia, 30/11), e o conjunto termina em 01/12, 00h00 do Pacífico, ou seja, 03h00 de Nova York: três horas a mais com o texto "Launch pricing ends November 30"

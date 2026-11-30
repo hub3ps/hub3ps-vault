@@ -6,6 +6,16 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · Leitura das campanhas e grupo de 30/11
+- **O que fiz:** a pedido do Guilherme ("vamos otimizar as campanhas"), li na API as duas campanhas ativas de 27 a 30/11 e o grupo da manhã de 30/11. Nada mudou nas campanhas: a proposta ficou para o ok dele
+- **Resultado em:** [[2026-11-30-whatsapp-grupo-2]], e a leitura nos históricos da [[seguidores-frio-perfil]] e da [[vendas-quente-carrinho-aberto]]
+- **Seguidores:** o IG-16 foi aprovado e entrega. Os dois anúncios estão caros (IG-16 a US$ 5,23 e IG-12 a US$ 7,97 por seguidor, de 27 a 30/11, conta nossa). No IG-12, as visitas ao perfil subiram e a conversão de visita em seguidor caiu de 20% (18 a 24/11) para 2% (25 a 30/11), com CPM e frequência estáveis. A queda começa no dia em que as vendas abriram e pega os dois anúncios: a hipótese é o perfil em modo de venda, não o criativo
+- **Carrinho:** US$ 35,57, 286 visualizações da página e 7 cliques no checkout até 30/11 (parcial). O conjunto acaba em 01/12, 00h00 do Pacífico, três horas depois do fim do preço promocional (23h59 de Nova York)
+- **Grupo (30/11):** 11 compras até 10h41 (Julia). Se chegar a 14, são 3% dos 470 leads, faltam 3 (Julia, 11h15). O preço da Black acaba às 23h59 de Nova York e depois volta o normal (Julia, 10h40)
+- **Tarefas:** fechei três vencidas e já resolvidas (Pixel na LP, LP publicada e Ad 1 da lista de espera) e a revisão de 28/11. Abri a releitura de seguidores em 03/12
+- **Decisões:** o carrinho termina no horário atual, 01/12, 00h00 do Pacífico, sem antecipar para 23h59 de Nova York (Guilherme). Seguidores sem troca de criativo até a releitura de 03/12
+- **Próximo passo:** Invoice em USD amanhã, 01/12. Depois do carrinho, o combinado em 26/11 é dezembro para captação e janeiro para venda
+
 ### 2026-11-30 · Grupo de 27 a 29/11, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 27/11, 09h15, a 29/11, 15h08
 - **Resultado em:** `fontes/2026-11-30-whatsapp-grupo.md`
