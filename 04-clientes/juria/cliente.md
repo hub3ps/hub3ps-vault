@@ -140,7 +140,7 @@ Desde 27/11/2026 todo texto do JurIA fica aqui no vault; o repo `agencia_marketi
 | Legendas e roteiros do Instagram | `instagram/` aqui no vault (as peças em HTML ficam no repo, em `clients/juria/creatives/instagram/`) |
 | Persona e roteiros da Helena | `helena/` aqui no vault |
 | Estratégia da régua de e-mails | [[04-clientes/juria/email/estrategia-trial-7-dias]] |
-| Abordagens no WhatsApp para os leads do teste | [[04-clientes/juria/whatsapp/abordagens-onboarding]] |
+| Abordagens no WhatsApp para os leads do teste | [[04-clientes/juria/whatsapp/abordagens-onboarding]] (cópia publicada em `juria.hub3ps.com/atendimento/whatsapp`) |
 | Definições do funil | [[04-clientes/juria/funil/definicoes]] |
 | Relatórios, análises e revisões | `relatorios/`, `analises/` e `fontes/` aqui no vault |
 | Reuniões | `reunioes/` aqui no vault |

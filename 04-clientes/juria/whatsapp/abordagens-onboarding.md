@@ -8,10 +8,10 @@ autor: claude
 
 Pedido da Isadora, trazido pelo Guilherme em 30/11/2026. A Mobiletec decidiu chamar no WhatsApp quem acaba o cadastro, oferecendo ajuda com a configuração e se colocando à disposição para dúvidas. O teste corre ao longo de dezembro, em dois cenários: quem importou os processos e quem não importou.
 
-**Estado:** rascunho, aguardando o OK do Guilherme antes de ir para a Isadora.
+**Estado:** aprovado pelo Guilherme em 30/11, com as correções abaixo.
 
 ## Como usar
-- **Quem recebe:** quem salvou o WhatsApp, que é a última tela do cadastro. Quem parou antes não deixou número e segue só no e-mail.
+- **Quem recebe:** quem salvou o WhatsApp, que é a última tela do cadastro. A tela diz "É por ele que nosso time de suporte ajuda você a usar o JurIA, quando precisar", então o lead espera esse contato. Quem parou antes não deixou número e segue só no e-mail.
 - **Qual cenário:** no painel, escritório com 1 processo ou mais é o cenário 1. Sem processo, cenário 2.
 - **Quando:** no mesmo dia do cadastro, em horário comercial. Cadastro à noite ou no fim de semana recebe na manhã do próximo dia útil.
 - **Qual abordagem:** dentro de cada cenário, alternar A e B por ordem de chegada. O primeiro lead recebe A, o seguinte B, e assim por diante.
@@ -42,7 +42,7 @@ Primeira mensagem:
 
 Lembrete, 24 horas depois:
 
-> [nome], uma dica para o teste: a Jú, a assistente do JurIA no WhatsApp, responde "como está meu dia?" com a pauta, os prazos e as intimações. Qualquer dúvida, me chama aqui.
+> [nome], uma dica para o teste: ative a Jú, a assistente do JurIA no WhatsApp. Leva 1 minuto, e depois é só perguntar "como está meu dia?" que ela responde com a pauta, os prazos e as intimações. Qualquer dúvida, me chama aqui.
 
 ## Cenário 2 · Não importou os processos
 Objetivo: importar, que é o ponto em que o JurIA passa a ter o acervo do escritório. Dos 76 que concluíram o cadastro nos 90 dias até 23/11, 53 passaram pela tela de processos sem importar. Desde 06/10, importaram 6 de 12 cadastros feitos pelo computador e 3 de 157 feitos pelo celular.
@@ -82,9 +82,11 @@ Com o volume atual não dá para testar uma variável de cada vez, então A e B 
 ## Volume esperado
 De 09 a 23/11 foram 27 escritórios criados, e 3 importaram. O cenário 1 vai ter poucos leads no mês, e o cenário 2 a maioria. A leitura vai ser pelas respostas e pelo que as pessoas contam, mais do que por porcentagem.
 
-## A confirmar com a Isadora
-- **De qual número ela manda.** O lead salvou o WhatsApp para a Jú, então a mensagem precisa vir de um número que ele reconheça como do JurIA. Os botões dos e-mails levam a dois números diferentes do número do site, (47) 98817-5142 (pauta de 24/11).
-- **Se salvar o WhatsApp no cadastro já liga a Jú.** O lembrete do 1B depende disso.
-- **"Gerente da conta":** o plano Sob consulta vende "Gerente de conta dedicado". Usar o termo com todo lead do teste pode confundir quem chegar à tela de planos.
+## Decisões do Guilherme (30/11)
+- **O WhatsApp do cadastro é para o time de suporte**, não para a Jú, desde o onboarding ajustado com o Saulo.
+- **A Jú só entra para quem importou**, porque ela trabalha em cima dos processos. Por isso a dica da Jú fica só no cenário 1.
+- **"Gerente da conta" pode ser usado.** O gerente do plano Sob consulta é um contato mais próximo e diferente deste.
+
+**Publicado no hub** em `juria.hub3ps.com/atendimento/whatsapp`, com botão de copiar, e listado em Materiais. A página é cópia deste texto: mudou aqui, atualize lá (`clients/juria/lps/atendimento/whatsapp/index.html` no repo `agencia_marketing`).
 
 Fontes dos números: [[04-clientes/juria/reunioes/2026-11-24-mobiletec|pauta de 24/11]]. Fatos de produto: `clients/juria/comercial/planos-e-creditos.md` e `funcionalidades.md`, no repo.

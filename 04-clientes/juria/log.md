@@ -11,7 +11,9 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **O que fiz:** duas abordagens por cenário, cada uma com a primeira mensagem e um lembrete, mais as regras de envio e o que anotar por lead.
 - **Resultado em:** [[04-clientes/juria/whatsapp/abordagens-onboarding]]
 - **O que achei:** só quem salva o WhatsApp, a última tela do cadastro, deixa número. O cenário 1 vai ter poucos leads no mês (3 importaram de 27 escritórios criados de 09 a 23/11), então a leitura vai ser pelas respostas. Três pontos a confirmar com a Isadora: de qual número ela manda, se salvar o WhatsApp já liga a Jú, e o uso de "gerente da conta", que o plano Sob consulta vende como diferencial.
-- **Próximo passo:** o Guilherme revisa e manda para a Isadora.
+- **Correções do Guilherme (30/11):** o WhatsApp do cadastro é para o time de suporte, não para a Jú (a tela diz "É por ele que nosso time de suporte ajuda você a usar o JurIA"); a Jú só entra para quem importou, então a dica dela fica no cenário 1, e o lembrete do 1B agora pede para ativá-la; "gerente da conta" pode ser usado, porque o gerente do Sob consulta é outro tipo de contato.
+- **Publicado:** página `juria.hub3ps.com/atendimento/whatsapp`, com botão de copiar, listada em Materiais, grupo Atendimento. Commit e29f661 no `agencia_marketing`, com push na `main`.
+- **Próximo passo:** o Guilherme manda o link para a Isadora, e ela começa os envios.
 
 ### 2026-11-27 · Documentos do repo migrados para o vault
 - **Decisões (Guilherme, 27/11, pela central):** todo texto vai para o vault; o repo guarda só código e o que script lê; binários vão para o Drive pela central. Migrar é mover e deixar ponteiro.
