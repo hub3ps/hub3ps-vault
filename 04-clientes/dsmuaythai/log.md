@@ -10,7 +10,8 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).
 - **Resultado em:** [[04-clientes/dsmuaythai/fontes/2026-11-30-gymdesk|2026-11-30-gymdesk]]
 - **Conta consultada:** no mesmo dia, só leitura, pelo login do Gustavo no Chrome. Já existe o plano 3 Day Trial a $29,99 e o pagamento está ativo, mas nenhuma aula está aberta para reserva online, não há automação nem lead, e o site Gymdesk não está publicado. Detalhes na nota.
-- **Próximo passo:** decidir com o David se o trial passa do Calendly para o Gymdesk. Nada mudou na campanha, no Calendly nem no Gymdesk.
+- **Proposta:** [[04-clientes/dsmuaythai/entregas/2026-11-30-proposta-trial-no-gymdesk|proposta de levar o trial para o Gymdesk]], com o que está confirmado e o teste que falta. Faturamento não dá para ler: o login do Gustavo não tem acesso às páginas de cobrança.
+- **Próximo passo:** OK do David para o teste de reserva paga. Nada mudou na campanha, no Calendly nem no Gymdesk.
 
 ### 2026-11-27 · Documentos de texto migrados do repo para o vault
 - **O que fiz:** movi para cá os 10 documentos em texto de `clients/dsmuaythai/` do `agencia_marketing`: briefing, marca, acervo de fotos, histórico da conta Meta até agosto, extração do site, avaliações do Google, análise e estrutura da LP, avaliação do vídeo de depoimentos e o README antigo. Cada um ganhou frontmatter com `origem`, e os links entre eles viraram links do vault. No repo ficou um ponteiro de 2 linhas no lugar de cada um, e o README da pasta passou a descrever só o código.
