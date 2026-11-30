@@ -29,19 +29,19 @@ Na leitura, os anúncios estavam em análise (`IN_PROCESS` e `PENDING_REVIEW`).
 ### Revisão do Claude na API (29/11)
 - **Certo:** só o público `Seguidores IG`, Portugal, 18 a 65, Advantage+ público desligado (`advantage_audience = 0`). Vendas, otimizando pelo `InitiateCheckout` do Pixel `333549951080063`, 5 € por dia em cada conjunto, sem data de fim, sem catálogo. Os 5 textos, títulos e descrições são os da copy abaixo. Link `https://curso.churrascodaelite.pt/black` (sem a barra final, abre igual e carrega fotos e script), link de exibição `churrascodaelite.pt`. Comentários relevantes ligado
 - **Fora da regra de montagem:**
-  - **Expansão do público ligada nos dois conjuntos** (`targeting_relaxation_types.custom_audience = 1`; no VL-15 também `targeting_optimization: expansion_all`). Entrega além dos seguidores, contra o item 6 da regra e o pedido de rodar só para seguidores
+  - **Expansão do público ligada nos dois conjuntos** (`targeting_relaxation_types.custom_audience = 1`; no VL-15 também `targeting_optimization: expansion_all`). Entrega além dos seguidores, contra o item 6 da regra. **Fica ligada por decisão do Guilherme (30/11)**
   - **UTM do VL-14 errada:** `utm_content=vl-15`. Na Hotmart, as vendas dos dois anúncios vão aparecer como `vl-15`. Corrigir exige criativo novo, e o anúncio volta para análise
   - **"image_animation" ligado nos dois** (sem efeito em vídeo, como na campanha da lista) e `pac_relaxation` ligado no VL-14
 - **Mudou à mão, sem problema:** botão "Saiba mais" (`LEARN_MORE`), no lugar de "Comprar agora". Capas trocadas (`f9743c0a…` e `f55e00c7…`)
 
 ### Campanha duplicada, pausada
-`120250867134260559`, com o mesmo nome, foi criada pelo Claude pela Marketing API em 29/11, quando o rascunho aparecia sem o público no Ads Manager do perfil do Gustavo. Conjuntos `120250867134400559` e `120250867135000559` e anúncios `120250867136600559` e `120250867137950559`, tudo pausado, com expansão desligada e UTM certa. Não roda. Arquivar ou excluir, com o OK do Guilherme
+`120250867134260559`, com o mesmo nome, foi criada pelo Claude pela Marketing API em 29/11, quando o rascunho aparecia sem o público no Ads Manager do perfil do Gustavo. Conjuntos `120250867134400559` e `120250867135000559` e anúncios `120250867136600559` e `120250867137950559`, tudo pausado, com expansão desligada e UTM certa. Não roda. Continua lá: arquivar só com o OK do Guilherme
 
 ## Configuração
 - **Objetivo:** Vendas (`OUTCOME_SALES`), conversão no site, otimizando pelo `InitiateCheckout` do Pixel `333549951080063` (o clique no botão da página de vendas). A `Purchase` não chega a este Pixel (é o da Hotmart), e não há compra para otimizar
 - **Catálogo:** nenhum. O MCP vinculou sozinho o catálogo do Shopify (`597402544929215`) ao criar a campanha, e o Claude removeu antes de publicar
 - **Orçamento:** por conjunto (ABO), 5 € por dia em cada, 10 € no total (Guilherme). **Sem data de fim:** o Guilherme pausa à mão
-- **Público:** só `Seguidores IG` (`120250644113480559`, 18,9 a 22,2 mil), Portugal (mora ou esteve há pouco), 18 a 65. Advantage+ público desligado e expansão desligada (`custom_audience = 0`)
+- **Público:** só `Seguidores IG` (`120250644113480559`, 18,9 a 22,2 mil), Portugal (mora ou esteve há pouco), 18 a 65. Advantage+ público desligado. Expansão do público ligada nos dois conjuntos, por decisão do Guilherme em 30/11
 - **Posicionamentos:** Advantage+. **Atribuição:** 7 dias clique e 1 visualização
 - **Botão:** Saiba mais (`LEARN_MORE`, escolha do Guilherme ao publicar; o Claude tinha montado com Comprar agora). URL `https://curso.churrascodaelite.pt/black`, link de exibição `churrascodaelite.pt`
 - **UTM:** `utm_source=meta&utm_medium=paid&utm_campaign=vendas-quente-black-week&utm_content=vl-14` (ou `vl-15`) `&utm_term=seguidores-ig`. A página passa a `utm_source` como `src` e a `utm_content` como `sck` para a Hotmart
