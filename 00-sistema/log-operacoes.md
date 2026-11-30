@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-11-30 · hub3ps · guimiguel.site em pt-BR e pt-PT, com seletor de bandeiras no topo e idioma automático pelo navegador; publicado e conferido no ar · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-11-30 · hub3ps · Campanha `Leads | Frio | Captação de clientes` criada pausada na conta 655460083083584: conjuntos Brasil e Portugal (R$ 50/dia cada), 5 vídeos com 5 opções de texto, CAP-01 ativo por conjunto. Site com telefone de Portugal e valores em euro para quem está em Portugal; logo da Meta no Tech Provider · `04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes.md`
 - 2026-11-30 · hub3ps · Site guimiguel.site revisado para captação e publicado: planilha de leads pelo Apps Script, UTM e fbclid no lead, evento Contact, bandeiras de 4 países e Tech Provider da Meta. Lead de teste em produção conferido na planilha e no Pixel · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-11-30 · marjorie · WhatsApp diário: mensagens de 27 a 29/11 registradas (CSV da lista, já usado em 27/11; Marjorie pede foco em EUA, Europa, Canadá, Reino Unido, Austrália e Nova Zelândia; 8 compras até 29/11, pela Julia); 1 tarefa nova, 1 concluída, 1 atualizada; prints com dados pessoais omitidos · `04-clientes/marjorie/fontes/2026-11-30-whatsapp-grupo.md`

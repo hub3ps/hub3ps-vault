@@ -22,6 +22,11 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **WhatsApp:** o qualificado vê o botão com as respostas na mensagem e uma linha `Ref:` com `utm_campaign · utm_content`. O não qualificado é levado ao Instagram
 - **UTM e `fbclid`:** guardados na sessão e gravados na planilha (desde 30/11)
 
+## Idiomas (desde 30/11)
+- **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Ordem: escolha salva no seletor > navegador em pt-PT ou fuso de Portugal > pt-BR
+- A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
+- Em pt-PT, o formulário mostra faturação e orçamento em euro e aceita telefone com indicativo (+351). A planilha e o WhatsApp recebem os valores em euro
+
 ## Pixel
 `guimiguelmkt` (`1107822155310882`), na BM Hub3Ps (`1646408873143171`). Só navegador, sem CAPI.
 
@@ -43,4 +48,5 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 
 ## Histórico
 - 2026-10-29 · site publicado
+- 2026-11-30 · pt-PT com seletor de idioma, telefone internacional e valores em euro; símbolo da Meta no Tech Provider
 - 2026-11-30 · revisão para captação: planilha, UTM, `Contact`, bandeiras e Tech Provider. Lead de teste em produção chegou na planilha com as UTMs, e o Pixel enviou `Lead` e `Contact`
