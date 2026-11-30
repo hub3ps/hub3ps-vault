@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · Pesquisa do Gymdesk, o sistema novo do David
+- **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).
+- **Resultado em:** [[04-clientes/dsmuaythai/fontes/2026-11-30-gymdesk|2026-11-30-gymdesk]]
+- **Próximo passo:** acesso à conta do David no Gymdesk para testar a cobrança de $29,99 na reserva e o evento no pixel. Nada mudou na campanha nem no Calendly.
+
 ### 2026-11-27 · Documentos de texto migrados do repo para o vault
 - **O que fiz:** movi para cá os 10 documentos em texto de `clients/dsmuaythai/` do `agencia_marketing`: briefing, marca, acervo de fotos, histórico da conta Meta até agosto, extração do site, avaliações do Google, análise e estrutura da LP, avaliação do vídeo de depoimentos e o README antigo. Cada um ganhou frontmatter com `origem`, e os links entre eles viraram links do vault. No repo ficou um ponteiro de 2 linhas no lugar de cada um, e o README da pasta passou a descrever só o código.
 - **Resultado em:** [[04-clientes/dsmuaythai/cliente|cliente]], seção "Onde está cada coisa"

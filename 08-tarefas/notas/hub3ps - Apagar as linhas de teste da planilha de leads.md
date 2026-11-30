@@ -1,6 +1,7 @@
 ---
 title: "Apagar as linhas de teste da planilha de leads"
-status: a-fazer
+status: feito
+completedDate: 2026-11-30
 cliente: hub3ps
 tags:
   - task
