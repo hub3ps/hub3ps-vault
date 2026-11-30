@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · ChatGPT como origem: antes ou depois do site novo
+- **Pergunta (Guilherme, 30/11):** os cadastros vindos do ChatGPT são por causa do site novo?
+- **O que achei:** na exportação de 23/11, 5 cadastros têm origem `chatgpt.com`, e 3 deles são de antes do site novo entrar no ar (commit `1f8cc9f` do `juria-lps`, 12/11 às 15:24): 19/10, 11/11 e 12/11 às 12:45. Este último é o único dos 5 que concluiu o cadastro. Depois do site: 15/11 e 16/11, mais os que a Isadora reportou de 26 a 30/11 (2 cadastros, 1 incompleto e os advogados do Ceará). O ChatGPT já citava o `juria.app.br` com a página antiga. O ritmo parece maior depois de 12/11, mas o volume é pequeno demais para afirmar.
+- **Limite:** o painel guarda só a página de onde a pessoa foi para o cadastro ("Veio de"), que é a home em todos os casos. A página em que o ChatGPT deixou a pessoa só aparece no GA4, como página de destino da sessão com origem `chatgpt.com`. Se forem páginas que só existem no site novo (`/software-juridico`, `/ia-para-advogados`, `/precos`, `blog/`), fica provado que o ChatGPT está lendo o site novo.
+
 ### 2026-11-30 · Reports da Isadora de 19 a 30/11 registrados
 - **O que fiz:** registrei os 6 reports da Isadora no grupo de 19 a 30/11, colados pelo Guilherme, como fonte original, com um resumo por report no topo.
 - **Resultado em:** [[04-clientes/juria/fontes/reports-isadora]]
