@@ -11,7 +11,7 @@ autor: claude
 ---
 # Hub3Ps (cliente 0)
 
-> **Estado atual:** o [[04-clientes/hub3ps/site-guimiguel|guimiguel.site]] é o site de captação, revisado e publicado em 30/11. A [[04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes|campanha de captação]] foi criada pausada em 30/11, com Brasil e Portugal, e espera o Guilherme ajustar o público e ativar. Falta o site em pt-PT.
+> **Estado atual:** o [[04-clientes/hub3ps/site-guimiguel|guimiguel.site]] é o site de captação, em pt-BR e pt-PT desde 30/11. A [[04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes|campanha de captação]] está ativa desde 30/11 às 11h42, em Brasil e Portugal, testando os vídeos CAP-01 e CAP-05. Primeira leitura em 03/12.
 
 A agência roda os próprios playbooks.
 
