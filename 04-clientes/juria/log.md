@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-11-30 · Reports da Isadora de 19 a 30/11 registrados
+- **O que fiz:** registrei os 6 reports da Isadora no grupo de 19 a 30/11, colados pelo Guilherme, como fonte original, com um resumo por report no topo.
+- **Resultado em:** [[04-clientes/juria/fontes/reports-isadora]]
+- **O que achei:** os 3 escritórios que importaram no período vieram direto pelo site (32, 25 e 21 processos, no dia do cadastro), e nenhum da Meta. A mudança no cadastro entrou em 26/11, por volta das 10h: até 30/11, 4 cadastros deixaram o WhatsApp, e outras 4 pessoas pararam na OAB, antes dessa tela. O ChatGPT aparece como origem (2 cadastros e 1 incompleto) e trouxe advogados do Ceará com interesse no Plus. O Solo apareceu como caro para quem quer só peças e publicações. Os e-mails seguem sem nenhuma resposta.
+- **Próximo passo:** a Isadora já está chamando os cadastros com WhatsApp; ler o teste das abordagens em [[04-clientes/juria/whatsapp/abordagens-onboarding]].
+
 ### 2026-11-30 · Abordagens no WhatsApp para os leads do teste
 - **Pedido (Guilherme, 30/11):** a Isadora pediu mensagens para chamar no WhatsApp quem acaba o cadastro, em dois cenários, quem importou e quem não importou, para testar ao longo de dezembro. A Mobiletec decidiu implementar o contato logo depois do cadastro (reunião de 24/11, decisões ainda não registradas aqui).
 - **O que fiz:** duas abordagens por cenário, cada uma com a primeira mensagem e um lembrete, mais as regras de envio e o que anotar por lead.

@@ -6,7 +6,7 @@ autor: claude
 ---
 # Site guimiguel.site
 
-> **Estado atual:** no ar desde 29/10/2026 e revisado para captação em 30/11. Todo lead vai para a planilha, com UTM, e o Pixel dispara `Lead` e `Contact`. Desde 30/11 o formulário também registra o funil (quem abriu, onde parou) nas abas Funil e Resumo. Testado em produção em 30/11.
+> **Estado atual:** no ar desde 29/10/2026 e revisado para captação em 30/11. Todo lead vai para a planilha, com UTM, e o Pixel dispara `Lead` e `Contact`. Desde 30/11 o formulário também registra o funil (quem abriu, onde parou) nas abas Funil, Visitas (uma linha por pessoa) e Resumo. Testado em produção em 30/11.
 
 Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captação de clientes** (decisão do Guilherme em 27/11/2026). O `hub3ps.com` é outro site, fora da Vercel, com fonte em `hub3ps-site`.
 
@@ -25,13 +25,14 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 ## Funil do formulário (desde 30/11)
 Pedido do Guilherme em 30/11: saber quem começou a preencher e onde parou.
 - **Aba Funil:** uma linha por evento, com código da visita, UTMs, idioma, celular ou computador e o botão que abriu o formulário (`hero`, `menu`, a seção, `rodape` ou `link-aplicar`). Eventos: `abriu`, `respondeu` (pergunta nº e resposta), `voltou`, `erro_contato` (campo com erro, sem o valor), `enviou` (qualificado ou não), `whatsapp` e `abandonou` (fechou ou saiu da página, com a pergunta em que parou)
+- **Aba Visitas:** uma linha por pessoa, a mais recente no topo: início, anúncio, conjunto, botão, aparelho, idioma, vezes que abriu, última pergunta respondida (com a resposta), onde parou, se enviou, se é qualificado, se clicou no WhatsApp e o nome, quando virou lead (pedido do Guilherme em 30/11, para não misturar as ações de pessoas diferentes)
 - **Antes do envio a visita é anônima.** Nome e WhatsApp digitados e não enviados não são gravados
-- **Aba Resumo:** visitas únicas por etapa e, por anúncio (`utm_content`), quantas abriram, chegaram ao contato e enviaram. Recalculada pelo script a cada evento, sem fórmula (as fórmulas deram `#ERROR!` na planilha em pt-BR)
+- **Aba Resumo:** visitas únicas por etapa e, por anúncio (`utm_content`), quantas abriram, chegaram ao contato e enviaram. Calculada pelo script, sem fórmula (as fórmulas deram `#ERROR!` na planilha em pt-BR)
 - **Aba Leads:** ganhou as colunas `Teste` e `Visita`; a visita liga o lead às linhas dele no Funil
 - **Pixel:** `AbriuFormulario` e `RespondeuPergunta` (personalizados), para público de quem abriu e não enviou
 - **Modo teste:** `?teste` no link não carrega o Pixel e marca as linhas com `Teste: Sim`, que ficam fora do Resumo. Use sempre que testar com a campanha no ar
 - **Ordem de publicação:** mudança no Apps Script vai **antes** do site, senão o evento novo cai como lead na aba Leads. Copiar o código com `LANG=en_US.UTF-8 pbcopy`, senão os acentos quebram (aconteceu em 30/11)
-- **Limite conhecido:** o script segura uma trava por até 10 s por envio e recalcula o Resumo a cada evento. Com muito tráfego ao mesmo tempo, um envio pode esperar demais e se perder. Se o volume crescer, separar a gravação do recálculo
+- **Gravação primeiro:** o envio grava a linha com uma trava curta (até 30 s de espera) e libera. Visitas e Resumo só são recalculados quando ninguém está gravando; se estiver, o próximo envio recalcula. Para atualizar na mão: menu **Funil > Atualizar Visitas e Resumo** na planilha
 
 ## Idiomas (desde 30/11)
 - **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Abre no idioma do aparelho (pedido do Guilherme em 30/11): vale a escolha salva no seletor; sem ela, o primeiro português da lista do aparelho (pt-PT ou pt-BR); se o aparelho diz só "pt" ou não está em português, o fuso de Portugal decide; no resto, pt-BR
@@ -60,6 +61,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-11-30 · aba Visitas e gravação que não espera o recálculo; menu Funil na planilha; testado em produção com `?teste`
 - 2026-11-30 · funil do formulário na planilha (Funil e Resumo) e no Pixel, modo `?teste`; testado em produção sem Pixel (commit `e732f32`)
 - 2026-11-30 · fonte movida para `agencia_marketing/clients/hub3ps/site-guimiguel/` e versionada (commit `d6a8834`)
 - 2026-10-29 · site publicado
