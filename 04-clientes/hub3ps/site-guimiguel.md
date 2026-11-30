@@ -1,0 +1,45 @@
+---
+tipo: site
+cliente: hub3ps
+atualizado: 2026-11-30
+autor: claude
+---
+# Site guimiguel.site
+
+> **Estado atual:** no ar desde 29/10/2026 e revisado para captação em 30/11. Todo lead vai para a planilha, com UTM, e o Pixel dispara `Lead` e `Contact`. Testado em produção em 30/11.
+
+Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captação de clientes** (decisão do Guilherme em 27/11/2026). O `hub3ps.com` é outro site, fora da Vercel, com fonte em `hub3ps-site`.
+
+## Onde fica
+- **Fonte:** `~/Desktop/site-guimiguelmkt/`, HTML estático, **sem Git**. Configurações em `config.js`
+- **Publicar:** `python3 build.py --deploy`, que gera a `dist/` e publica em produção
+- **Vercel:** projeto `bio-guimiguelmkt` (time hub3psmarketing), em `www.guimiguel.site`, `guimiguel.site` (redireciona) e `bio.hub3ps.com`
+- **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
+
+## Formulário e destino do lead
+- 6 perguntas (serviço, segmento, faturamento, investimento ou volume, quando começar, contato). A regra `qualify(lead)` do `config.js` separa qualificado de não qualificado
+- **Planilha:** todo lead, qualificado ou não, vai para [Leads | guimiguel.site](https://docs.google.com/spreadsheets/d/1Zr94Ohehb4PTlZbJvDJ-fptOlNcOU52TciNznz_Xkik/edit), na pasta da Hub3Ps no Drive, pelo Apps Script `integracoes/google-sheets-leads.gs`, implantado pelo Guilherme em 30/11
+- **WhatsApp:** o qualificado vê o botão com as respostas na mensagem e uma linha `Ref:` com `utm_campaign · utm_content`. O não qualificado é levado ao Instagram
+- **UTM e `fbclid`:** guardados na sessão e gravados na planilha (desde 30/11)
+
+## Pixel
+`guimiguelmkt` (`1107822155310882`), na BM Hub3Ps (`1646408873143171`). Só navegador, sem CAPI.
+
+| Evento | Quando |
+|---|---|
+| `PageView` | ao carregar |
+| `Lead` | formulário enviado por lead qualificado |
+| `LeadNaoQualificado` (personalizado) | formulário enviado por lead não qualificado |
+| `Contact` | clique em "Falar no WhatsApp" (desde 30/11) |
+
+Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/11.
+
+## Prova social no site
+- Bandeiras do Brasil, EUA, Portugal e Nova Zelândia, "clientes em 4 países" (pedido do Guilherme em 27/11)
+- "Tech Provider da Meta, com a API oficial do WhatsApp": o app da Hub3Ps foi aprovado em 17/11/2026 ([[08-tarefas/notas/apex - App da Hub3Ps aprovado pela Meta como Tech Provider|tarefa]]). **Não chamar de "parceiro da Meta"**: é outro programa da Meta
+- "+R$ 15 milhões investidos": confirmado pelo Guilherme em 27/11
+- Depoimentos e cases: TODO, só reais e com autorização
+
+## Histórico
+- 2026-10-29 · site publicado
+- 2026-11-30 · revisão para captação: planilha, UTM, `Contact`, bandeiras e Tech Provider. Lead de teste em produção chegou na planilha com as UTMs, e o Pixel enviou `Lead` e `Contact`

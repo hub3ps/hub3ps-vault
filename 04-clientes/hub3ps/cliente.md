@@ -6,12 +6,12 @@ empresa: Hub3Ps
 status: ativo
 servicos: [lp-e-site, social, busca-organica]
 drive: https://drive.google.com/drive/folders/1-J8tDbOa8Ahe2Oh8GgDVXfEawxyf8L45
-atualizado: 2026-11-11
+atualizado: 2026-11-30
 autor: claude
 ---
 # Hub3Ps (cliente 0)
 
-> **Estado atual:** site pessoal para a bio do Instagram parado, aguardando o link do LinkedIn, a definição entre cidade ou atendimento online, e a planilha de leads (sessão de 29/10/2026).
+> **Estado atual:** o [[04-clientes/hub3ps/site-guimiguel|guimiguel.site]] é o site de captação (decisão de 27/11) e foi revisado e publicado em 30/11, com planilha de leads, UTM e Pixel testados. A campanha de captação no Meta espera o Guilherme definir conta, verba, público, oferta e criativos.
 
 A agência roda os próprios playbooks.
 
