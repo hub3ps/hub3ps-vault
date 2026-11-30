@@ -47,7 +47,7 @@ O que foi analisado e ficou de fora, com o motivo e quando rever. Uma nota por f
 ## Repositórios de código
 | Repositório | O que publica |
 |---|---|
-| `hub3ps/agencia_marketing` | Hubs internos dos clientes (a reorganizar como repositório só de código) |
+| `hub3ps/agencia_marketing` | Hubs internos dos clientes (a reorganizar como repositório só de código). Também a fonte do site do Guilherme, `clients/hub3ps/site-guimiguel/` (guimiguel.site, publicado pelo `build.py`, não pelo push) |
 | `hub3ps/juria-lps` | LPs públicas do JurIA |
 | `hub3ps/agente-whatsapp-hub3ps` | Agente de WhatsApp e painel do Apex, em `apex.hub3ps.com`. Clone local em `~/Desktop/whatsapp-langchain` (antes ficava em `guimiguell/whatsapp-langchain`, conta pessoal) |
 | `hub3ps/radar-criadores` | Radar de criadores, clone em `~/Desktop/radar-criadores` |

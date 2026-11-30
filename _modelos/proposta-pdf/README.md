@@ -9,7 +9,7 @@ O padrão de proposta da Hub3Ps desde 04/11/2026, aprovado pelo Guilherme na pro
 
 ## O que tem aqui
 - `proposta.html`: o modelo, com `{{...}}` em tudo o que muda e um comentário em cada seção
-- `assets/`: logo preta da Hub3Ps, foto do Guilherme e a fonte Inter Tight, todos do site do Guilherme (`~/Desktop/site-guimiguelmkt/assets/`). Se o site mudar, atualize aqui
+- `assets/`: logo preta da Hub3Ps, foto do Guilherme e a fonte Inter Tight, todos do site do Guilherme (`agencia_marketing/clients/hub3ps/site-guimiguel/assets/`). Se o site mudar, atualize aqui
 
 ## Regras do padrão
 - **Visual:** preto e branco, na linha do guimiguel.site. Sem ícones, sem cor de destaque e sem caixa colorida. O destaque é peso de fonte, linha fina e o bloco preto da coluna principal do investimento

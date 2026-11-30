@@ -59,7 +59,7 @@ O que o agente faz fica num runbook do vault, `03-processos/agente-da-manha.md`,
 - [x] 4.1 `CLAUDE.md` do `agencia_marketing` passa a apontar para o vault como cérebro
 - [x] 4.2 A `main` local está 10 commits à frente e 23 atrás da remota: sincronizar
 - [x] 4.3 Commit do que está pendente (`cortar_respiros.py`, `hubs/`, ajustes do editar-video), com o seu ok
-- [ ] 4.4 Dar cópia na nuvem ao que só existe no Mac: os 8 ajustes do `~/ferramentas/whatsapp-mcp`, `Desktop/projetos_python`, `Desktop/site-guimiguelmkt` e `credenciais.local.md` (num gerenciador de senhas). `Documents/juria-exportacoes` já tem cópia no Drive desde 26/11
+- [ ] 4.4 Dar cópia na nuvem ao que só existe no Mac: os 8 ajustes do `~/ferramentas/whatsapp-mcp`, `Desktop/projetos_python`, `Desktop/site-guimiguelmkt` (versionado em `agencia_marketing/clients/hub3ps/site-guimiguel/` em 30/11) e `credenciais.local.md` (num gerenciador de senhas). `Documents/juria-exportacoes` já tem cópia no Drive desde 26/11
 
 ### Etapa 5 · Arquivos
 - [ ] 5.1 O que sobrou no Downloads vai para o Drive ou para a lixeira, com o seu ok em cada grupo

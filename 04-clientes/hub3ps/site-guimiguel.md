@@ -11,8 +11,8 @@ autor: claude
 Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captação de clientes** (decisão do Guilherme em 27/11/2026). O `hub3ps.com` é outro site, fora da Vercel, com fonte em `hub3ps-site`.
 
 ## Onde fica
-- **Fonte:** `~/Desktop/site-guimiguelmkt/`, HTML estático, **sem Git**. Configurações em `config.js`
-- **Publicar:** `python3 build.py --deploy`, que gera a `dist/` e publica em produção
+- **Fonte:** `agencia_marketing/clients/hub3ps/site-guimiguel/` no repo `hub3ps/agencia_marketing` (desde 30/11; antes ficava em `~/Desktop/site-guimiguelmkt`, sem Git). HTML estático, configurações em `config.js`. A `dist/` é gerada e fica fora do Git
+- **Publicar:** `python3 build.py --deploy`, dentro da pasta do site, que gera a `dist/` e publica em produção. O push no repo **não** publica: a Vercel deste site não está ligada ao Git
 - **Vercel:** projeto `bio-guimiguelmkt` (time hub3psmarketing), em `www.guimiguel.site`, `guimiguel.site` (redireciona) e `bio.hub3ps.com`
 - **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
 
@@ -47,6 +47,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-11-30 · fonte movida para `agencia_marketing/clients/hub3ps/site-guimiguel/` e versionada (commit `d6a8834`)
 - 2026-10-29 · site publicado
 - 2026-11-30 · pt-PT com seletor de idioma, telefone internacional e valores em euro; símbolo da Meta no Tech Provider
 - 2026-11-30 · revisão para captação: planilha, UTM, `Contact`, bandeiras e Tech Provider. Lead de teste em produção chegou na planilha com as UTMs, e o Pixel enviou `Lead` e `Contact`

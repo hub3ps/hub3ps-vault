@@ -38,7 +38,7 @@ Decidido pelo Guilherme em 04/11/2026: [[trafego-pago]], [[criativos-e-audiovisu
 A verba de mídia é paga direto à Meta pelo cliente. Piso para negociar: TODO.
 
 ## Arquivos
-- Fonte HTML: [[churrascodaelite-2026-11.html]]. Usa a logo preta, a foto e a fonte Inter Tight do site do Guilherme (`~/Desktop/site-guimiguelmkt/assets/`). Para gerar o PDF, copie esses três arquivos para a mesma pasta do HTML
+- Fonte HTML: [[churrascodaelite-2026-11.html]]. Usa a logo preta, a foto e a fonte Inter Tight do site do Guilherme (`agencia_marketing/clients/hub3ps/site-guimiguel/assets/`). Para gerar o PDF, copie esses três arquivos para a mesma pasta do HTML
 - PDF: [[Proposta-Churrasco-da-Elite-Hub3Ps.pdf]], gerado em 08/11 a partir do HTML. No Drive desde 26/11, na pasta do cliente (`12. Lucas - Churrasco da Elite/`)
 
 ## Histórico
