@@ -1,5 +1,3 @@
-# Quadro central das tarefas de todos os clientes (TaskNotes).
-# Colunas pelo status, uma faixa por cliente. Arrastar muda o status, e entre faixas muda o cliente.
 filters:
   and:
     - file.hasTag("task")
@@ -7,17 +5,17 @@ filters:
 views:
   - type: tasknotesKanban
     name: Todos os clientes
+    groupBy:
+      property: status
+      direction: ASC
     order:
       - status
       - due
       - cliente
       - file.tags
     sort:
-      - column: tasknotes_manual_order
+      - property: tasknotes_manual_order
         direction: DESC
-    groupBy:
-      property: status
-      direction: ASC
     swimLane: note.cliente
     hideEmptySwimLanes: true
     hideEmptyColumns: false
@@ -28,17 +26,17 @@ views:
     filters:
       and:
         - file.hasTag("gui")
+    groupBy:
+      property: status
+      direction: ASC
     order:
       - status
       - due
       - cliente
       - file.tags
     sort:
-      - column: tasknotes_manual_order
+      - property: tasknotes_manual_order
         direction: DESC
-    groupBy:
-      property: status
-      direction: ASC
     swimLane: note.cliente
     hideEmptySwimLanes: true
     hideEmptyColumns: false
@@ -55,5 +53,5 @@ views:
       - cliente
       - file.tags
     sort:
-      - column: due
+      - property: due
         direction: ASC
