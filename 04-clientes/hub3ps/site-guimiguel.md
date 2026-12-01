@@ -37,7 +37,9 @@ Pedido do Guilherme em 30/11: saber quem começou a preencher e onde parou.
 ## Idiomas (desde 30/11)
 - **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Abre no idioma do aparelho (pedido do Guilherme em 30/11): vale a escolha salva no seletor; sem ela, o primeiro português da lista do aparelho (pt-PT ou pt-BR); se o aparelho diz só "pt" ou não está em português, o fuso de Portugal decide; no resto, pt-BR
 - A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
-- Em pt-PT, o formulário mostra faturação e orçamento em euro e aceita telefone com indicativo (+351). A planilha e o WhatsApp recebem os valores em euro
+- **Mercado é separado do idioma (desde 01/12):** o formulário trata como Portugal quem vem do conjunto de Portugal (`utm_term` com "portugal"), quem está no fuso de Portugal ou quem tem o site em pt-PT. Para essa pessoa: faixas em euro próprias, telefone com +351 acrescentado sozinho em número de 9 dígitos, mesmo com o aparelho em pt-BR. Motivo: o primeiro lead de Portugal (Ronaldo, 01/12) tinha o celular em pt-BR, viu os valores em reais e saiu como não qualificado
+- **Faixas de Portugal** (aprovadas pelo Guilherme em 01/12), com as mesmas chaves do Brasil: faturação até 5 mil €, 5 a 15 mil €, 15 a 50 mil €, acima de 50 mil €; investimento ainda não, até 300 €, 300 a 1.000 €, 1.000 a 3.000 €, acima de 3.000 €. Não qualifica quem fatura até 5 mil € e investe até 300 € ou ainda não investe
+- Em pt-PT, "Infoprodutos" aparece como "Cursos e produtos digitais"
 
 ## SEO e busca por IA (desde 01/12/2026)
 Pedido do Guilherme em 30/11: o site preparado para o Google e para buscas e indicações por IA.
@@ -70,6 +72,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · formulário de Portugal pelo país, não pelo idioma: faixas em euro próprias, +351 automático; testado como visitante de Portugal com aparelho pt-BR
 - 2026-12-01 · SEO e busca por IA: schema.org (Person, ProfessionalService, WebSite e FAQPage gerado), canônica, OG e card do X, `robots.txt`, `sitemap.xml` e `llms.txt`; publicado e conferido no ar
 - 2026-11-30 · aba Visitas e gravação que não espera o recálculo; menu Funil na planilha; testado em produção com `?teste`
 - 2026-11-30 · funil do formulário na planilha (Funil e Resumo) e no Pixel, modo `?teste`; testado em produção sem Pixel (commit `e732f32`)
