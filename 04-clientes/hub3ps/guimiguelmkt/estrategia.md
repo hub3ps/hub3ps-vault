@@ -20,7 +20,7 @@ Síntese de 01/12/2026, pedida pelo Guilherme, juntando tudo o que foi estudado:
 | Frente | Formato | Função | Referência |
 |---|---|---|---|
 | **Opinião em série** | falar para a câmera, um tema estreito em 3 a 5 vídeos | atração | @adalalibera |
-| **Humor e meme** | POV ou meme de uma frase em cima da cena ("meu sócio é a IA", "gestor no 1º dia do mês") | atração com chance de viral | @1kevones |
+| **Humor e meme** | POV ou meme de uma frase em cima da cena ("meu sócio é a IA", "gestor no 1º dia do mês"), com a combinação "gestor de tráfego + situação do dia a dia" ([[ganchos]]) | atração com chance de viral | @1kevones, @giubeckers |
 | **Vida em 7 segundos** | cena sem fala, texto de curiosidade, lista na legenda | atração e conexão | @afonsomolina |
 | **Bastidor com IA** | fala com print da operação no alto, ou tela | autoridade | @euvitor.mkt, IG-06 e IG-07 |
 | **Quadro "POV: você me contratou"** | mesa, fala de reunião, um tipo de negócio por episódio | conversão (leva ao site) | @leticiavaz |
@@ -49,7 +49,7 @@ Fica 60% atração, 20% autoridade e 20% conversão, perto do 50/20/30 de perfil
 
 ## 6. Como medir (toda segunda)
 Na [[08-tarefas/notas/hub3ps - Análise semanal dos conteúdos do @guimiguelmkt|análise semanal]], cada frente tem o seu sinal:
-- **Atração:** envios e compartilhamentos, e seguidores ganhos
+- **Atração:** envios e compartilhamentos (os "sinais sociais" que levam o vídeo a quem não segue), e seguidores ganhos
 - **Autoridade:** salvos e comentários
 - **Conversão:** visitas ao site e formulários abertos (aba Funil da planilha, com UTM de bio)
 - O que ganhar duas semanas seguidas vira quadro fixo. O que perder duas vezes sai da grade

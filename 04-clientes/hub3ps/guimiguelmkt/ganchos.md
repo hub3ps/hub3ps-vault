@@ -61,3 +61,21 @@ Do reel de [@afonsomolina](https://www.instagram.com/p/Deroxqvpgz1/) (19/10/2026
 - Treino: "8 coisas que eu aprendi em 8 anos rodando anúncio"
 - Café coado de manhã: "5 tarefas que eu passei para a IA e não volto atrás"
 - Mesa em pé em casa: "o que mudou quando eu fechei o escritório e voltei para casa"
+
+## Combinação de palavras: o que faz um vídeo viralizar (@giubeckers)
+Do reel de [@giubeckers](https://www.instagram.com/reel/DfueaguOo6n/) (14/11/2026, 2 min), mandado pelo Guilherme em 01/12. Ela diz que ganhou 121 mil seguidores num vídeo só, com 14 milhões de views. O fim do vídeo vende o curso dela; o que interessa é o método.
+- **Antes de viralizar, o vídeo precisa despertar o interesse de um grupo.** A pessoa para porque reconhece um problema dela, lembra de alguém que tem aquele problema, ou se enxerga na situação
+- **Sinais sociais:** salvar, reagir e **mandar para alguém**. São eles que levam o vídeo para gente que não te segue
+- **O que muda é a palavra, não o formato.** Ela mostra três vídeos iguais com resultados diferentes: só mudou a combinação de palavras
+- **Fale como a pessoa fala do problema dela.** "Causas da distensão abdominal" é o mesmo assunto que "por que sua barriga fica inchada depois de comer", mas só a segunda a pessoa reconhece como dela
+- **A combinação que viraliza: palavra de identidade + situação do dia a dia.** No vídeo dela, "publicitária" em uma situação comum: quem é publicitário se identifica, quem não é fica curioso, e quem conhece um publicitário manda para ele
+
+### Combinações para o Guilherme
+Palavra de identidade **"gestor de tráfego"** (ou "dono de negócio") + situação comum. Encaixam na frente de humor e meme da [[estrategia]]:
+- "Gestor de tráfego no supermercado" (analisando as ofertas e os cartazes como se fossem anúncio)
+- "Gestor de tráfego assistindo o intervalo do jogo"
+- "Gestor de tráfego vendo o dono do restaurante impulsionar post"
+- "Gestor de tráfego quando alguém fala que 'anúncio não funciona'"
+- "Dono de negócio quando o cliente pergunta 'é golpe?' no direct"
+
+E no lugar do termo técnico, a frase de quem sofre o problema: em vez de "baixa taxa de conversão", "por que seu anúncio tem clique e não vende".
