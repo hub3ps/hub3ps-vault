@@ -16,14 +16,14 @@ contatos: Lucas Oliveira (dono, decide e paga). Grupo do WhatsApp "Churrasco da 
 drive: https://drive.google.com/drive/folders/1lmOMi-EbmChls1rr-RmxvFRYDkQpYQq7
 painel: TODO (criar na semana de 16/11, Guilherme)
 repositorios: [agencia_marketing/clients/churrascodaelite]
-proxima-reuniao: 25/11/2026, por ligação, a qualquer hora. A de 24/11 não teve horário fechado no grupo, e o Lucas disse em 25/11, 08h22 (áudio), que está online hoje e que é só ligar
+proxima-reuniao: a partir de 02/12/2026, horário a combinar, para estruturar o funil de vendas e captação. O Guilherme pediu em 30/11, 16h00, e o Lucas disse que 01/12 é feriado em Portugal e que depois disso pode a qualquer hora (grupo, 30/11). O Guilherme manda mensagem para fechar o horário
 lembrete: 2027-02-12 rediscutir setup e 10% (tarefa agendada `churrascodaelite-rediscutir-setup`)
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 autor: claude
 ---
 # Churrasco da Elite
 
-> **Estado atual:** Fechamento cumprido em 13/11: meta de 12 vendas na Black Friday a 67 € (preço fixado em 16/11, baixado para 49,90 € em 26/11), sem contrato, mês de novembro pago. Escopo ampliado com tracking e criativos. Em 13/11, LP refeita do zero na Vercel e primeiras campanhas na CA02 (EUR), com a lista de espera. Em 16/11: LP aprovada pelo Lucas, cartão dele cadastrado na CA01 e grupo novo da Black criado. A lista de espera vai para esse grupo no WhatsApp, em teste nesta semana; se não for bem, a venda vai direto pela LP (Guilherme). Painel na semana de 16/11. Carrinho aberto da Black desde 27/11, sem venda até 27/11, 17h51. O link da Black foi solto no grupo VIP pelo Lucas em 27/11, 17h17. Em 28/11 ele contou que o público é assalariado e só tem dinheiro no começo do mês (um interessado pediu para pagar no 5º dia útil). Desde 29/11 no ar a campanha `Vendas | Quente | Black Week`, só para os seguidores, 10 € por dia e sem data de fim; o Guilherme pausa à mão ([[campanhas/vendas-quente-black-week|ficha]]). Em 12/02/2027, rediscutir setup e 10%.
+> **Estado atual:** Fechamento cumprido em 13/11: meta de 12 vendas na Black Friday a 67 € (preço fixado em 16/11, baixado para 49,90 € em 26/11), sem contrato, mês de novembro pago. Escopo ampliado com tracking e criativos. Em 13/11, LP refeita do zero na Vercel e primeiras campanhas na CA02 (EUR), com a lista de espera. Em 16/11: LP aprovada pelo Lucas, cartão dele cadastrado na CA01 e grupo novo da Black criado. A lista de espera vai para esse grupo no WhatsApp, em teste nesta semana; se não for bem, a venda vai direto pela LP (Guilherme). Painel na semana de 16/11. Carrinho aberto da Black desde 27/11, sem venda até 27/11, 17h51. O link da Black foi solto no grupo VIP pelo Lucas em 27/11, 17h17. Em 28/11 ele contou que o público é assalariado e só tem dinheiro no começo do mês (um interessado pediu para pagar no 5º dia útil). Desde 29/11 no ar a campanha `Vendas | Quente | Black Week`, só para os seguidores, 10 € por dia e sem data de fim; o Guilherme pausa à mão ([[campanhas/vendas-quente-black-week|ficha]]). Em 30/11, último dia da Black, o Lucas disse em áudio que "até agora não saiu o venda" (17h15), e o cartão bloqueou o pagamento da conta de anúncio, pago de novo pelo Guilherme às 15h59 (grupo). Em 12/02/2027, rediscutir setup e 10%.
 
 ## Quem é
 - **Negócio:** eventos e catering de churrasco brasileiro em Portugal (Lisboa, Porto e Algarve), com loja em churrascodaelite.pt. O Lucas está em Portugal há 10 anos (03/11, call de diagnóstico).

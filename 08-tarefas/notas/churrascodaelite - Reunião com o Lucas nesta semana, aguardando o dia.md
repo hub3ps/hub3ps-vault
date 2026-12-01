@@ -1,7 +1,7 @@
 ---
-title: "Reunião com o Lucas na semana de 24/11: ele pediu em 22/11, e o Guilherme perguntou o melhor dia em 23/11, 09h16"
+title: "Reunião com o Lucas no computador para estruturar o funil de vendas e captação, horário a combinar"
 status: a-fazer
-due: 2026-11-25
+due: 2026-12-02
 cliente: churrascodaelite
 tags:
   - task
@@ -17,3 +17,5 @@ Em 23/11, 20h17, o Guilherme propôs no grupo: "Consegue fazer uma reunião aman
 25/11: em 24/11 o Lucas disse que tinha tempo (11h55), e o Guilherme perguntou o horário (12h30), sem resposta no grupo. Em 25/11, 08h22, o Lucas disse em áudio que está online hoje e que é só ligar. Agora é com o Guilherme: ligar hoje. Fonte: [[04-clientes/churrascodaelite/fontes/2026-11-25-whatsapp-grupo|2026-11-25-whatsapp-grupo]].
 
 27/11: nas mensagens de 25/11, 11h39, a 27/11, 08h13, não há registro de que a ligação de 25/11 aconteceu. Fonte: [[04-clientes/churrascodaelite/fontes/2026-11-27-whatsapp-grupo|2026-11-27-whatsapp-grupo]].
+
+01/12: em 30/11, 16h00, o Guilherme pediu de novo uma reunião nesta semana, agora para ajustar o funil de vendas e captação. O Lucas respondeu em áudio (17h15) que 01/12 é feriado em Portugal e que depois disso pode a qualquer hora. O Guilherme disse (17h17) que manda mensagem para fechar um horário em que o Lucas esteja no computador. Prazo passou para 02/12. Não há registro de que a reunião de 24 ou 25/11 aconteceu. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-01-whatsapp-grupo|2026-12-01-whatsapp-grupo]].

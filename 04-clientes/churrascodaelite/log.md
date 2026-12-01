@@ -12,6 +12,15 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-01 · Grupo de 30/11, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 30/11, 10h38 a 17h17, com quatro áudios transcritos (três do Lucas e um do Guilherme)
+- **Resultado em:** `fontes/2026-12-01-whatsapp-grupo.md`
+- **Pagamento da conta:** o Guilherme avisou às 10h38 que o cartão bloqueou o pagamento na conta de anúncio. O Lucas tentou pagar e achou que já tinha voltado (15h56). O Guilherme pagou de novo e confirmou "Pronto, voltou" às 15h59. A conta não foi dita no grupo (pela nota do cliente, a conta em uso é a CA01)
+- **Vendas:** "até agora não saiu o venda" (Lucas, áudio de 30/11, 17h15, transcrição automática). É a única menção a vendas da Black no grupo, no último dia da promoção. Ele disse que tem muita gente chamando; o resto do áudio sai truncado na transcrição
+- **Reunião:** o Guilherme perguntou que dia desta semana dá para uma reunião para ajustar o funil de vendas e captação (16h00). O Lucas: 01/12 é feriado em Portugal, e depois disso a qualquer hora (17h15). O Guilherme respondeu em áudio (17h17) que a Black foi uma ação pontual para converter quem está no grupo e medir a demanda, que o funil de tráfego direto precisa ser estruturado, e que manda mensagem para fechar um horário com o Lucas no computador
+- **Decisões:** nenhuma nova
+- **Próximo passo:** o Guilherme fecha o horário da reunião com o Lucas, a partir de 02/12. Fechamento da Black e relatório ao Lucas, que vence hoje, 01/12
+
 ### 2026-11-30 · Grupo de 27 e 28/11, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 27/11, 14h11, a 28/11, 12h34. Os três vídeos de 27/11 são os VL-14 a VL-16, já tratados na [[campanhas/vendas-quente-black-week|ficha da campanha]]
 - **Resultado em:** `fontes/2026-11-30-whatsapp-grupo.md`
