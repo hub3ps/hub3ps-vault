@@ -6,6 +6,13 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-01 · Teste das mensagens no WhatsApp começou
+- **Pedido (Guilherme, 01/12):** registrar os ajustes da Isadora nas mensagens e o início do teste, hoje.
+- **O que fiz:** no 1A, a oferta deixou de ser "configurar o acompanhamento de prazos e intimações", porque as intimações já chegam assim que a OAB é cadastrada, e passou a ser organizar e aproveitar as funções (distribuir prazos, criar tarefas, montar rotinas). No 2A, saiu o nome do escritório, que muita gente preenche mal. Atualizei o documento das abordagens, a página `juria.hub3ps.com/atendimento/whatsapp` e o cartão em Materiais, e registrei o teste no hub como m17, em teste desde 01/12, com leitura em 30/12. Commit 4f4a484 no `agencia_marketing`.
+- **Resultado em:** [[04-clientes/juria/whatsapp/abordagens-onboarding]]; revisão original em [[04-clientes/juria/fontes/2026-12-01-revisao-isadora-whatsapp]]
+- **O que achei:** a `main` local tem um commit de outra frente sem push, 4ef8c43 (guimiguel.site). O push do hub leva ele junto, então ficou para o OK do Guilherme. No hub, o m13 (vídeos) ainda aparece "em teste", mas a campanha está pausada desde 23/11.
+- **Próximo passo:** push, com o OK do Guilherme; leitura do teste em 30/12.
+
 ### 2026-11-30 · ChatGPT como origem: antes ou depois do site novo
 - **Pergunta (Guilherme, 30/11):** os cadastros vindos do ChatGPT são por causa do site novo?
 - **O que achei:** na exportação de 23/11, 5 cadastros têm origem `chatgpt.com`, e 3 deles são de antes do site novo entrar no ar (commit `1f8cc9f` do `juria-lps`, 12/11 às 15:24): 19/10, 11/11 e 12/11 às 12:45. Este último é o único dos 5 que concluiu o cadastro. Depois do site: 15/11 e 16/11, mais os que a Isadora reportou de 26 a 30/11 (2 cadastros, 1 incompleto e os advogados do Ceará). O ChatGPT já citava o `juria.app.br` com a página antiga. O ritmo parece maior depois de 12/11, mas o volume é pequeno demais para afirmar.

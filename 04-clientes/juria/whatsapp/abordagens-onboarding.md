@@ -1,14 +1,14 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 autor: claude
 ---
 # Abordagens no WhatsApp para os leads do teste
 
 Pedido da Isadora, trazido pelo Guilherme em 30/11/2026. A Mobiletec decidiu chamar no WhatsApp quem acaba o cadastro, oferecendo ajuda com a configuração e se colocando à disposição para dúvidas. O teste corre ao longo de dezembro, em dois cenários: quem importou os processos e quem não importou.
 
-**Estado:** aprovado pelo Guilherme em 30/11, com as correções abaixo.
+**Estado:** em teste desde 01/12/2026, com os ajustes da Isadora de 01/12 no 1A e no 2A. O texto abaixo é o que está sendo enviado.
 
 ## Como usar
 - **Quem recebe:** quem salvou o WhatsApp, que é a última tela do cadastro. A tela diz "É por ele que nosso time de suporte ajuda você a usar o JurIA, quando precisar", então o lead espera esse contato. Quem parou antes não deixou número e segue só no e-mail.
@@ -17,17 +17,17 @@ Pedido da Isadora, trazido pelo Guilherme em 30/11/2026. A Mobiletec decidiu cha
 - **Qual abordagem:** dentro de cada cenário, alternar A e B por ordem de chegada. O primeiro lead recebe A, o seguinte B, e assim por diante.
 - **Lembrete:** um só, 24 horas depois, se a pessoa não responder. Depois disso, para.
 - **Primeira mensagem sem link e sem preço:** ela precisa parecer de uma pessoa, não de disparo. O lembrete pode ter o link do portal.
-- **Trocar** [nome] pelo primeiro nome e [escritório] pelo nome do escritório.
+- **Trocar** [nome] pelo primeiro nome. O nome do escritório não entra: muitos usuários não preenchem direito, e a mensagem ficaria com cara de automática.
 
 ## Cenário 1 · Importou os processos
 Objetivo: a primeira atividade de verdade e a volta nos dias seguintes. Dos 23 que importaram até 23/11, só 8 acessaram em 3 dias ou mais.
 
-### 1A · Gerente da conta, configuração guiada
+### 1A · Gerente da conta, organizar e aproveitar as funções
 Primeira mensagem:
 
 > Oi, [nome], tudo bem? Aqui é a Isadora, gerente da sua conta no JurIA.
 >
-> Vi que você já trouxe seus processos para o sistema. Quer que eu configure com você o acompanhamento de prazos e intimações? Pode ser por aqui ou numa chamada rápida, no horário que for melhor para você.
+> Vi que você já trouxe seus processos para o sistema, então as intimações da sua OAB já estão chegando por lá. Quer que eu te mostre como organizar tudo isso e aproveitar melhor as funções, como distribuir prazos, criar tarefas e montar rotinas de trabalho? Pode ser por aqui ou numa chamada rápida, no horário que for melhor para você.
 
 Lembrete, 24 horas depois:
 
@@ -52,7 +52,7 @@ Primeira mensagem:
 
 > Oi, [nome], tudo bem? Aqui é a Isadora, gerente da sua conta no JurIA.
 >
-> Vi que você criou o escritório [escritório], mas seus processos ainda não estão no sistema. Posso te ajudar a trazer? Com o número da sua OAB, a gente faz junto, por aqui ou numa chamada rápida.
+> Vi que você já configurou o seu escritório no sistema, mas seus processos ainda não estão lá. Posso te ajudar a trazer? Com o número da sua OAB, a gente faz junto, por aqui ou numa chamada rápida.
 
 Lembrete, 24 horas depois:
 
@@ -70,7 +70,7 @@ Lembrete, 24 horas depois:
 > [nome], se estiver no celular, vale abrir o JurIA no computador, em portal.juria.app.br, com o mesmo login. Lá você traz seus processos pela OAB ou por planilha. Qualquer dúvida, me chama aqui.
 
 ## O que muda entre A e B
-- **A:** ela se apresenta como gerente da conta e oferece fazer junto.
+- **A:** ela se apresenta como gerente da conta e oferece mostrar ou fazer junto.
 - **B:** ela se apresenta como alguém do time e abre com uma pergunta fácil de responder. No cenário 2, a resposta também separa quem não é advogado: 16 dos 45 que concluíram vindos da Meta não mostram sinal de ser.
 
 Com o volume atual não dá para testar uma variável de cada vez, então A e B comparam o pacote inteiro: apresentação e oferta juntas.
@@ -81,6 +81,10 @@ Com o volume atual não dá para testar uma variável de cada vez, então A e B 
 
 ## Volume esperado
 De 09 a 23/11 foram 27 escritórios criados, e 3 importaram. O cenário 1 vai ter poucos leads no mês, e o cenário 2 a maioria. A leitura vai ser pelas respostas e pelo que as pessoas contam, mais do que por porcentagem.
+
+## Histórico
+- **30/11:** primeira versão, pedida pela Isadora. Aprovada pelo Guilherme com as decisões abaixo.
+- **01/12:** ajustes da Isadora, aprovados pelo Guilherme, e início do teste. No 1A, as intimações já chegam assim que a OAB é cadastrada, então a oferta deixou de ser "configurar o acompanhamento" e passou a ser organizar e aproveitar as funções. No 2A, saiu o nome do escritório. Texto original em [[04-clientes/juria/fontes/2026-12-01-revisao-isadora-whatsapp]].
 
 ## Decisões do Guilherme (30/11)
 - **O WhatsApp do cadastro é para o time de suporte**, não para a Jú, desde o onboarding ajustado com o Saulo.
