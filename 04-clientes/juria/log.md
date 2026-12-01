@@ -11,7 +11,8 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **O que fiz:** no 1A, a oferta deixou de ser "configurar o acompanhamento de prazos e intimações", porque as intimações já chegam assim que a OAB é cadastrada, e passou a ser organizar e aproveitar as funções (distribuir prazos, criar tarefas, montar rotinas). No 2A, saiu o nome do escritório, que muita gente preenche mal. Atualizei o documento das abordagens, a página `juria.hub3ps.com/atendimento/whatsapp` e o cartão em Materiais, e registrei o teste no hub como m17, em teste desde 01/12, com leitura em 30/12. Commit 4f4a484 no `agencia_marketing`.
 - **Resultado em:** [[04-clientes/juria/whatsapp/abordagens-onboarding]]; revisão original em [[04-clientes/juria/fontes/2026-12-01-revisao-isadora-whatsapp]]
 - **O que achei:** a `main` local tem um commit de outra frente sem push, 4ef8c43 (guimiguel.site). O push do hub leva ele junto, então ficou para o OK do Guilherme. No hub, o m13 (vídeos) ainda aparece "em teste", mas a campanha está pausada desde 23/11.
-- **Próximo passo:** push, com o OK do Guilherme; leitura do teste em 30/12.
+- **Publicado:** push com o OK do Guilherme (01/12), junto com o commit do guimiguel.site, merge 6ed65d1. Página e hub conferidos no ar.
+- **Próximo passo:** leitura do teste em 30/12.
 
 ### 2026-11-30 · ChatGPT como origem: antes ou depois do site novo
 - **Pergunta (Guilherme, 30/11):** os cadastros vindos do ChatGPT são por causa do site novo?
