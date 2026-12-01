@@ -12,6 +12,7 @@ Pasta do Instagram pessoal do Guilherme. Criada em 11/11/2026, a pedido dele.
 
 | Nota | O que tem |
 |---|---|
+| [[estrategia]] | **a estratégia de conteúdo, em uma página: começar por aqui** |
 | [[posicionamento]] | público, objetivo, promessa, tom e bio |
 | [[referencias]] | os perfis de referência de estética e conteúdo. **Consultar em todo pedido de conteúdo** |
 | [[ganchos]] | as 8 estruturas de gancho e o formato de vídeo falado com pouca edição. **Consultar antes de todo vídeo** |
