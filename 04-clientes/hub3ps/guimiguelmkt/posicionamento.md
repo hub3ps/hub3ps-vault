@@ -1,7 +1,7 @@
 ---
 tipo: conteudo
 cliente: hub3ps
-atualizado: 2026-11-26
+atualizado: 2026-12-01
 autor: claude
 ---
 # Posicionamento do @guimiguelmkt
@@ -30,6 +30,14 @@ Dois públicos, um vídeo para cada:
 | **Gestor de tráfego** | operar como o Guilherme: mais clientes, com IA, sem perder qualidade | o produto (ebook ou aula, ver [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina\|série do WhatsApp]]) |
 
 TODO: decidir se o perfil fica com os dois públicos ou escolhe um. A bio hoje fala com o dono de negócio, e os bastidores, com o gestor.
+
+## Objetivos do perfil (validados em 01/12/2026)
+Método da [[fontes/2026-12-01-reel-leticia-vaz-arquitetura-de-conteudo|arquitetura de conteúdo]]: o conteúdo parte daqui, não do post solto.
+1. Ser referência em tráfego pago operado com IA, para quem anuncia
+2. Trazer clientes para a operação, pelo [[04-clientes/hub3ps/site-guimiguel|site]]
+3. Depois: produto para gestores de tráfego
+
+**Linhas editoriais:** bastidores da operação com IA; opinião sobre o mercado de tráfego; diagnóstico do dono de negócio; vida e rotina. **Quadro fixo em teste:** "POV: você me contratou para cuidar dos seus anúncios" ([[roteiros/2026-12-01-quadro-pov-voce-me-contratou]]).
 
 ## Objetivo agora
 **Seguidores e autoridade** (decisão de 11/11/2026). Todo vídeo fecha com um motivo claro para seguir.

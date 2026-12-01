@@ -30,6 +30,7 @@ Pasta do Instagram pessoal do Guilherme. Criada em 11/11/2026, a pedido dele.
 | 11/11 | [[roteiros/2026-11-11-fim-do-gestor-de-trafego\|O fim do gestor de tráfego]] | gestor de tráfego | gravado em 11/11, corte sugerido na nota, falta editar e postar |
 | 11/11 | [[roteiros/2026-11-11-claude-meta-ads-contexto\|Não conecte o Claude no seu Meta Ads sem fazer isso antes]] | gestor de tráfego | publicado em 12/11 (IG-06), impulsionado desde 13/11 |
 | 17/11 | [[roteiros/2026-11-17-agente-whatsapp-tarefas\|Agente de IA que acompanha os grupos de WhatsApp]] | gestor de tráfego | publicado em 17/11 (IG-07), impulsionado no mesmo dia |
+| 01/12 | [[roteiros/2026-12-01-quadro-pov-voce-me-contratou\|Quadro fixo: POV, você me contratou para cuidar dos seus anúncios]] | dono de negócio | 3 episódios para gravar |
 | 27/11 | [[roteiros/2026-11-27-tres-para-gravar\|Série: trabalhar sozinho com IA (3 vídeos)]] | gestor e dono de negócio | para gravar em 27/11 e postar na semana de 30/11, com 3 já gravados |
 | 19/11 | [[roteiros/2026-11-19-rotina-de-casa\|Rotina de um gestor de tráfego que trabalha sozinho com IA]] | gestor de tráfego | gravado em 19/11, falta o texto no vídeo e postar |
 | 11/11 | [[roteiros/2026-11-11-gta-6-4-coisas\|4 coisas que vou fazer quando lançar o GTA 6]] | gestor de tráfego e geral | rascunho para aprovação, postar em 18 ou 19/11 |

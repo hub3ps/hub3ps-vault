@@ -22,7 +22,7 @@ Reel mandado pelo Guilherme em 01/12/2026: [instagram.com/reel/Dfznl4nvBpK](http
 6. **Testar linha e formato.** O que validar vira **quadro fixo**: mesmo formato, muda só o case. É onde se produz em volume
 7. Resultado: arquitetura de conteúdo que leva a um objetivo, em vez de conteúdo solto
 
-## Aplicado ao @guimiguelmkt (rascunho para o Guilherme validar)
+## Aplicado ao @guimiguelmkt (objetivos validados pelo Guilherme em 01/12/2026)
 **Três objetivos:**
 1. Ser referência em tráfego pago operado com IA, para quem anuncia
 2. Trazer clientes para a operação (o [[04-clientes/hub3ps/site-guimiguel|site]] de captação)
