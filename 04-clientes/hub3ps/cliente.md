@@ -19,4 +19,6 @@ A agência roda os próprios playbooks.
 
 **Conteúdo do Instagram do Guilherme:** os bastidores da operação com IA ficam em `conteudo/`, com o índice em [[04-clientes/hub3ps/conteudo/README|banco de conteúdo]] (09/11/2026).
 
+**Trajetória e resultados do Guilherme:** fonte única em [[04-clientes/hub3ps/perfil/README|perfil]], com linha do tempo, resultados com prova e permissão de uso, e versões prontas para LinkedIn, currículo, cases e proposta (01/12/2026). Número sobre ele sai de lá.
+
 **Posicionamento e roteiros do @guimiguelmkt:** em [[04-clientes/hub3ps/guimiguelmkt/README|guimiguelmkt]], com o diagnóstico do perfil (11/11/2026). As campanhas de seguidores do perfil ficam em `guimiguelmkt/campanhas/`: [[04-clientes/hub3ps/guimiguelmkt/campanhas/seguidores-frio-perfil-trafego-conta-01|Tráfego na conta 01]], ativa desde 20/11, e, na `CONTA 03`, [[04-clientes/hub3ps/guimiguelmkt/campanhas/seguidores-frio-perfil-trafego|Tráfego]], de 18 a 20/11, e [[04-clientes/hub3ps/guimiguelmkt/campanhas/seguidores-frio-perfil-engajamento|Engajamento]], de 13 a 18/11.
