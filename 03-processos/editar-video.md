@@ -23,6 +23,9 @@ O Claude edita o vídeo bruto gravado no iPhone: corta enrolação, repetição 
 7. **Render:** `editar.py render projetos/<id>`. Leva uns 4 min para 1 min 40 s de vídeo
 8. **Conferir o áudio:** `editar.py conferir projetos/<id>` retranscreve o vídeo pronto. Palavra cortada ou estranha ("mectores", "se defaça") é emenda suja: ajustar o trecho e renderizar de novo
 
+## Checklist antes de entregar o vídeo (01/12/2026)
+Os 4 erros do [[04-clientes/hub3ps/guimiguelmkt/ganchos|banco de ganchos]]: cortar o começo que fala como se a pessoa já conhecesse o Guilherme ("olha só", "gente, hoje..."); o assunto claro nos 3 primeiros segundos; a conclusão antes do contexto; uma ação no fim (comentar, compartilhar, salvar, seguir).
+
 ## Editar no app Edits (27/11/2026)
 Decisão do Guilherme: **a edição dos vídeos dele passa a ser feita no Edits** (app da Meta no Mac), que tem servidor MCP local (Ajustes > Automação). O Claude fala com ele por `~/ferramentas/edits/edits.py`, direto por HTTP, com o token salvo pela configuração do Claude Code (`claude mcp add ... edits`).
 - **Mídia só entra a partir de `~/Movies`** (sandbox do app). Cortar antes com `avconvert --preset Preset1920x1080 --start X --duration Y` para H.264 1080p, em `~/Movies/edits-takes/`

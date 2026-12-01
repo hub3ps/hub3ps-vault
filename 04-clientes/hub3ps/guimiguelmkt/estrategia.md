@@ -43,6 +43,7 @@ Fica 60% atração, 20% autoridade e 20% conversão, perto do 50/20/30 de perfil
 - **Roteiro:** só a frase de abertura (gancho do [[ganchos|banco]], de preferência na negativa) e três pontos. Fala livre
 - **Vida e meme:** saem do álbum "Takes para conteúdo" no Google Fotos (gmdbra10), sem gravar nada novo
 - **Edição:** no Edits, pelo Claude ([[03-processos/editar-video]]). Título curto no alto e legenda da fala
+- **Antes de publicar:** o checklist dos 4 erros do [[ganchos|banco]] (abre como se te conhecessem, demora a dizer o assunto, contexto antes da informação, termina sem ação)
 - **Legenda do post:** uma linha, de 3 a 5 hashtags
 - **Publicação:** programada no Business Suite ([[03-processos/publicar-instagram]])
 - **Impulsionar:** só os que já foram bem no orgânico, na campanha de seguidores

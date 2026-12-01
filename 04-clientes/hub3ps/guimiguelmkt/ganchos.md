@@ -79,3 +79,14 @@ Palavra de identidade **"gestor de tráfego"** (ou "dono de negócio") + situaç
 - "Dono de negócio quando o cliente pergunta 'é golpe?' no direct"
 
 E no lugar do termo técnico, a frase de quem sofre o problema: em vez de "baixa taxa de conversão", "por que seu anúncio tem clique e não vende".
+
+## Checklist antes de postar: os 4 erros que matam o Reels (@leticiavaz)
+Do reel de [@leticiavaz](https://www.instagram.com/reel/DdwSFnJTBsU/) (26/09/2026, 1min15, 12 mil curtidas), mandado pelo Guilherme em 01/12. Ela diz que sabe se o Reels vai dar certo antes de postar, olhando quatro coisas. **Conferir as quatro em todo vídeo antes de publicar:**
+1. **Começa como se a pessoa já te conhecesse?** ("gente, hoje eu vim falar sobre...") Reels é descoberta: quem vê não te conhece. Se a informação depende de te conhecer, não vai
+2. **Demora para dizer do que é o vídeo?** Nos 3 primeiros segundos já tem que estar claro o assunto e o que a pessoa vai ganhar. Nada de ajeitar o celular, sentar, respirar
+3. **Põe o contexto antes da informação?** Errado: "semana passada fui na terapia e...". Certo: "descobri que sou viciado em produtividade do jeito mais surreal". A conclusão vem primeiro, o contexto depois
+4. **Termina sem pedir nada?** "É isso" não leva a lugar nenhum. Fechar sempre com uma ação: comentar, compartilhar, salvar, seguir ou clicar
+
+**Para o Guilherme:**
+- O "olha só" do começo dos vídeos de 25/11 é contexto antes da informação: cortar na edição e abrir direto na frase forte
+- CTA sem automação de DM (regra da [[estrategia]]): "manda para o seu sócio", "salva para a próxima campanha", "comenta o que você faria", "segue para ver o próximo episódio". Nada de "comenta X que eu te mando"
