@@ -12,4 +12,5 @@ Depois da revisão de SEO e de busca por IA de 01/12 ([[04-clientes/hub3ps/site-
 
 - **Google Search Console:** adicionar `https://www.guimiguel.site/` (o mais simples é a verificação por DNS no domínio), e enviar `https://www.guimiguel.site/sitemap.xml`
 - **Bing Webmaster Tools:** dá para importar direto do Search Console. O Bing é a base da busca do ChatGPT
+- **Teste de resultados avançados** do Google (search.google.com/test/rich-results) na home: confirma os dados estruturados (Person, ProfessionalService e FAQPage)
 - O Claude pode fazer o resto pelo Chrome depois do login, e conferir a indexação uma semana depois
