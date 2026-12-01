@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-01 · hub3ps · guimiguel.site preparado para SEO e busca por IA: schema.org, canônica, OG, robots.txt, sitemap.xml e llms.txt, publicado e conferido; tarefa de cadastrar no Search Console e no Bing · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · churrascodaelite · WhatsApp diário: mensagens de 30/11 registradas (cartão bloqueou o pagamento da conta de anúncio, pago de novo pelo Guilherme às 15h59; Lucas diz que não saiu venda até 17h15; reunião para estruturar o funil a partir de 02/12, horário a combinar); 2 tarefas atualizadas, cliente.md atualizado · `04-clientes/churrascodaelite/fontes/2026-12-01-whatsapp-grupo.md`
 - 2026-12-01 · marjorie · WhatsApp diário: a coleta trouxe as mensagens de 30/11, 10h39 a 11h15, já registradas na sessão de operação de 30/11; nada gravado de novo para não duplicar · `04-clientes/marjorie/fontes/2026-11-30-whatsapp-grupo-2.md`
 - 2026-11-30 · hub3ps · Planilha de leads do guimiguel.site com a aba Visitas (uma linha por pessoa) e gravação separada do recálculo; Apps Script republicado pelo Guilherme e testado em produção · `04-clientes/hub3ps/site-guimiguel.md`

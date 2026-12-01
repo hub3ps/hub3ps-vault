@@ -1,7 +1,7 @@
 ---
 tipo: site
 cliente: hub3ps
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 autor: claude
 ---
 # Site guimiguel.site
@@ -39,6 +39,15 @@ Pedido do Guilherme em 30/11: saber quem começou a preencher e onde parou.
 - A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
 - Em pt-PT, o formulário mostra faturação e orçamento em euro e aceita telefone com indicativo (+351). A planilha e o WhatsApp recebem os valores em euro
 
+## SEO e busca por IA (desde 01/12/2026)
+Pedido do Guilherme em 30/11: o site preparado para o Google e para buscas e indicações por IA.
+- **Título:** "Guilherme Miguel · Gestor de tráfego pago e IA". Canônica em `https://www.guimiguel.site/`, que junta o sem www, o `bio.hub3ps.com` e os links com `?aplicar` e UTM
+- **Dados estruturados (schema.org):** `Person`, `ProfessionalService` (serviços, países atendidos, Instagram) e `WebSite` no `index.html`. O `FAQPage` é gerado pelo `build.py` a partir das perguntas da página: pergunta nova no FAQ entra sozinha no schema
+- **`robots.txt`** libera por nome os robôs de busca e de IA (Google, Bing, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended e outros) e aponta o sitemap. **`sitemap.xml`** gerado no build, com a data do dia
+- **`llms.txt`:** resumo do site para IAs, na raiz da fonte. **Texto novo no site que mude o que está nele precisa ser atualizado lá também**, só com o que está no site
+- **Compartilhamento:** OG e card do X com URL e imagem absolutas. A foto tem 288 px: a prévia sai pequena; uma imagem 1200x630 melhoraria
+- **Falta:** cadastrar no Google Search Console e no Bing Webmaster Tools (o Bing alimenta a busca do ChatGPT), com o login do Guilherme ([[08-tarefas/notas/hub3ps - Cadastrar o guimiguel.site no Google Search Console e no Bing|tarefa]]). O pt-PT troca o texto por JavaScript e não é visto pelos buscadores: para ranquear em Portugal, precisaria de URL própria (`/pt-pt/`)
+
 ## Pixel
 `guimiguelmkt` (`1107822155310882`), na BM Hub3Ps (`1646408873143171`). Só navegador, sem CAPI.
 
@@ -61,6 +70,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · SEO e busca por IA: schema.org (Person, ProfessionalService, WebSite e FAQPage gerado), canônica, OG e card do X, `robots.txt`, `sitemap.xml` e `llms.txt`; publicado e conferido no ar
 - 2026-11-30 · aba Visitas e gravação que não espera o recálculo; menu Funil na planilha; testado em produção com `?teste`
 - 2026-11-30 · funil do formulário na planilha (Funil e Resumo) e no Pixel, modo `?teste`; testado em produção sem Pixel (commit `e732f32`)
 - 2026-11-30 · fonte movida para `agencia_marketing/clients/hub3ps/site-guimiguel/` e versionada (commit `d6a8834`)
