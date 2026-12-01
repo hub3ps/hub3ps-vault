@@ -67,7 +67,7 @@ O que o agente faz fica num runbook do vault, `03-processos/agente-da-manha.md`,
 
 ### Etapa 6 · Fechamento
 - [ ] 6.1 Organograma no Miro, versão 6, com o agente da manhã
-- [ ] 6.2 Nota de conteúdo para o Instagram em `04-clientes/hub3ps/conteudo/`, contando o antes e o depois
+- [ ] 6.2 Nota de conteúdo para o Instagram em `04-clientes/hub3ps/guimiguelmkt/pautas/`, contando o antes e o depois
 
 **Fica para depois, porque precisa de você coluna a coluna:** validar os 8 playbooks, que seguem em rascunho.
 
