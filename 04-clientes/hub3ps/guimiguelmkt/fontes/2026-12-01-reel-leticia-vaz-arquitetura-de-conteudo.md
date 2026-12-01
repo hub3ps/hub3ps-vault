@@ -26,7 +26,7 @@ Reel mandado pelo Guilherme em 01/12/2026: [instagram.com/reel/Dfznl4nvBpK](http
 **Três objetivos:**
 1. Ser referência em tráfego pago operado com IA, para quem anuncia
 2. Trazer clientes para a operação (o [[04-clientes/hub3ps/site-guimiguel|site]] de captação)
-3. Depois: produto para gestores de tráfego (ebook ou aula, ver [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina|série do WhatsApp]])
+3. Depois: produto para gestores de tráfego (ebook ou aula, ver [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina|série do WhatsApp]])
 
 **Associações:** "opera sozinho com IA", "sem enrolação nos números", "olha o que acontece depois do clique"
 

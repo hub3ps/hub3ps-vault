@@ -35,7 +35,7 @@ Vídeo do TikTok mandado pelo Guilherme em 26/11/2026: [tiktok.com/@leticiavazlv
 
 **Como as duas referências se juntam:** os 6 itens do Julio dizem o assunto (história, crença, ícones, rituais, vocabulário, inimigo). A grade da Letícia diz quando e para quê. Exemplo: o "inimigo em comum" rende contradição de segunda e conversão de quinta; os rituais rendem a sexta.
 
-**Conversão aqui não é vender curso:** é levar ao contato da bio ("Para projetos e contato 👇"). O produto para gestor (ebook ou aula, ver [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina|série do WhatsApp]]) ainda não existe.
+**Conversão aqui não é vender curso:** é levar ao contato da bio ("Para projetos e contato 👇"). O produto para gestor (ebook ou aula, ver [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina|série do WhatsApp]]) ainda não existe.
 
 **O CTA "responde QUERO que eu te mando no direct"** do vídeo dela só serve com entrega automática de DM (decisão de 17/11: sem automação, não usar).
 

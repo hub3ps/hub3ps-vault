@@ -19,9 +19,10 @@ Gestor de tráfego desde 2018, com mais de R$ 15 milhões investidos em Meta Ads
 ## Experiência
 **Autônomo · Tráfego pago, marketing digital e IA** · 2018 até hoje
 - Gestão de Meta Ads e Google Ads em contas de investimento alto, lançamentos e campanhas de vendas.
-- Numa conta de vendas, R$ 341.170,33 investidos entre 05/2022 e 08/2024; a campanha principal fez 16.385 compras a R$ 18,67.
+- Ecommerce: R$ 341.170,33 investidos entre 05/2022 e 08/2024; a campanha principal fez 16.385 compras a R$ 18,67.
 - Tracking e mensuração: GA4, GTM, Pixel, API de Conversões, UTM, Looker Studio.
-- Grupo de clínicas odontológicas na Nova Zelândia, desde 03/2025: Meta Ads, Google Ads e relatório automático com IA (Ads Ops).
+- Fitness: custo por cadastro de R$ 14,92 para R$ 8,64 na Meta (-42%) e cadastros de 2.082 para 3.741, de 11/2024 a 02/2025.
+- Grupo de clínicas odontológicas na Nova Zelândia: Meta Ads, Google Ads e relatório automático com IA (Ads Ops).
 - Tech Provider da Meta desde 11/2026, com a API oficial do WhatsApp.
 
 ## Projetos de IA

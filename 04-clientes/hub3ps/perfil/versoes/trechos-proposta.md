@@ -15,7 +15,9 @@ Sou o Guilherme, gestor de tráfego desde 2018, com mais de R$ 15 milhões inves
 Gerencio Meta Ads e Google Ads desde 2018, com mais de R$ 15 milhões investidos e clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia. Já trabalhei com mercado financeiro, infoproduto, saúde, fitness e SaaS. Faço tudo sozinho e com IA: campanha, tracking, LP e relatório, sem repassar seu projeto para um júnior.
 
 ## Prova
-Numa conta de vendas, a campanha principal fez 16.385 compras a R$ 18,67 cada, com R$ 341.170,33 investidos entre 05/2022 e 08/2024.
+Num ecommerce, a campanha principal fez 16.385 compras a R$ 18,67 cada, com R$ 341.170,33 investidos entre 05/2022 e 08/2024.
+
+Num cliente de fitness, de novembro de 2024 a fevereiro de 2025, o custo por cadastro na Meta caiu de R$ 14,92 para R$ 8,64, e os cadastros foram de 2.082 para 3.741.
 
 ## Infoproduto
 Em infoproduto, ajudei clientes a passar dos 7 dígitos.
@@ -24,4 +26,4 @@ Em infoproduto, ajudei clientes a passar dos 7 dígitos.
 Além do anúncio, construo o que está em volta: tracking com API de Conversões, landing page, agente de IA no WhatsApp e relatório automático. Sou Tech Provider da Meta.
 
 ## Exterior
-Atendo clientes nos EUA, em Portugal e na Nova Zelândia. TODO: em que idiomas o Guilherme atende.
+Atendo em português, no Brasil e fora dele: já tive clientes nos EUA, em Portugal e na Nova Zelândia.

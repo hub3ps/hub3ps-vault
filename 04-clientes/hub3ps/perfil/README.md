@@ -6,7 +6,7 @@ autor: claude
 ---
 # Perfil do Guilherme · trajetória e resultados
 
-> **Estado atual:** fonte montada em 01/12/2026 a partir do vault, do Drive e da entrevista com o Guilherme. Faltam: o uso público de cada resultado, o fim do trabalho com o grupo odontológico da Nova Zelândia e os depoimentos.
+> **Estado atual:** fonte montada em 01/12/2026 a partir do vault, do Drive e da entrevista com o Guilherme. Resultados liberados para público: CA02 (ecommerce) e MFIT na Meta (fitness). Faltam os depoimentos e mapear com calma os resultados dos clientes de 2025 e 2026.
 
 Fonte única da carreira do Guilherme. Serve a [[04-clientes/hub3ps/cliente|captação]], o [[04-clientes/hub3ps/guimiguelmkt/README|@guimiguelmkt]], as propostas de `05-comercial/` e a prospecção ativa. Ninguém reescreve trajetória ou número em outro lugar: copia daqui ou linka.
 

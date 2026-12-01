@@ -35,11 +35,11 @@ Todos aconteceram e estão registrados no vault. O que é de cliente só entra s
 
 | Prova | Data | Onde está | Cuidado |
 |---|---|---|---|
-| Evento de Lead criado direto pelo MCP da Meta, sem programador, numa página sem tela de obrigado | 09/11/2026 | [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina#Ganchos que surgiram no caminho\|série do WhatsApp]] | "uma cliente", sem nome |
+| Evento de Lead criado direto pelo MCP da Meta, sem programador, numa página sem tela de obrigado | 09/11/2026 | [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina#Ganchos que surgiram no caminho\|série do WhatsApp]] | "uma cliente", sem nome |
 | Campanhas de dois clientes renomeadas no padrão da agência pelo Claude, e fichas atualizadas | 11/11/2026 | [[00-sistema/log-operacoes]] | sem nome de cliente |
-| O Claude lê os grupos de WhatsApp dos clientes às 8h e me manda o resumo, com rascunho pronto | desde 09/11/2026 | [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina\|série do WhatsApp]] | nada de print de grupo |
+| O Claude lê os grupos de WhatsApp dos clientes às 8h e me manda o resumo, com rascunho pronto | desde 09/11/2026 | [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina\|série do WhatsApp]] | nada de print de grupo |
 | Painel de cliente padrão, organizado no Método 3Ps, com a Performance como um dos Ps | 10/11/2026 | [[01-agencia/metodo-3ps]] | ainda é protótipo |
-| O que a IA não decide sozinha: a visita ao perfil mais barata foi a que menos virou seguidor | 06 a 09/11/2026 | [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina#Ganchos que surgiram no caminho\|série do WhatsApp]] | número só com o ok da cliente |
+| O que a IA não decide sozinha: a visita ao perfil mais barata foi a que menos virou seguidor | 06 a 09/11/2026 | [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina#Ganchos que surgiram no caminho\|série do WhatsApp]] | número só com o ok da cliente |
 
 **Ponte com o Método 3Ps:** a tese da referência ("gestor de performance, ponta a ponta") é o que a Hub3Ps já chama de Produto, Posicionamento e Performance. O Guilherme pode fechar com a dele: tráfego é só uma parte do terceiro P.
 

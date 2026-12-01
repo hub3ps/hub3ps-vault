@@ -14,7 +14,7 @@ Gestor de tráfego pago e IA | Meta Ads e Google Ads desde 2018 | Agentes de IA 
 ## Sobre
 Gerencio anúncios no Meta Ads e no Google Ads desde 2018. Somando as contas por onde passei, já são mais de R$ 15 milhões investidos, para clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia.
 
-Trabalhei com mercado financeiro, infoproduto, saúde, fitness, academia, SaaS e mídia local. Em infoproduto, ajudei clientes a passar dos 7 dígitos. Numa conta de vendas, a campanha principal fez 16.385 compras a R$ 18,67 cada.
+Trabalhei com mercado financeiro, infoproduto, saúde, fitness, academia, SaaS e mídia local. Em infoproduto, ajudei clientes a passar dos 7 dígitos. Num ecommerce, a campanha principal fez 16.385 compras a R$ 18,67 cada. Num cliente de fitness, o custo por cadastro na Meta caiu de R$ 14,92 para R$ 8,64 (-42%).
 
 Hoje toco a operação inteira sozinho, com IA: estratégia, campanha, tracking (GA4, GTM, Pixel e API de Conversões), landing page e relatório. Também construo agentes de IA para WhatsApp e automações com n8n, Python e Supabase, e sou Tech Provider da Meta para a API oficial do WhatsApp.
 

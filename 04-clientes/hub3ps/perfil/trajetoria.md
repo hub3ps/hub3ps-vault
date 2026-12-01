@@ -19,7 +19,7 @@ Fontes: carrossel de 29/10/2026 ([[04-clientes/hub3ps/guimiguelmkt/posicionament
 - **Mercado financeiro** foi o nicho com mais experiência até 2024 ("Leia aqui", 26/08/2024).
 - **03/05/2022 a 26/08/2024:** conta CA02 com R$ 341.170,33 investidos (ver [[resultados]]).
 - **2024 e 2025:** MFIT Personal, fitness, Meta e Google Ads (relatório de 20/02/2025).
-- **Março de 2025:** começa o tráfego pago de Meta Ads e Google Ads de um grupo odontológico da Nova Zelândia (Guilherme, 01/12/2026). Para ele construiu o Ads Ops, análise de campanhas com IA (currículo).
+- **Março de 2025 até cerca de setembro de 2026:** tráfego pago de Meta Ads e Google Ads de um grupo odontológico da Nova Zelândia (Guilherme, 01/12/2026: atendeu "até uns 3 meses atrás"). Para ele construiu o Ads Ops, análise de campanhas com IA (currículo). A data de término não vai a público.
 - **2025:** abre um novo escritório. Um ano depois volta a trabalhar de casa (carrossel).
 - **2025:** Jovem Pan News de Itajaí, seguidores e grupo (relatório de 13/10/2025).
 - **2025 até hoje:** DS Muay Thai Squad, academia nos EUA (vault).
@@ -27,11 +27,14 @@ Fontes: carrossel de 29/10/2026 ([[04-clientes/hub3ps/guimiguelmkt/posicionament
 - **11/11/2026:** Hub3Ps vira a marca e o método dele, não uma agência. Trabalha sozinho, com IA ([[04-clientes/hub3ps/cliente|hub3ps]]).
 - **17/11/2026:** app aprovado pela Meta como Tech Provider; a API oficial do WhatsApp passa a rodar por ele (nota da Apex).
 
+## Como trabalha
+- Atende só em português (Guilherme, 01/12/2026). Clientes no exterior são falantes de português.
+- Só contrato PJ de prestação de serviço, sempre com mais de um cliente ao mesmo tempo. Não busca emprego nem exclusividade (Guilherme, 01/12/2026).
+
 ## Formação
 - Publicidade e Propaganda, superior incompleto, até o 7º período (currículo).
 
 ## Lacunas
 - TODO: ano em que entrou na multinacional, em que pediu demissão e em que abriu o escritório de dropshipping.
 - TODO: se o tráfego para clientes, desde 2018, andou junto com o dropshipping ou veio depois.
-- TODO: até quando durou o trabalho com o grupo odontológico da Nova Zelândia (a pasta está em "Clientes Inativos" no Drive).
 - TODO: ano do novo escritório e da volta para casa.

@@ -27,7 +27,7 @@ Dois públicos, um vídeo para cada:
 | Público | O que ele quer | Para onde leva |
 |---|---|---|
 | **Dono de negócio** | anúncio que vende, e saber se o gestor dele está fazendo o trabalho | cliente da agência |
-| **Gestor de tráfego** | operar como o Guilherme: mais clientes, com IA, sem perder qualidade | o produto (ebook ou aula, ver [[04-clientes/hub3ps/conteudo/serie-whatsapp-na-rotina\|série do WhatsApp]]) |
+| **Gestor de tráfego** | operar como o Guilherme: mais clientes, com IA, sem perder qualidade | o produto (ebook ou aula, ver [[04-clientes/hub3ps/guimiguelmkt/pautas/serie-whatsapp-na-rotina\|série do WhatsApp]]) |
 
 TODO: decidir se o perfil fica com os dois públicos ou escolhe um. A bio hoje fala com o dono de negócio, e os bastidores, com o gestor.
 
@@ -66,4 +66,4 @@ Sugeridos junto: nome do perfil só "Guilherme Miguel" (ou "Guilherme Miguel | T
 TODO: validar com o Guilherme. Proposta a partir do que já foi publicado:
 1. **Trajetória e bastidores pessoais**: o que mais trouxe seguidor até aqui
 2. **Tráfego para quem paga o anúncio**: o que o dono de negócio precisa saber
-3. **Operação com IA**: os bastidores do [[04-clientes/hub3ps/conteudo/README|banco de pautas]]
+3. **Operação com IA**: os bastidores do [[04-clientes/hub3ps/guimiguelmkt/pautas/README|banco de pautas]]

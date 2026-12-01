@@ -14,10 +14,10 @@ Fontes: pastas de clientes do Drive ("1. CLIENTES ATIVOS", de 09/10/2020, e "Cli
 | 2020 e 2021 | SDT8, SDT9 | TODO | tráfego | planilhas de resultado no Drive |
 | 2021 a 2023 | ADS NA PRÁTICA, GMX, Guilherme Santos, Tanz Marketing, Day Trade, B2X | mercado financeiro e infoproduto. TODO: confirmar quais são de qual | tráfego | pastas em Clientes Inativos |
 | 2021 a 2023 | Thai Champions, LuanBBQ, Kapforte | luta, churrasco, TODO | tráfego | pastas em Clientes Inativos |
-| 2022 a 2024 | conta CA02 | TODO | tráfego, campanha de vendas | print na pasta RESULTADOS |
+| 2022 a 2024 | conta CA02 | ecommerce | tráfego, campanha de vendas | print na pasta RESULTADOS |
 | até 08/2024 | produtor na Eduzz | infoproduto | tráfego | print na pasta RESULTADOS |
 | 2024 e 2025 | MFIT Personal | fitness, BR e PT | Meta e Google Ads | relatório de 20/02/2025 |
-| 03/2025 a TODO | grupo odontológico da Nova Zelândia: Naenae Dental, Hutt Dental Hub, ClearChange Aligners, Hutt Dental Implant Centre, Wainui Dental, Dental Reflections, Shortland Dental, iDD Dental Lab | saúde, odontologia | Meta e Google Ads; Ads Ops com IA | Guilherme, 01/12/2026; currículo |
+| 03/2025 a cerca de 09/2026 | grupo odontológico da Nova Zelândia: Naenae Dental, Hutt Dental Hub, ClearChange Aligners, Hutt Dental Implant Centre, Wainui Dental, Dental Reflections, Shortland Dental, iDD Dental Lab | saúde, odontologia | Meta e Google Ads; Ads Ops com IA | Guilherme, 01/12/2026; currículo |
 | 2025 | Gabriel Stroppa, WinByt | TODO | TODO | pastas no Drive |
 | 2025 | Jovem Pan News (Itajaí) | mídia local | Meta Ads, seguidores e grupo | relatório de 13/10/2025 |
 | 2025 até hoje | [[04-clientes/dsmuaythai/cliente\|DS Muay Thai Squad]] | academia, EUA | tráfego, LP | vault |

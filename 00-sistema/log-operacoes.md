@@ -7,6 +7,8 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-01 · hub3ps · Perfil do Guilherme montado com entrevista (trajetória, clientes, resultados com permissão de uso, habilidades, depoimentos) e versões LinkedIn, currículo, cases e trechos de proposta; prospecção ativa com estratégia (só PJ, tráfego e IA, só português), plataformas, mensagens, registro, runbook e 7 tarefas; lição sobre resultado só com relatório · `04-clientes/hub3ps/perfil/`, `05-comercial/prospeccao/`, `03-processos/prospeccao-ativa.md`
+- 2026-12-01 · hub3ps · Conteúdo do @guimiguelmkt numa pasta só: `04-clientes/hub3ps/conteudo/` virou `guimiguelmkt/pautas/`, com os links e a regra de bastidores atualizados · `04-clientes/hub3ps/guimiguelmkt/`
 - 2026-12-01 · hub3ps · Formulário do guimiguel.site para Portugal decidido pelo país (conjunto, fuso ou pt-PT), com faixas em euro próprias e +351 automático; o primeiro lead de Portugal tinha caído como não qualificado por ver reais · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · hub3ps · guimiguel.site preparado para SEO e busca por IA: schema.org, canônica, OG, robots.txt, sitemap.xml e llms.txt, publicado e conferido; tarefa de cadastrar no Search Console e no Bing · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · churrascodaelite · WhatsApp diário: mensagens de 30/11 registradas (cartão bloqueou o pagamento da conta de anúncio, pago de novo pelo Guilherme às 15h59; Lucas diz que não saiu venda até 17h15; reunião para estruturar o funil a partir de 02/12, horário a combinar); 2 tarefas atualizadas, cliente.md atualizado · `04-clientes/churrascodaelite/fontes/2026-12-01-whatsapp-grupo.md`
@@ -92,11 +94,11 @@ Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resulta
 - 2026-11-10 · agencia · Migração, micro etapa 1: runbook de criação do hub movido do repo antigo para o vault · `03-processos/novo-hub.md`
 - 2026-11-10 · juria · Folder opção B com a revisão da Isadora: textos dela, Mobiletec embaixo e perguntas em balões de WhatsApp · `04-clientes/juria/log.md`
 - 2026-11-10 · agencia · Organograma do Miro na versão 4: comercial, painel, automações, cliente 0 e stack com o whatsapp-mcp · `01-agencia/suporte.md`
-- 2026-11-10 · hub3ps · Roteiro do Reels da entrada de cliente, fase a fase · `04-clientes/hub3ps/conteudo/serie-entrada-de-cliente.md`
+- 2026-11-10 · hub3ps · Roteiro do Reels da entrada de cliente, fase a fase · `04-clientes/hub3ps/guimiguelmkt/pautas/serie-entrada-de-cliente.md`
 - 2026-11-10 · agencia · Entrada de cliente ganha o passo do grupo do WhatsApp e o runbook de criação do hub · `03-processos/novo-cliente.md`
 - 2026-11-09 · juria · Informativos de segurança no cadastro conferidos no ar e registrados como teste m15 no hub · `04-clientes/juria/fontes/2026-11-09-whatsapp-saulo-seguranca.md`
 - 2026-11-09 · juria · Decisões da reunião de 06/11: segurança no cadastro, site novo em produção e pessoa para gravar conteúdo · `04-clientes/juria/reunioes/2026-11-06-mobiletec.md`
-- 2026-11-09 · hub3ps · Banco de conteúdo do Instagram do Guilherme, com a série do WhatsApp na rotina · `04-clientes/hub3ps/conteudo/`
+- 2026-11-09 · hub3ps · Banco de conteúdo do Instagram do Guilherme, com a série do WhatsApp na rotina · `04-clientes/hub3ps/guimiguelmkt/pautas/`
 - 2026-11-09 · agencia · Mac acorda às 7h50 e fica acordado na rotina WhatsApp diário · `03-processos/whatsapp-diario.md`
 - 2026-11-09 · agencia · Rotina WhatsApp diário: ponte como serviço, grupos por cliente, coleta com transcrição e resumo ao Guilherme às 8h · `03-processos/whatsapp-diario.md`
 - 2026-11-09 · marjorie · Primeira leitura do grupo pela rotina: 64 mensagens de 06 a 09/11, vídeo #28 em espera · `04-clientes/marjorie/log.md`
