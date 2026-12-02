@@ -13,7 +13,7 @@ Coluna "conta": `TODO` até a revisão. Login e senha nunca entram aqui.
 |---|---|---|---|---|---|
 | LinkedIn (perfil, Vagas e mensagens) | rede e vagas | BR e PT | vaga PJ, agência, dono de negócio, conteúdo | sim, linkedin.com/in/guimiguelads | alta |
 | Workana | freela | BR e América Latina | projeto de tráfego e de automação | sim, desde ~05/2026, perfil **reprovado na moderação** e 20% completo (02/12/2026) | alta |
-| 99Freelas | freela | BR | projeto de tráfego e de automação | TODO | alta |
+| 99Freelas | freela | BR | **só IA e automação** (Guilherme, 02/12/2026) | sim, plano gratuito, perfil 100% (02/12/2026) | alta |
 | GetNinjas | serviço local | BR | dono de negócio pedindo marketing | TODO | média |
 | Zaask | serviço local | PT | negócio em Portugal pedindo marketing digital | TODO | média |
 | Fixando | serviço local | PT | negócio em Portugal pedindo marketing digital | TODO | média |
@@ -45,3 +45,12 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - **Cabeçalho salvo em 02/12/2026:** função "Gestor de Tráfego Pago e IA", atividade Marketing e Vendas, R$ 80 por hora (Guilherme aprovou a sugestão do Claude: abaixo da mediana de R$ 96 dos 20 primeiros perfis de Facebook Ads do Brasil, que vão de R$ 35 a R$ 290; subir para R$ 100 a R$ 120 depois das primeiras avaliações)
 - **Falta:** nova moderação. O Guilherme decide entre esperar a revisão normal ou pagar a Moderação Prioritária (BRL 59,90)
 - A Workana não tem a habilidade "Google Ads": o nome lá é "Google AdWords". Também não tem n8n nem automação
+
+### 99Freelas (02/12/2026, lido e editado no Chrome)
+- Antes: perfil 25%, sem título, texto, experiência, áreas nem habilidades. Foto já existia. Membro básico (gratuito), 0 propostas enviadas
+- **Foco só em IA e automação, por decisão do Guilherme em 02/12/2026.** O tráfego pago fica no Workana e no LinkedIn
+- Preenchido pelo Claude: título "Agentes de IA e automação | WhatsApp, n8n e integrações", Sobre você e Experiência com os projetos do currículo (agente da clínica, Ads Ops, Nora, fluxos em n8n), área Criação & Integração com IA, habilidades Chatbot, CRM, Desenvolvimento de API, Integração, Integração de Dados, Inteligência Artificial, PostgreSQL e Python. Perfil foi a 100%
+- Conexões: 20 disponíveis (10 do plano gratuito, que renovam em 02/01/2027, e 10 que não expiram). Cada proposta gasta conexões
+- O 99Freelas não tem n8n, OpenAI nem WhatsApp na lista de habilidades
+- Nickname ainda é o automático (`guilherme-miguel-1796245406400`) e só pode ser trocado uma vez: decisão do Guilherme
+- Portfólio vazio: falta imagem dos projetos de IA (print do painel da clínica, do Ads Ops ou de um fluxo do n8n)
