@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-01 · hub3ps · Formulário do guimiguel.site refeito: perguntas por serviço, faixas novas de faturamento e investimento, contato obrigatório e validado (e-mail, Instagram, site); publicado e testado em produção com `?teste` · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · hub3ps · Agenda própria de chamada de vídeo no formulário do guimiguel.site (Apps Script + Google Agenda + Meet), em prévia na Vercel; teste real de ponta a ponta feito e apagado · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · hub3ps · Perfil do Guilherme montado com entrevista (trajetória, clientes, resultados com permissão de uso, habilidades, depoimentos) e versões LinkedIn, currículo, cases e trechos de proposta; prospecção ativa com estratégia (só PJ, tráfego e IA, só português), plataformas, mensagens, registro, runbook e 7 tarefas; lição sobre resultado só com relatório · `04-clientes/hub3ps/perfil/`, `05-comercial/prospeccao/`, `03-processos/prospeccao-ativa.md`
 - 2026-12-01 · hub3ps · Conteúdo do @guimiguelmkt numa pasta só: `04-clientes/hub3ps/conteudo/` virou `guimiguelmkt/pautas/`, com os links e a regra de bastidores atualizados · `04-clientes/hub3ps/guimiguelmkt/`

@@ -17,7 +17,15 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
 
 ## Formulário e destino do lead
-- 6 perguntas (serviço, segmento, faturamento, investimento ou volume, quando começar, contato). A regra `qualify(lead)` do `config.js` separa qualificado de não qualificado
+- **Perguntas por serviço (desde 01/12, aprovado pelo Guilherme):** serviço primeiro, depois um ramo próprio
+  - Automações com IA: o que quer automatizar (várias opções: atendimento, vendas e CRM, cobrança, operação, conteúdo) e clientes por mês (até 30, 30 a 100, 100 a 500, 500+)
+  - Agente de IA no WhatsApp: atendimentos por dia (até 10, 10 a 50, 50 a 200, 200+) e canais (várias opções)
+  - Estrutura completa e Ainda não sei: atendimentos por dia
+  - Depois, para todos: segmento, faturamento, investimento em anúncios (só para tráfego, estrutura completa e ainda não sei), quando quer começar e contato
+- **Faixas do Brasil:** faturamento até R$ 30 mil, 30 a 100 mil, 100 a 400 mil, 400 mil a 1 milhão, acima de 1 milhão; investimento ainda não, até R$ 3 mil, 3 a 10 mil, 10 a 30 mil, acima de 30 mil. Sem etapa de preço do serviço (decisão do Guilherme em 01/12, "por enquanto")
+- **Qualificação (`qualify(lead)` no `config.js`):** não qualifica quem só está pesquisando, nem quem fatura na menor faixa e ao mesmo tempo não investe ou investe na menor faixa, ou tem o menor volume (atendimentos ou clientes)
+- **Contato obrigatório e conferido:** nome e sobrenome; WhatsApp válido (DDD real e celular com 9 no Brasil, 9 dígitos em Portugal), gravado no formato internacional; e-mail com formato, correção de erro comum (gmial, hotmal) e domínio que recebe e-mail (consulta MX no dns.google, deixa passar se a consulta falhar); Instagram virando @ ou "Não tenho Instagram"; site ou "Não tenho site"
+- **Planilha Leads:** colunas novas E-mail, Instagram, Site, O que quer automatizar, Clientes por mês, Canais de atendimento. A "Pergunta nº" do Funil varia conforme o serviço; o Resumo conta as etapas pelo nome da pergunta
 - **Planilha:** todo lead, qualificado ou não, vai para [Leads | guimiguel.site](https://docs.google.com/spreadsheets/d/1Zr94Ohehb4PTlZbJvDJ-fptOlNcOU52TciNznz_Xkik/edit), na pasta da Hub3Ps no Drive, pelo Apps Script `integracoes/google-sheets-leads.gs`, implantado pelo Guilherme em 30/11
 - **WhatsApp:** o qualificado vê o botão com as respostas na mensagem e uma linha `Ref:` com `utm_campaign · utm_content`. O não qualificado é levado ao Instagram
 - **UTM e `fbclid`:** guardados na sessão e gravados na planilha (desde 30/11)
@@ -46,7 +54,7 @@ Pedido do Guilherme em 01/12: o lead qualificado agenda uma chamada de vídeo di
 - **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Abre no idioma do aparelho (pedido do Guilherme em 30/11): vale a escolha salva no seletor; sem ela, o primeiro português da lista do aparelho (pt-PT ou pt-BR); se o aparelho diz só "pt" ou não está em português, o fuso de Portugal decide; no resto, pt-BR
 - A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
 - **Mercado é separado do idioma (desde 01/12):** o formulário trata como Portugal quem vem do conjunto de Portugal (`utm_term` com "portugal"), quem está no fuso de Portugal ou quem tem o site em pt-PT. Para essa pessoa: faixas em euro próprias, telefone com +351 acrescentado sozinho em número de 9 dígitos, mesmo com o aparelho em pt-BR. Motivo: o primeiro lead de Portugal (Ronaldo, 01/12) tinha o celular em pt-BR, viu os valores em reais e saiu como não qualificado
-- **Faixas de Portugal** (aprovadas pelo Guilherme em 01/12), com as mesmas chaves do Brasil: faturação até 5 mil €, 5 a 15 mil €, 15 a 50 mil €, acima de 50 mil €; investimento ainda não, até 300 €, 300 a 1.000 €, 1.000 a 3.000 €, acima de 3.000 €. Não qualifica quem fatura até 5 mil € e investe até 300 € ou ainda não investe
+- **Faixas de Portugal** (refeitas em 01/12 junto com as do Brasil, mesmas chaves): faturação até 10 mil €, 10 a 30 mil €, 30 a 100 mil €, 100 a 300 mil €, acima de 300 mil €; investimento ainda não, até 1.000 €, 1.000 a 3.000 €, 3.000 a 10.000 €, acima de 10.000 €
 - Em pt-PT, "Infoprodutos" aparece como "Cursos e produtos digitais"
 
 ## SEO e busca por IA (desde 01/12/2026)
@@ -80,6 +88,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · formulário refeito: perguntas por serviço (automação e agente com perguntas próprias), faixas maiores de faturamento e investimento, contato obrigatório e conferido com e-mail, Instagram e site; Apps Script e site publicados, lead de teste conferido na planilha com as colunas novas
 - 2026-12-01 · agenda de chamada para o qualificado, em prévia (`?agenda`); agendamento real de teste conferido na agenda e na planilha e apagado em seguida
 - 2026-12-01 · formulário de Portugal pelo país, não pelo idioma: faixas em euro próprias, +351 automático; testado como visitante de Portugal com aparelho pt-BR
 - 2026-12-01 · SEO e busca por IA: schema.org (Person, ProfessionalService, WebSite e FAQPage gerado), canônica, OG e card do X, `robots.txt`, `sitemap.xml` e `llms.txt`; publicado e conferido no ar
