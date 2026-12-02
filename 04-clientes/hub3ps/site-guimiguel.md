@@ -87,9 +87,11 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - "Tech Provider da Meta, com a API oficial do WhatsApp": o app da Hub3Ps foi aprovado em 17/11/2026 ([[08-tarefas/notas/apex - App da Hub3Ps aprovado pela Meta como Tech Provider|tarefa]]). **Não chamar de "parceiro da Meta"**: é outro programa da Meta
 - Símbolo da Meta, em azul, ao lado da frase do Tech Provider no topo (pedido do Guilherme em 30/11, que consultou as regras de marca da Meta)
 - "+R$ 15 milhões investidos": confirmado pelo Guilherme em 27/11
-- Depoimentos e cases: TODO, só reais e com autorização
+- Cases: [MFit Personal](https://www.guimiguel.site/cases/mfit/), em `cases/mfit/index.html`, no ar desde 01/12/2026, com o nome do cliente autorizado pelo Guilherme. Números do relatório de desempenho da MFit ([[04-clientes/hub3ps/perfil/resultados|resultados]]). Página nova entra na lista `PAGES` do `build.py`, que a copia e põe no sitemap. Só em pt-BR, sem a troca de idioma. A página inicial ainda não tem link para ela
+- Depoimentos: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · case da MFit em `/cases/mfit/`: resultados de Meta e Google, custo mês a mês e a estratégia em 6 pontos; build com `PAGES`; publicado e conferido no ar, no desktop e no celular (commit `11c0d97`)
 - 2026-12-01 · agenda ligada para todos; nome sem sobrenome; e-mail mais rígido sem barrar domínio próprio; agenda redesenhada; testado em produção (commit `1bb3bca`)
 - 2026-12-01 · formulário refeito: perguntas por serviço (automação e agente com perguntas próprias), faixas maiores de faturamento e investimento, contato obrigatório e conferido com e-mail, Instagram e site; Apps Script e site publicados, lead de teste conferido na planilha com as colunas novas
 - 2026-12-01 · agenda de chamada para o qualificado, em prévia (`?agenda`); agendamento real de teste conferido na agenda e na planilha e apagado em seguida

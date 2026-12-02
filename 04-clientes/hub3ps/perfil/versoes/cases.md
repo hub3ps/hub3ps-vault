@@ -15,11 +15,15 @@ Cases sem nome de cliente, só com o nicho. Entra aqui só resultado com "sim" e
 - **Resultado:** a campanha de vendas fez 16.385 compras, a R$ 18,67 cada.
 - **Prova:** print do Gerenciador, que pode ser mostrado.
 
-## Case 2 · Custo por cadastro 42% menor
-- **Nicho:** fitness
+## Case 2 · MFit Personal: custo por cadastro de R$ 14,92 para R$ 8,64
+Página no ar: https://www.guimiguel.site/cases/mfit/ (01/12/2026). Nome liberado pelo Guilherme.
+
+- **Nicho:** SaaS de fitness, app para personal trainers
 - **Período:** 01/11/2024 a 11/02/2025, contra 21/07 a 31/10/2024
 - **Investimento:** R$ 32.317,81 na Meta
 - **Resultado:** cadastros de 2.082 para 3.741 (+79,68%) e custo por cadastro de R$ 14,92 para R$ 8,64.
+- **Google Ads:** conversões de 8.687 para 13.848 (+59,41%) e custo por conversão de R$ 7,99 para R$ 5,01 (-37,3%), com R$ 63.786,67.
+- **Estratégia (montada a partir dos documentos da MFit no Drive; o Guilherme confere):** Meta e Google, inclusive YouTube, otimizando pelo cadastro; oferta "1 mês por R$ 1" com página própria; reconquista de cancelados; criativos por ângulo (dor do personal, suporte, oferta, app em primeira pessoa); textos em lote; relatório por período.
 - **Prova:** relatório de análise de desempenho do período.
 
 Outros cases entram depois que os resultados forem mapeados com calma ([[../resultados#A mapear com calma]]).
