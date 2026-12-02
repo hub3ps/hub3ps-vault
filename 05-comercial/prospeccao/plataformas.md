@@ -21,7 +21,8 @@ Coluna "conta": `TODO` até a revisão. Login e senha nunca entram aqui.
 | Remotar | vagas remotas | BR | vaga PJ remota | TODO | média |
 | Indeed, InfoJobs, Catho, Vagas.com | vagas | BR | vaga PJ de gestor de tráfego, com filtro de PJ | TODO | baixa |
 | Grupos de gestores e de n8n (WhatsApp, Facebook, Discord) | comunidade | BR | agência terceirizando, projeto de automação | TODO | baixa |
-| Upwork, Fiverr, Freelancer | freela global | mundo | quase tudo em inglês: fora, já que ele atende só em português | TODO | fora |
+| Upwork | freela global | mundo | tráfego e IA, mirando clientes que falam português (Guilherme, 02/12/2026) | sim, revisado em 02/12/2026, 106 Connects | média |
+| Fiverr, Freelancer | freela global | mundo | quase tudo em inglês: fora, já que ele atende só em português | TODO | fora |
 
 ## Revisão de cada conta
 Para cada plataforma com conta:
@@ -54,3 +55,13 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - O 99Freelas não tem n8n, OpenAI nem WhatsApp na lista de habilidades
 - Nickname ainda é o automático (`guilherme-miguel-1796245406400`) e só pode ser trocado uma vez: decisão do Guilherme
 - Portfólio vazio: falta imagem dos projetos de IA (print do painel da clínica, do Ads Ops ou de um fluxo do n8n)
+
+### Upwork (02/12/2026, lido no Chrome)
+- Perfil em inglês, título "Traffic Manager", US$ 30 por hora, identidade verificada, 106 Connects
+- Idiomas: inglês básico e português nativo
+- Texto diz "5 years of experience" e "over $1.5 million in ad spend" e cita TikTok Ads: **não bate** com [[04-clientes/hub3ps/perfil/resultados|resultados]] (8 anos, mais de R$ 15 milhões, sem TikTok registrado)
+- Sem portfólio, sem histórico de trabalho e sem histórico de emprego. 11 habilidades de Meta, Google e marketing
+- Na estratégia de 01/12 o Upwork estava "fora" por ser em inglês. O Guilherme pediu para revisar mesmo assim em 02/12
+- **Revisado em 02/12/2026 pelo Claude, foco em tráfego e IA (Guilherme):** título "Paid Traffic Manager & AI Automation | Meta Ads and Google Ads", texto novo em inglês com os números de [[04-clientes/hub3ps/perfil/resultados|resultados]] (R$ 15 milhões escrito em reais, sem converter para dólar), sem TikTok, dizendo que atende clientes que falam português, no Brasil e em Portugal. Preço de US$ 30 para US$ 35 por hora (sugestão do Claude). Habilidades novas: n8n, AI Chatbot, AI Agent Development, WhatsApp, Marketing Automation e Google Tag Manager (17 de 20). Dois projetos publicados no portfólio: MFit e ecommerce da CA02
+- O título do Upwork corta em cerca de 70 caracteres
+- Falta: histórico de emprego, vídeo de apresentação e decidir se liga "Open for work"
