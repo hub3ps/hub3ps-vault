@@ -11,7 +11,7 @@ Coluna "conta": `TODO` até a revisão. Login e senha nunca entram aqui.
 
 | Plataforma | Tipo | Onde | Serve para | Conta | Prioridade |
 |---|---|---|---|---|---|
-| LinkedIn (perfil, Vagas e mensagens) | rede e vagas | BR e PT | vaga PJ, agência, dono de negócio, conteúdo | sim, linkedin.com/in/guimiguelads | alta |
+| LinkedIn (perfil, Vagas e mensagens) | rede e vagas | BR e PT | vaga PJ, agência, dono de negócio, conteúdo | sim, linkedin.com/in/guimiguelmkt (o endereço antigo guimiguelads redireciona) | alta |
 | Workana | freela | BR e América Latina | projeto de tráfego e de automação | sim, desde ~05/2026, perfil **reprovado na moderação** e 20% completo (02/12/2026) | alta |
 | 99Freelas | freela | BR | **só IA e automação** (Guilherme, 02/12/2026) | sim, plano gratuito, perfil 100% (02/12/2026) | alta |
 | GetNinjas | serviço local | BR | dono de negócio pedindo marketing | TODO | média |
@@ -65,3 +65,11 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - **Revisado em 02/12/2026 pelo Claude, foco em tráfego e IA (Guilherme):** título "Paid Traffic Manager & AI Automation | Meta Ads and Google Ads", texto novo em inglês com os números de [[04-clientes/hub3ps/perfil/resultados|resultados]] (R$ 15 milhões escrito em reais, sem converter para dólar), sem TikTok, dizendo que atende clientes que falam português, no Brasil e em Portugal. Preço de US$ 30 para US$ 35 por hora (sugestão do Claude). Habilidades novas: n8n, AI Chatbot, AI Agent Development, WhatsApp, Marketing Automation e Google Tag Manager (17 de 20). Dois projetos publicados no portfólio: MFit e ecommerce da CA02
 - O título do Upwork corta em cerca de 70 caracteres
 - Falta: histórico de emprego, vídeo de apresentação e decidir se liga "Open for work"
+
+### LinkedIn (02/12/2026, lido no Chrome)
+- Endereço atual: linkedin.com/in/guimiguelmkt. O guimiguelads, que está no currículo, redireciona para ele
+- Título: "Especialista em Marketing e IA | Gestor de Tráfego (Google e Meta Ads) + Agentes de IA e Automação | +8 anos e +R$ 15M em mídia". Capa "IA + Marketing = Performance". Página de serviços ativa
+- Sobre: bom, mas sem nenhum resultado de cliente e dizendo que o foco é SaaS e infoproduto
+- **Faltam as seções Experiência, Formação, Competências e Destaque.** Por isso aparece em 0 pesquisas nos últimos 7 dias
+- 87 conexões, 92 seguidores, nenhuma publicação recente
+- Aviso vermelho no topo: problema no pagamento do Premium. Só o Guilherme resolve

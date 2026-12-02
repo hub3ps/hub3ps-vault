@@ -6,7 +6,7 @@ autor: claude
 ---
 # Versão LinkedIn
 
-Rascunho de 01/12/2026, feito só com o que tem "sim" em [[../resultados|resultados]]. Nada foi publicado. O perfil é linkedin.com/in/guimiguelads.
+Rascunho de 01/12/2026, feito só com o que tem "sim" em [[../resultados|resultados]]. Nada foi publicado. O perfil é linkedin.com/in/guimiguelmkt (o antigo guimiguelads redireciona).
 
 ## Título
 Gestor de tráfego pago e IA | Meta Ads e Google Ads desde 2018 | Agentes de IA e automação para operação de marketing
