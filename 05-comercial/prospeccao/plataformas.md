@@ -42,5 +42,6 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - Especialidade errada: "QA Automation", com o título "Freelancer experiente em TI e Programação"
 - Nível IRON, 0 avaliações, 0 certificações
 - **Preenchido em 02/12/2026 pelo Claude, com o OK do Guilherme:** Sobre mim (texto da [[04-clientes/hub3ps/perfil/versoes/trechos-proposta|versão de proposta]]), habilidades Facebook Ads e Google AdWords (5 a 10 anos) e Inteligência artificial (1 a 3 anos), foto do guimiguel.site e 2 projetos no portfólio: case da MFit (2 imagens da página do case) e ecommerce da CA02 (print do Gerenciador). Perfil foi a 70%
-- **Falta:** o cabeçalho. A Workana só salva título e atividade com o preço por hora preenchido. Atividade vai para "Marketing e Vendas" e a função personalizada para "Gestor de Tráfego Pago e IA". Depois, pedir nova moderação
+- **Cabeçalho salvo em 02/12/2026:** função "Gestor de Tráfego Pago e IA", atividade Marketing e Vendas, R$ 80 por hora (Guilherme aprovou a sugestão do Claude: abaixo da mediana de R$ 96 dos 20 primeiros perfis de Facebook Ads do Brasil, que vão de R$ 35 a R$ 290; subir para R$ 100 a R$ 120 depois das primeiras avaliações)
+- **Falta:** nova moderação. O Guilherme decide entre esperar a revisão normal ou pagar a Moderação Prioritária (BRL 59,90)
 - A Workana não tem a habilidade "Google Ads": o nome lá é "Google AdWords". Também não tem n8n nem automação
