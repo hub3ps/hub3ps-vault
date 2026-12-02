@@ -24,7 +24,7 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
   - Depois, para todos: segmento, faturamento, investimento em anúncios (só para tráfego, estrutura completa e ainda não sei), quando quer começar e contato
 - **Faixas do Brasil:** faturamento até R$ 30 mil, 30 a 100 mil, 100 a 400 mil, 400 mil a 1 milhão, acima de 1 milhão; investimento ainda não, até R$ 3 mil, 3 a 10 mil, 10 a 30 mil, acima de 30 mil. Sem etapa de preço do serviço (decisão do Guilherme em 01/12, "por enquanto")
 - **Qualificação (`qualify(lead)` no `config.js`):** não qualifica quem só está pesquisando, nem quem fatura na menor faixa e ao mesmo tempo não investe ou investe na menor faixa, ou tem o menor volume (atendimentos ou clientes)
-- **Contato obrigatório e conferido:** nome e sobrenome; WhatsApp válido (DDD real e celular com 9 no Brasil, 9 dígitos em Portugal), gravado no formato internacional; e-mail com formato, correção de erro comum (gmial, hotmal) e domínio que recebe e-mail (consulta MX no dns.google, deixa passar se a consulta falhar); Instagram virando @ ou "Não tenho Instagram"; site ou "Não tenho site"
+- **Contato obrigatório e conferido:** nome (só o nome basta, decisão do Guilherme em 01/12); WhatsApp válido (DDD real e celular com 9 no Brasil, 9 dígitos em Portugal), gravado no formato internacional; e-mail com formato, bloqueio de endereço de mentira (`teste@`, `asdf@`, `exemplo.com`) e domínio com servidor de e-mail (MX no dns.google; deixa passar se a consulta falhar). Domínio parecido com provedor (gmal.com, sol.com.br) só gera aviso "não seria @gmail.com?": enviando de novo, passa, para não barrar domínio próprio da empresa (pedido do Guilherme). Caixa inventada em domínio real (`qualquer@gmail.com`) não dá para barrar no navegador; Instagram virando @ ou "Não tenho Instagram"; site ou "Não tenho site"
 - **Planilha Leads:** colunas novas E-mail, Instagram, Site, O que quer automatizar, Clientes por mês, Canais de atendimento. A "Pergunta nº" do Funil varia conforme o serviço; o Resumo conta as etapas pelo nome da pergunta
 - **Planilha:** todo lead, qualificado ou não, vai para [Leads | guimiguel.site](https://docs.google.com/spreadsheets/d/1Zr94Ohehb4PTlZbJvDJ-fptOlNcOU52TciNznz_Xkik/edit), na pasta da Hub3Ps no Drive, pelo Apps Script `integracoes/google-sheets-leads.gs`, implantado pelo Guilherme em 30/11
 - **WhatsApp:** o qualificado vê o botão com as respostas na mensagem e uma linha `Ref:` com `utm_campaign · utm_content`. O não qualificado é levado ao Instagram
@@ -42,12 +42,14 @@ Pedido do Guilherme em 30/11: saber quem começou a preencher e onde parou.
 - **Ordem de publicação:** mudança no Apps Script vai **antes** do site, senão o evento novo cai como lead na aba Leads. Copiar o código com `LANG=en_US.UTF-8 pbcopy`, senão os acentos quebram (aconteceu em 30/11)
 - **Gravação primeiro:** o envio grava a linha com uma trava curta (até 30 s de espera) e libera. Visitas e Resumo só são recalculados quando ninguém está gravando; se estiver, o próximo envio recalcula. Para atualizar na mão: menu **Funil > Atualizar Visitas e Resumo** na planilha
 
-## Agenda de chamada (prévia desde 01/12, ainda não ligada)
+## Agenda de chamada (ligada para todos desde 01/12)
 Pedido do Guilherme em 01/12: o lead qualificado agenda uma chamada de vídeo direto no formulário. Estrutura própria, sem Calendly ou Cal.com (decisão dele).
 - **Como funciona:** depois do envio, o qualificado vê dias e horários livres no fuso dele, informa o e-mail e confirma. O Apps Script lê a agenda `guitrafegopago@gmail.com` (Freebusy), confere de novo o horário, cria o evento "Conversa com Guilherme · Nome" com Google Meet e convida a pessoa. A descrição leva as respostas, o WhatsApp e o anúncio
 - **Regras:** segunda a sexta, 9h às 11h30 e 13h às 18h (Brasília), 30 min, antecedência mínima de 1h30, até 7 dias à frente, 30 min livres em volta de qualquer compromisso, no máximo 4 por dia. Constante `AGENDA` no Apps Script
 - **Registro:** aba Agendamentos; evento `agendou` no Funil e coluna "Agendou" em Visitas e Resumo; Pixel `Schedule` só quando agenda de verdade. Sem horário livre ou com erro, cai no botão do WhatsApp
-- **Ligar:** hoje só aparece com `?agenda` no link. Para ligar para todos, `agenda: true` no `config.js` e publicar
+- **Ligada:** `agenda: true` no `config.js` desde 01/12, a pedido do Guilherme depois de revisar a prévia. Para desligar, `false` e publicar: o qualificado volta a ver só o botão do WhatsApp
+- **Visual:** "1. Escolha o dia" em cartões numa linha (semana, número, mês) e "2. Horários livres na <dia>" num painel separado; botão centralizado. O primeiro desenho (dias em pílulas logo acima dos horários) confundiu o Guilherme: parecia que cada horário era de um dia
+- **O que bloqueia horário:** só evento da agenda principal marcado como "Ocupado", mais 30 min antes e depois. Evento de dia inteiro vem "Disponível" e não bloqueia; evento em outra agenda da conta também não
 - **Permissão:** o Apps Script precisa do serviço avançado Google Calendar API e da permissão da agenda, dada rodando `testarAgenda` no editor (01/12)
 
 ## Idiomas (desde 30/11)
@@ -88,6 +90,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · agenda ligada para todos; nome sem sobrenome; e-mail mais rígido sem barrar domínio próprio; agenda redesenhada; testado em produção (commit `1bb3bca`)
 - 2026-12-01 · formulário refeito: perguntas por serviço (automação e agente com perguntas próprias), faixas maiores de faturamento e investimento, contato obrigatório e conferido com e-mail, Instagram e site; Apps Script e site publicados, lead de teste conferido na planilha com as colunas novas
 - 2026-12-01 · agenda de chamada para o qualificado, em prévia (`?agenda`); agendamento real de teste conferido na agenda e na planilha e apagado em seguida
 - 2026-12-01 · formulário de Portugal pelo país, não pelo idioma: faixas em euro próprias, +351 automático; testado como visitante de Portugal com aparelho pt-BR
