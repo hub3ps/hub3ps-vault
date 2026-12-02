@@ -12,6 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-02 · Grupo de 01/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 01/12, 10h14 a 15h05, com um áudio do Lucas transcrito
+- **Resultado em:** `fontes/2026-12-02-whatsapp-grupo.md`
+- **Reunião:** o Lucas escreveu "Bom dia amanhã" e "Quando quiser mando um alô" (10h14). O Guilherme: "Amanhã já podemos conversar pra ajustar isso" (10h19). A conversa fica para hoje, 02/12, sem horário dito no grupo
+- **Demanda:** chega gente perguntando informações no direct, e outros querendo saber quando é o presencial (Lucas, 10h15)
+- **IVA:** o Guilherme disse que houve "bastante finalização de compra" e que acha que o IVA está travando o pessoal (10h18). Nenhum número dito no grupo. O Lucas concordou em áudio (10h50): com o IVA entram mais uns 15 € e o preço vai "para 60 e tal euros" (transcrição automática)
+- **Começo do mês:** no mesmo áudio, o Lucas acha que as vendas começam a sair depois do começo do mês e sugeriu um remarketing para depois do dia 4, dia 5 de dezembro. O Guilherme: "Isso, já vamos ir ajustando..." (15h05)
+- **Decisões:** nenhuma fechada. O remarketing é sugestão do Lucas, sem decisão
+- **Próximo passo:** conversa com o Lucas hoje, 02/12, com o IVA, o remarketing do começo do mês e a data do presencial na pauta. Fechamento da Black e relatório ao Lucas seguem em aberto (venciam em 01/12)
+
 ### 2026-12-01 · Grupo de 30/11, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 30/11, 10h38 a 17h17, com quatro áudios transcritos (três do Lucas e um do Guilherme)
 - **Resultado em:** `fontes/2026-12-01-whatsapp-grupo.md`

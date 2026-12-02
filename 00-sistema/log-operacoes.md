@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-02 · churrascodaelite · WhatsApp diário: grupo de 01/12 (conversa em 02/12, IVA travando a compra, remarketing do começo do mês sugerido pelo Lucas), com uma tarefa nova · `04-clientes/churrascodaelite/fontes/2026-12-02-whatsapp-grupo.md`
 - 2026-12-01 · hub3ps · Case da MFit publicado em guimiguel.site/cases/mfit, com resultados do relatório, custo mês a mês e estratégia; nome da MFit liberado pelo Guilherme · `04-clientes/hub3ps/site-guimiguel.md`, `perfil/versoes/cases.md`
 - 2026-12-01 · hub3ps · Agenda de chamada ligada para todos no guimiguel.site, com visual novo; nome sem sobrenome e e-mail mais rígido; commit `1bb3bca` · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-01 · hub3ps · Formulário do guimiguel.site refeito: perguntas por serviço, faixas novas de faturamento e investimento, contato obrigatório e validado (e-mail, Instagram, site); publicado e testado em produção com `?teste` · `04-clientes/hub3ps/site-guimiguel.md`
