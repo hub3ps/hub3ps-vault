@@ -34,6 +34,14 @@ Pedido do Guilherme em 30/11: saber quem começou a preencher e onde parou.
 - **Ordem de publicação:** mudança no Apps Script vai **antes** do site, senão o evento novo cai como lead na aba Leads. Copiar o código com `LANG=en_US.UTF-8 pbcopy`, senão os acentos quebram (aconteceu em 30/11)
 - **Gravação primeiro:** o envio grava a linha com uma trava curta (até 30 s de espera) e libera. Visitas e Resumo só são recalculados quando ninguém está gravando; se estiver, o próximo envio recalcula. Para atualizar na mão: menu **Funil > Atualizar Visitas e Resumo** na planilha
 
+## Agenda de chamada (prévia desde 01/12, ainda não ligada)
+Pedido do Guilherme em 01/12: o lead qualificado agenda uma chamada de vídeo direto no formulário. Estrutura própria, sem Calendly ou Cal.com (decisão dele).
+- **Como funciona:** depois do envio, o qualificado vê dias e horários livres no fuso dele, informa o e-mail e confirma. O Apps Script lê a agenda `guitrafegopago@gmail.com` (Freebusy), confere de novo o horário, cria o evento "Conversa com Guilherme · Nome" com Google Meet e convida a pessoa. A descrição leva as respostas, o WhatsApp e o anúncio
+- **Regras:** segunda a sexta, 9h às 11h30 e 13h às 18h (Brasília), 30 min, antecedência mínima de 1h30, até 7 dias à frente, 30 min livres em volta de qualquer compromisso, no máximo 4 por dia. Constante `AGENDA` no Apps Script
+- **Registro:** aba Agendamentos; evento `agendou` no Funil e coluna "Agendou" em Visitas e Resumo; Pixel `Schedule` só quando agenda de verdade. Sem horário livre ou com erro, cai no botão do WhatsApp
+- **Ligar:** hoje só aparece com `?agenda` no link. Para ligar para todos, `agenda: true` no `config.js` e publicar
+- **Permissão:** o Apps Script precisa do serviço avançado Google Calendar API e da permissão da agenda, dada rodando `testarAgenda` no editor (01/12)
+
 ## Idiomas (desde 30/11)
 - **pt-BR** (padrão, o texto do HTML) e **pt-PT**, com seletor de bandeiras no topo. Abre no idioma do aparelho (pedido do Guilherme em 30/11): vale a escolha salva no seletor; sem ela, o primeiro português da lista do aparelho (pt-PT ou pt-BR); se o aparelho diz só "pt" ou não está em português, o fuso de Portugal decide; no resto, pt-BR
 - A tradução está em `i18n.js`, frase por frase. **Texto novo no HTML precisa da versão pt-PT lá**, senão aparece em pt-BR para quem está em Portugal
@@ -72,6 +80,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos e cases: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-01 · agenda de chamada para o qualificado, em prévia (`?agenda`); agendamento real de teste conferido na agenda e na planilha e apagado em seguida
 - 2026-12-01 · formulário de Portugal pelo país, não pelo idioma: faixas em euro próprias, +351 automático; testado como visitante de Portugal com aparelho pt-BR
 - 2026-12-01 · SEO e busca por IA: schema.org (Person, ProfessionalService, WebSite e FAQPage gerado), canônica, OG e card do X, `robots.txt`, `sitemap.xml` e `llms.txt`; publicado e conferido no ar
 - 2026-11-30 · aba Visitas e gravação que não espera o recálculo; menu Funil na planilha; testado em produção com `?teste`
