@@ -11,7 +11,7 @@ Decisões do Guilherme em 01/12/2026, na entrevista com o Claude.
 - **Só contrato PJ de prestação de serviço.** Nada de CLT, nada de exclusividade: ele sempre atende mais de um cliente ao mesmo tempo.
 - **Tráfego pago e IA, as duas frentes.**
 - **Só em português**, no Brasil e em Portugal.
-- TODO: valor mínimo por contrato mensal e por projeto fechado (Guilherme).
+- **Valor mínimo:** contrato mensal de tráfego pago a partir de R$ 2.000. Projeto de IA e automação sem mínimo (Guilherme, 02/12/2026).
 
 ## Quem é o alvo
 | Frente | Alvo | Onde aparece |

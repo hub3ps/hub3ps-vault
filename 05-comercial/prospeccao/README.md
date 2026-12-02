@@ -5,7 +5,7 @@ autor: claude
 ---
 # Prospecção ativa
 
-> **Estado atual:** estratégia montada em 01/12/2026. Antes da primeira rodada, falta revisar as contas nas plataformas e o perfil do LinkedIn, e o Guilherme definir o valor mínimo por contrato.
+> **Estado atual:** estratégia montada em 01/12/2026. Valor mínimo definido em 02/12. Antes da primeira rodada (07/12), falta revisar as contas nas plataformas e o perfil do LinkedIn.
 
 Busca ativa de contratos PJ em sites de vaga, plataformas de freela e LinkedIn. A captação por anúncio é outra frente: [[04-clientes/hub3ps/cliente|hub3ps]].
 

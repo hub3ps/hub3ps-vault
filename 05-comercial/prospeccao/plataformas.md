@@ -12,7 +12,7 @@ Coluna "conta": `TODO` até a revisão. Login e senha nunca entram aqui.
 | Plataforma | Tipo | Onde | Serve para | Conta | Prioridade |
 |---|---|---|---|---|---|
 | LinkedIn (perfil, Vagas e mensagens) | rede e vagas | BR e PT | vaga PJ, agência, dono de negócio, conteúdo | sim, linkedin.com/in/guimiguelads | alta |
-| Workana | freela | BR e América Latina | projeto de tráfego e de automação | TODO | alta |
+| Workana | freela | BR e América Latina | projeto de tráfego e de automação | sim, desde ~05/2026, perfil **reprovado na moderação** e 20% completo (02/12/2026) | alta |
 | 99Freelas | freela | BR | projeto de tráfego e de automação | TODO | alta |
 | GetNinjas | serviço local | BR | dono de negócio pedindo marketing | TODO | média |
 | Zaask | serviço local | PT | negócio em Portugal pedindo marketing digital | TODO | média |
@@ -33,3 +33,14 @@ Para cada plataforma com conta:
 6. Alerta de projeto novo ligado nas categorias do alvo.
 
 A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se ele quiser. O Claude não entra com senha.
+
+## Estado por conta
+
+### Workana (02/12/2026, lido no Chrome)
+- Perfil reprovado na moderação: não pode enviar proposta. A Workana oferece "Moderação Prioritária" por BRL 59,90, com revisão em 24 horas e devolução se não aprovar
+- 20% completo. Faltam: texto sobre você, foto, 3 habilidades e portfólio. Idiomas já estão
+- Especialidade errada: "QA Automation", com o título "Freelancer experiente em TI e Programação"
+- Nível IRON, 0 avaliações, 0 certificações
+- **Preenchido em 02/12/2026 pelo Claude, com o OK do Guilherme:** Sobre mim (texto da [[04-clientes/hub3ps/perfil/versoes/trechos-proposta|versão de proposta]]), habilidades Facebook Ads e Google AdWords (5 a 10 anos) e Inteligência artificial (1 a 3 anos), foto do guimiguel.site e 2 projetos no portfólio: case da MFit (2 imagens da página do case) e ecommerce da CA02 (print do Gerenciador). Perfil foi a 70%
+- **Falta:** o cabeçalho. A Workana só salva título e atividade com o preço por hora preenchido. Atividade vai para "Marketing e Vendas" e a função personalizada para "Gestor de Tráfego Pago e IA". Depois, pedir nova moderação
+- A Workana não tem a habilidade "Google Ads": o nome lá é "Google AdWords". Também não tem n8n nem automação
