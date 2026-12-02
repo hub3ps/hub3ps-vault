@@ -73,3 +73,5 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - **Faltam as seções Experiência, Formação, Competências e Destaque.** Por isso aparece em 0 pesquisas nos últimos 7 dias
 - 87 conexões, 92 seguidores, nenhuma publicação recente
 - Aviso vermelho no topo: problema no pagamento do Premium. Só o Guilherme resolve
+- **02/12/2026, Guilherme aprovou:** criar Experiência, Competências, Destaque e Formação, e ampliar os nichos no Sobre. Sem o nome da MFit e sem print do Gerenciador no LinkedIn. Ficou em dúvida se o Sobre é o lugar dos resultados
+- O formulário de Experiência ("Gestor de Tráfego e IA", Autônomo, remoto, desde janeiro de 2018, com 5 competências) foi preenchido pelo Claude, mas o clique em Salvar foi barrado pelo modo automático do Claude Code. Falta o Guilherme salvar. O mês de janeiro é suposição: só o ano é conhecido

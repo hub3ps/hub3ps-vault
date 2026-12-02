@@ -15,8 +15,8 @@ Cases sem nome de cliente, só com o nicho. Entra aqui só resultado com "sim" e
 - **Resultado:** a campanha de vendas fez 16.385 compras, a R$ 18,67 cada.
 - **Prova:** print do Gerenciador, que pode ser mostrado.
 
-## Case 2 · MFit Personal: custo por cadastro de R$ 14,92 para R$ 8,64
-Página no ar: https://www.guimiguel.site/cases/mfit/ (01/12/2026). Nome liberado pelo Guilherme.
+## Case 2 · App fitness (MFit Personal): custo por cadastro de R$ 14,92 para R$ 8,64
+Página no ar: https://www.guimiguel.site/cases/app-fitness/ (desde 02/12/2026, sem o nome do cliente; o endereço antigo /cases/mfit redireciona). Em público: "um dos maiores apps fitness do Brasil e da América Latina" (Guilherme, 02/12/2026).
 
 - **Nicho:** SaaS de fitness, app para personal trainers
 - **Período:** 01/11/2024 a 11/02/2025, contra 21/07 a 31/10/2024

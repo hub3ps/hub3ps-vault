@@ -1,7 +1,7 @@
 ---
 tipo: conteudo
 cliente: hub3ps
-atualizado: 2026-11-27
+atualizado: 2026-12-02
 autor: claude
 ---
 # Banco de ganchos e formato de vídeo falado
@@ -61,6 +61,8 @@ Do reel de [@afonsomolina](https://www.instagram.com/p/Deroxqvpgz1/) (19/10/2026
 - Treino: "8 coisas que eu aprendi em 8 anos rodando anúncio"
 - Café coado de manhã: "5 tarefas que eu passei para a IA e não volto atrás"
 - Mesa em pé em casa: "o que mudou quando eu fechei o escritório e voltei para casa"
+
+**Variação "aprendi na dor" (02/12/2026):** mesma cena sem fala, celular num canto e sem olhar para a câmera, com o gancho escrito "Eu aprendi na dor o método que me fez resolver [problema]" e o método na legenda. Análise e plano de teste em [[fontes/2026-12-02-reel-afonso-molina-aprendi-na-dor|reel "aprendi na dor"]].
 
 ## Combinação de palavras: o que faz um vídeo viralizar (@giubeckers)
 Do reel de [@giubeckers](https://www.instagram.com/reel/DfueaguOo6n/) (14/11/2026, 2 min), mandado pelo Guilherme em 01/12. Ela diz que ganhou 121 mil seguidores num vídeo só, com 14 milhões de views. O fim do vídeo vende o curso dela; o que interessa é o método.
