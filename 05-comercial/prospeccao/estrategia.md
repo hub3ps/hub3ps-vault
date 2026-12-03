@@ -43,6 +43,8 @@ O que sobe na lista: publicado há menos de 24 horas, poucas propostas, cliente 
 - Provas liberadas: só as de [[04-clientes/hub3ps/perfil/resultados|resultados]] com "sim".
 
 ## Ritmo e metas
+**Meta de receita (03/12/2026):** R$ 3.150 brutos por mês em contratos novos recorrentes. Definida pelo Guilherme na sessão de finanças pessoais; o cálculo fica fora do vault.
+
 Desde 03/12/2026 a busca é automática: 4 vezes por dia útil (8h, 12h, 16h e 20h), em todas as fontes de [[plataformas]], com a lista curta no WhatsApp do Guilherme. Ele aprova cada envio. O passo a passo está em [[03-processos/prospeccao-ativa]].
 
 Meta inicial, para revisar depois de 4 semanas com os números do [[registro]]:
