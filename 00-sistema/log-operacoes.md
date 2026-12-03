@@ -7,6 +7,16 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-03 · hub3ps · Prospecção ativa automatizada: filtro fixo na estratégia (sem cara de emprego, 100% remoto, sem agência, sem inglês falado, tráfego mensal a partir de R$ 2.000), runbook reescrito com 12 fontes, pasta de rascunhos e tarefa agendada `prospeccao-ativa` às 8h, 12h, 16h e 20h nos dias úteis, com aviso no WhatsApp · `03-processos/prospeccao-ativa.md`
+- 2026-12-03 · hub3ps · Campanha de captação copiada e publicada na conta 466390193858542 (Naenae, NZD): Pixel compartilhado, público de seguidores recriado, 4 vídeos, 4 criativos, 2 conjuntos e 4 anúncios · `04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes-conta-naenae.md`
+- 2026-12-03 · hub3ps · Leitura da queda da campanha de captação depois do 1º dia (linha do tempo de mudanças na conta e no site); Pixel mantido como está por decisão do Guilherme · `04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes.md`
+- 2026-12-03 · marjorie · WhatsApp diário: grupo de 02/12 (pausa em dezembro e volta em janeiro, Julia muda para a Espanha em 14/12, "14 vendas"), com duas tarefas novas · `04-clientes/marjorie/fontes/2026-12-03-whatsapp-grupo.md`
+- 2026-12-03 · churrascodaelite · WhatsApp diário: grupo de 02/12 (Guilherme chamou o Lucas duas vezes, sem resposta) · `04-clientes/churrascodaelite/fontes/2026-12-03-whatsapp-grupo.md`
+
+- 2026-12-02 · hub3ps · Formulário do guimiguel.site com só nome e WhatsApp obrigatórios, depois de um lead perdido em erro de contato; e-mail pedido na agenda · `04-clientes/hub3ps/site-guimiguel.md`
+- 2026-12-02 · hub3ps · Leitura de 2 dias da campanha de captação; Portugal pausado, Brasil a R$ 70 e conjunto novo de interesses iOS com CAP-02 e CAP-03, conferido na API · `04-clientes/hub3ps/campanhas/leads-frio-captacao-de-clientes.md`
+- 2026-12-02 · hub3ps · Mensagem de WhatsApp e convite da agenda do guimiguel.site sem dado interno de campanha · `04-clientes/hub3ps/site-guimiguel.md`
+- 2026-12-02 · hub3ps · Reel do @afonsomolina transcrito e mapeado (formato "aprendi na dor"), com plano de teste de 3 vídeos para o @guimiguelmkt · `04-clientes/hub3ps/guimiguelmkt/fontes/2026-12-02-reel-afonso-molina-aprendi-na-dor.md`
 - 2026-12-02 · churrascodaelite · WhatsApp diário: grupo de 01/12 (conversa em 02/12, IVA travando a compra, remarketing do começo do mês sugerido pelo Lucas), com uma tarefa nova · `04-clientes/churrascodaelite/fontes/2026-12-02-whatsapp-grupo.md`
 - 2026-12-01 · hub3ps · Case da MFit publicado em guimiguel.site/cases/mfit, com resultados do relatório, custo mês a mês e estratégia; nome da MFit liberado pelo Guilherme · `04-clientes/hub3ps/site-guimiguel.md`, `perfil/versoes/cases.md`
 - 2026-12-01 · hub3ps · Agenda de chamada ligada para todos no guimiguel.site, com visual novo; nome sem sobrenome e e-mail mais rígido; commit `1bb3bca` · `04-clientes/hub3ps/site-guimiguel.md`

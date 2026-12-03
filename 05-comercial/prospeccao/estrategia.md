@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-01
+atualizado: 2026-12-03
 autor: claude
 ---
 # Estratégia de prospecção
@@ -23,6 +23,19 @@ Decisões do Guilherme em 01/12/2026, na entrevista com o Claude.
 
 **Fora do alvo:** vaga CLT, PJ que exige exclusividade ou horário fixo de escritório, projeto em outra língua, pedido de "teste grátis" ou de diagnóstico de graça.
 
+## Filtro fixo (03/12/2026)
+Depois de 3 buscas de vagas reprovadas, o Guilherme fixou o que derruba uma oportunidade. A rotina automática aplica isto em tudo, sem exceção:
+1. **Cara de emprego derruba,** mesmo sendo PJ: horário fixo ("9h às 18h", "jornada", "tempo integral" com expediente), exclusividade, "integrar o time", benefícios de CLT, exigência de diploma completo.
+2. **Presencial ou híbrido derruba.** Só 100% remoto.
+3. **Agência, aceleradora ou assessoria que revende o trabalho derruba.** Sinais: "nossos clientes", "atendimento ao cliente", "carteira de contas", "squad".
+4. **Inglês falado ou fluente derruba.** Cliente estrangeiro só entra se a conversa for em português.
+5. **Tráfego mensal abaixo de R$ 2.000 derruba.** Projeto pontual de tráfego e projeto de IA não têm mínimo, mas o valor tem que fazer sentido para o escopo.
+6. **Fora do que ele entrega derruba** (sugestão do Claude, o Guilherme pode mudar): robô de trading, desenvolvimento de app ou sistema grande sem IA, social media sem tráfego, design puro.
+
+Itens 1 e 2: Guilherme, 03/12/2026. Itens 3, 4 e 5: pedido original de 01 e 02/12.
+
+O que sobe na lista: publicado há menos de 24 horas, poucas propostas, cliente final falando de um problema concreto (verba, produto, meta) e escopo que bate com os cases.
+
 ## Como se diferencia
 - 8 anos de anúncio e mais de R$ 15 milhões investidos, somando as contas que ele gerenciou.
 - Faz anúncio e tecnologia juntos: tracking, LP, agente de IA, automação. Tech Provider da Meta.
@@ -30,7 +43,7 @@ Decisões do Guilherme em 01/12/2026, na entrevista com o Claude.
 - Provas liberadas: só as de [[04-clientes/hub3ps/perfil/resultados|resultados]] com "sim".
 
 ## Ritmo e metas
-3 rodadas por semana: segunda, quarta e sexta (dias escolhidos pelo Claude, o Guilherme pode trocar). O passo a passo está em [[03-processos/prospeccao-ativa]].
+Desde 03/12/2026 a busca é automática: 4 vezes por dia útil (8h, 12h, 16h e 20h), em todas as fontes de [[plataformas]], com a lista curta no WhatsApp do Guilherme. Ele aprova cada envio. O passo a passo está em [[03-processos/prospeccao-ativa]].
 
 Meta inicial, para revisar depois de 4 semanas com os números do [[registro]]:
 

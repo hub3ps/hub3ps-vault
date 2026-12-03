@@ -5,7 +5,7 @@ autor: claude
 ---
 # Registro de prospecção
 
-Uma linha por contato. Status: `rascunho` · `enviado` · `follow-up 1` · `follow-up 2` · `respondeu` · `reunião` · `proposta` · `fechado` · `perdido` · `sem resposta`.
+Uma linha por contato. Status: `sugerido` (achado pela rotina automática) · `rascunho` · `enviado` · `follow-up 1` · `follow-up 2` · `respondeu` · `reunião` · `proposta` · `fechado` · `perdido` · `sem resposta`.
 Quando vira proposta, nasce a nota em `05-comercial/propostas/` a partir de [[_modelos/proposta]], e a linha aponta para ela.
 
 Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Telefone e e-mail não entram aqui.

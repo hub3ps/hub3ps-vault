@@ -1,6 +1,6 @@
 ---
 tipo: processo
-atualizado: 2026-11-27
+atualizado: 2026-12-02
 autor: claude
 origem: agencia_marketing/docs/processos/publicar-site-juria.md (migrado em 27/11/2026)
 ---
@@ -87,5 +87,5 @@ Rollback** para o deploy anterior. Ou `git revert` do último commit no
 | `/institucional`, `/geral`, `/trabalhista`, `/previdenciario` | 308 para a home, mantendo a UTM |
 | `trabalhista.` e `previdenciario.juria.app.br` | Mostram a home nova, com noindex |
 | `/eventos`, `/integracao` | Saíram em 24/09 e seguem fora |
-| `/oab` | Mesma página de antes, copiada como está (ajuste pendente no quadro de tarefas do vault) |
+| `/oab` | Página estática em `juria-site-astro/public/oab/`, copiada do `juria-lps` em 12/11 e com o texto corrigido em 02/12 (frases de `src/data`). Segue com noindex |
 | `/termos`, `/privacidade`, `/cookies` | No desenho novo, mesmo texto jurídico |
