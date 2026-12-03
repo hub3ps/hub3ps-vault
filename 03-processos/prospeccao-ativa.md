@@ -5,7 +5,7 @@ autor: claude
 ---
 # Prospecção ativa
 
-Busca automática de oportunidades de tráfego pago e de IA e automação, 4 vezes por dia útil (8h, 12h, 16h e 20h), em plataformas de freela, LinkedIn, sites de vagas e grupos. Roda como tarefa agendada do Claude (`prospeccao-ativa`), neste Mac. A lista curta vai para o WhatsApp do Guilherme. **Nada é enviado a cliente sem o OK dele, um por um.** Criado em 01/12/2026 e automatizado em 03/12/2026, a pedido dele. A estratégia está em [[05-comercial/prospeccao/estrategia|estratégia]].
+Busca automática de oportunidades de tráfego pago e de IA e automação, a cada 2 horas, das 8h às 20h, todos os dias (desde 03/12/2026; antes era 4 vezes por dia útil), em plataformas de freela, LinkedIn, sites de vagas e grupos. Roda como tarefa agendada do Claude (`prospeccao-ativa`), neste Mac. A lista curta vai para o WhatsApp do Guilherme. **Nada é enviado a cliente sem o OK dele, um por um.** Criado em 01/12/2026 e automatizado em 03/12/2026, a pedido dele. A estratégia está em [[05-comercial/prospeccao/estrategia|estratégia]].
 
 ## Peças
 - **Filtro:** a seção "Filtro fixo" de [[05-comercial/prospeccao/estrategia]]. Vale para tudo, sem exceção
@@ -37,7 +37,7 @@ Busca automática de oportunidades de tráfego pago e de IA e automação, 4 vez
 1. **Leitura:** a estratégia (filtro fixo), o registro (links já vistos) e a coluna "uso público" de resultados
 2. **Busca:** passe por todas as fontes da tabela, do mais recente para o mais antigo, até chegar no que já foi visto ou em algo com mais de 48 horas. Fonte que falhar ou pedir login fica anotada para o aviso
 3. **Filtro:** aplique o filtro fixo em cada oportunidade, lendo a descrição inteira, não só o título. Na dúvida, descarte e anote o motivo
-4. **Ranking:** no máximo 5 por rodada, na ordem: mais recente, menos propostas, encaixe com os cases
+4. **Ranking:** no máximo 5 por rodada. **Recorrente vem antes de pontual** (contrato mensal de tráfego, suporte ou operação contínua de IA), porque a meta é receita mensal (estratégia, 03/12/2026). Dentro de cada grupo: mais recente, menos propostas, encaixe com os cases. Em projeto pontual, o rascunho sempre oferece um suporte mensal opcional
 5. **Rascunho:** para cada uma que ficou, escreva a proposta no tom dele (curto, direto, prosa corrida, sem travessão), com valor e prazo sugeridos e o motivo. Grave em `rascunhos/AAAA-MM-DD.md`
 6. **Registro:** uma linha por oportunidade no registro, com status `sugerido`. Descartadas não entram no registro
 7. **Aviso no WhatsApp:** grave o texto num arquivo e envie com `enviar.py guilherme`. Formato:

@@ -12,7 +12,7 @@ Um runbook por rotina, começando pelo comando. Os runbooks de `docs/processos/`
 | Editar vídeo falado | Vídeo bruto do @guimiguelmkt gravado no iPhone | [[editar-video]] (v0, em lapidação) |
 | Publicar no Instagram | Post, carrossel ou Reels programado | [[publicar-instagram]] |
 | WhatsApp diário | Dias úteis às 8h, agendado | [[whatsapp-diario]] |
-| Prospecção ativa | Dias úteis às 8h, 12h, 16h e 20h, agendado | [[prospeccao-ativa]] |
+| Prospecção ativa | A cada 2 horas, das 8h às 20h, todos os dias, agendado | [[prospeccao-ativa]] |
 
 **Só do JurIA**
 | Rotina | Quando | Runbook |
