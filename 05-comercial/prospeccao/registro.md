@@ -12,6 +12,8 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 03/12/2026 | LinkedIn | Athenas Logistics Technology, analista de marketing digital e pré-vendas, PJ, home office, 9h às 18h, pede graduação completa | https://www.linkedin.com/jobs/view/4497847917/ | tráfego | a avaliar | jornada fixa e diploma completo pesam contra |
+| 03/12/2026 | Gupy | Grupo Suno, analista de tráfego pago sênior, PJ, híbrido em São Paulo, mercado financeiro (publicada em 02/11) | https://gruposunojobs.gupy.io/job/eyJqb2JJZCI6MTI4MjI2NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | tráfego | a avaliar | híbrido em SP |
 | 03/12/2026 | LinkedIn (publicação de Junior Kirchner) | Next Ecommerce, gestor de tráfego sênior e gestor de growth, PJ, presencial em Balneário Camboriú | tráfego sênior: https://www.linkedin.com/feed/update/urn:li:activity:7527010134657757187/ · growth: https://www.linkedin.com/feed/update/urn:li:activity:7528456563678838784/ | tráfego | descartado (Guilherme, 03/12/2026: nenhuma é boa) | Guilherme decide; é a 15 km de Itajaí |
 | 03/12/2026 | Trampos.co | Nexgenius, analista de mídia e performance para ecommerce, home office, PJ ou CLT, R$ 3.000 a R$ 5.000 | https://trampos.co/oportunidades/771851 | tráfego | descartado (Guilherme, 03/12/2026: nenhuma é boa) | pode ser aceleradora de ecommerce |
 | 03/12/2026 | LinkedIn (publicação da Escale) | Escale, gestor de tráfego pago, equipe de marketing e comunicação | https://www.linkedin.com/feed/update/urn:li:activity:7526638269825208320/ | tráfego | descartado (Guilherme, 03/12/2026: nenhuma é boa) | regime e modelo não informados; pode ser agência |
