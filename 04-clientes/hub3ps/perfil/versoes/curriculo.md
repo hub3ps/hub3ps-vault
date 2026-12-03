@@ -38,4 +38,4 @@ Gestor de tráfego desde 2018, com mais de R$ 15 milhões investidos em Meta Ads
 - Dados e infra: Python, FastAPI, PostgreSQL, Supabase, BigQuery, Redis, VPS com EasyPanel, Git.
 
 ## Formação
-Publicidade e Propaganda, superior incompleto (até o 7º período).
+Publicidade e Propaganda, Universidade do Vale do Itajaí (Univali), superior incompleto (até o 7º período).

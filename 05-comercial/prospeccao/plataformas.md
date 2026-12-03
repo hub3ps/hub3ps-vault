@@ -65,7 +65,8 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - **Revisado em 02/12/2026 pelo Claude, foco em tráfego e IA (Guilherme):** título "Paid Traffic Manager & AI Automation | Meta Ads and Google Ads", texto novo em inglês com os números de [[04-clientes/hub3ps/perfil/resultados|resultados]] (R$ 15 milhões escrito em reais, sem converter para dólar), sem TikTok, dizendo que atende clientes que falam português, no Brasil e em Portugal. Preço de US$ 30 para US$ 35 por hora (sugestão do Claude). Habilidades novas: n8n, AI Chatbot, AI Agent Development, WhatsApp, Marketing Automation e Google Tag Manager (17 de 20). Dois projetos publicados no portfólio: MFit e ecommerce da CA02
 - O título do Upwork corta em cerca de 70 caracteres
 - **03/12/2026:** perfil estava em 40%. O Claude adicionou o histórico de emprego ("Paid Traffic Manager & AI Automation", Self-employed, Itajaí, desde janeiro de 2018, com o app fitness sem nome, os agentes de IA, o relatório automático e o tracking) e o perfil foi a 70%. O primeiro salvamento deu erro no Upwork e o segundo funcionou
-- Falta: formação (+20%, precisa do nome da faculdade), vídeo de apresentação (+10%, o Guilherme grava), contas vinculadas (+10%, ele autoriza), certificações (+10%) e decidir se liga "Open for work". O portfólio (+10%) ainda não contou, mesmo com 2 projetos publicados
+- Formação adicionada em 03/12/2026: Univali, Advertising and Marketing (Publicidade e Propaganda), incompleto até o 7º semestre, sem datas
+- Falta: vídeo de apresentação (+10%, o Guilherme grava), contas vinculadas (+10%, ele autoriza), certificações (+10%) e decidir se liga "Open for work". O portfólio (+10%) ainda não contou, mesmo com 2 projetos publicados
 - O texto do perfil e o portfólio ainda citam a MFit pelo nome e o ecommerce de 16.385 compras: decisão do Guilherme
 
 ### LinkedIn (02/12/2026, lido no Chrome)
