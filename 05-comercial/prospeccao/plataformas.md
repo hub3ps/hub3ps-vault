@@ -89,3 +89,7 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - Assinado pelo Guilherme em 03/12/2026: Plano Pro Mensal, R$ 54,90 por mês, renova em 03/01/2027
 - 120 conexões por mês mais as não expiráveis. Depois das 2 primeiras propostas: 132 disponíveis (117 do plano e 15 não expiráveis)
 - **O valor digitado na proposta é o que ele recebe. O cliente vê o valor com a taxa de 15% em cima** (R$ 900 virou R$ 1.058,82; R$ 6.800 virou R$ 8.000)
+
+### Vagas PJ de gestor de tráfego (busca de 03/12/2026)
+- LinkedIn: `linkedin.com/jobs/search/?keywords=gestor de tráfego PJ remoto&geoId=106057199&f_TPR=r604800&sortBy=DD` (Brasil, última semana). Sem "PJ" no termo vem quase tudo em inglês ou de agência. Muitas vagas "Remote" no Brasil são de agência americana (Blacksmith, Digital Silk, Jobgether)
+- Indeed (`br.indeed.com/jobs?q=gestor de tráfego PJ&l=Remoto&sort=date&fromage=7`) e Remotar trouxeram quase só agências (Ilimit, Segundo, Horizonte, V4, 2biz, Goo Resultados)
