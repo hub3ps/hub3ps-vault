@@ -92,6 +92,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-03 · currículo em `/curriculo/`, com PDF de 2 páginas gerado pelo Chrome no `build.py` (lista `PDFS`); o layout de celular vale só na tela (`@media screen`), senão o PDF sai com 4 páginas; publicado e conferido no ar
 - 2026-12-02 · case sem o nome do cliente: endereço novo `/cases/app-fitness/`, redirecionamento do antigo, publicado e conferido (commit `f78e162`)
 - 2026-12-02 · contato só com nome e WhatsApp obrigatórios; e-mail pedido na agenda quando falta (commit `bd2f74d`)
 - 2026-12-02 · tirada a linha `Ref:` da mensagem de WhatsApp e a linha do anúncio do convite da agenda: o lead via dado interno

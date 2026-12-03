@@ -6,6 +6,8 @@ autor: claude
 ---
 # Versão currículo
 
+> **Versão publicada (03/12/2026):** currículo em formato de portfólio, 2 páginas, em https://www.guimiguel.site/curriculo/ com o PDF em https://www.guimiguel.site/curriculo/guilherme-miguel-curriculo.pdf. A fonte é `clients/hub3ps/site-guimiguel/curriculo/index.html` no repo `agencia_marketing`; o `build.py` gera o PDF com o Chrome a partir da página. Contato no currículo: guilherme@hub3ps.com e WhatsApp (47) 99721-8396 (Guilherme, 03/12/2026). O texto abaixo é o rascunho antigo, de 01/12.
+
 Texto de 01/12/2026 para vaga de tráfego ou de IA. Parte do `Curriculo_Guilherme.pdf` de 22/09/2026 e põe o tráfego na frente. Contato e LinkedIn vêm do PDF original; telefone não se copia para cá.
 
 ## Cabeçalho
