@@ -84,3 +84,8 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - **O que funciona: filtro de localização do cliente**, `location=Brazil,Portugal`, com termos em inglês. Ex.: `upwork.com/nx/search/jobs/?location=Brazil,Portugal&sort=recency&q=ads` e `...&q=n8n OR whatsapp OR chatbot OR automation`
 - Ler a vaga antes: muitas de cliente brasileiro pedem "communicate clearly in English" (ex.: Surf Seekers, 03/12). As boas dizem "fluent in Brazilian Portuguese"
 - Cada proposta custa de 10 a 12 Connects nas vagas vistas. Ele tem 106
+
+### 99Freelas Pro (03/12/2026)
+- Assinado pelo Guilherme em 03/12/2026: Plano Pro Mensal, R$ 54,90 por mês, renova em 03/01/2027
+- 120 conexões por mês mais as não expiráveis. Depois das 2 primeiras propostas: 132 disponíveis (117 do plano e 15 não expiráveis)
+- **O valor digitado na proposta é o que ele recebe. O cliente vê o valor com a taxa de 15% em cima** (R$ 900 virou R$ 1.058,82; R$ 6.800 virou R$ 8.000)

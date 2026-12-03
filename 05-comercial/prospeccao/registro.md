@@ -12,6 +12,8 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 03/12/2026 | 99Freelas | Gestão de tráfego para infoproduto de R$ 97 na Hotmart (cliente Gustavo E.) | https://www.99freelas.com.br/project/gestao-de-trafego-pago-para-vendas-na-hotmart-802320 | tráfego | enviado pelo Guilherme (R$ 900, 7 dias; o cliente vê R$ 1.058,82 com a taxa) | follow-up 1 em 08/12 |
+| 03/12/2026 | 99Freelas | Atendimento e vendas com IA no SendPulse, empresa de limpeza em Portugal | https://www.99freelas.com.br/project/atendimento-e-vendas-com-ia-no-sendpulse-802869 | IA | enviado pelo Guilherme (R$ 6.800 em 2 fases, 35 dias, suporte de R$ 600 por mês; o cliente vê R$ 8.000) | follow-up 1 em 08/12 |
 | 03/12/2026 | Upwork | Lançamento de SaaS de atendimento com IA para o Brasil (exige português; 10 a 15 propostas, 0 entrevistas) | https://www.upwork.com/jobs/~022125571878355155591 | tráfego e IA | enviado (03/12/2026, pelo Claude com OK do Guilherme; R$ 3.500 por mês com 12 posts, US$ 35 por hora no campo, sem aumento programado, 10 Connects) | follow-up 1 em 08/12 se não houver resposta |
 | 02/12/2026 | 99Freelas | Assistente virtual com IA para biblioteca, em n8n (53 propostas em 1 hora) | https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665 | IA | rascunho | Guilherme define valor, prazo e custo mensal; ele aprova e envia |
 
