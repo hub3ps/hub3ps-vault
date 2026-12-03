@@ -75,3 +75,9 @@ A revisão é feita pelo Guilherme no navegador dele, com o Claude ao lado se el
 - Aviso vermelho no topo: problema no pagamento do Premium. Só o Guilherme resolve
 - **02/12/2026, Guilherme aprovou:** criar Experiência, Competências, Destaque e Formação, e ampliar os nichos no Sobre. Sem o nome da MFit e sem print do Gerenciador no LinkedIn. Ficou em dúvida se o Sobre é o lugar dos resultados
 - O formulário de Experiência ("Gestor de Tráfego e IA", Autônomo, remoto, desde janeiro de 2018, com 5 competências) foi preenchido pelo Claude, mas o clique em Salvar foi barrado pelo modo automático do Claude Code. Falta o Guilherme salvar. O mês de janeiro é suposição: só o ano é conhecido
+
+### Upwork: como achar vaga sem inglês falado (teste de 03/12/2026)
+- Busca por "português" ou "tráfego pago" traz quase só gravação de voz, tradução e teste de app. Não serve
+- **O que funciona: filtro de localização do cliente**, `location=Brazil,Portugal`, com termos em inglês. Ex.: `upwork.com/nx/search/jobs/?location=Brazil,Portugal&sort=recency&q=ads` e `...&q=n8n OR whatsapp OR chatbot OR automation`
+- Ler a vaga antes: muitas de cliente brasileiro pedem "communicate clearly in English" (ex.: Surf Seekers, 03/12). As boas dizem "fluent in Brazilian Portuguese"
+- Cada proposta custa de 10 a 12 Connects nas vagas vistas. Ele tem 106

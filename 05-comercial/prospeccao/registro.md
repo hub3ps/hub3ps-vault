@@ -12,6 +12,7 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 03/12/2026 | Upwork | Lançamento de SaaS de atendimento com IA para o Brasil (exige português; 10 a 15 propostas, 0 entrevistas) | https://www.upwork.com/jobs/~022125571878355155591 | tráfego e IA | rascunho | Guilherme decide se manda, em português, e o valor mensal |
 | 02/12/2026 | 99Freelas | Assistente virtual com IA para biblioteca, em n8n (53 propostas em 1 hora) | https://www.99freelas.com.br/project/desenvolvimento-de-assistente-virtual-com-ia-para-biblioteca-utilizando-n8n-802665 | IA | rascunho | Guilherme define valor, prazo e custo mensal; ele aprova e envia |
 
 ## Resumo da semana
