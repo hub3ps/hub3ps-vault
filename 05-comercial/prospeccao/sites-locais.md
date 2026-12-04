@@ -1,11 +1,11 @@
 ---
 tipo: comercial
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 autor: claude
 ---
 # Sites para negócio local
 
-> **Estado atual:** critérios definidos e primeira lista de 20 empresas de Itajaí montada em 03/12/2026. Ninguém foi abordado. Próximo passo: o Guilherme escolhe por onde começar e eu monto o modelo de site e as primeiras demonstrações.
+> **Estado atual:** em 04/12/2026 escolhemos os 3 primeiros leads, todos profissionais autônomas que decidem sozinhas (seção abaixo). Ninguém foi abordado. Próximo passo: montar a demonstração de site de cada uma.
 
 Frente de caixa rápido escolhida pelo Guilherme em 03/12/2026. Vender site pronto, feito com IA, para negócio local sem site ou com site ruim. O site é a porta de entrada: o cliente que fecha vira candidato ao agente de WhatsApp montado sobre a base da [[04-clientes/apex/cliente|Apex]] (agenda, qualifica, vende pacote e reduz falta).
 
@@ -16,6 +16,17 @@ Frente de caixa rápido escolhida pelo Guilherme em 03/12/2026. Vender site pron
 4. **Sem site ou com site fraco:** nenhum site, só Instagram, Facebook ou Linktree, ou página de construtor gratuito (Canva, Google Sites).
 5. **Dono decide:** profissional autônomo ou clínica pequena. Franquia e rede ficam de fora (site e atendimento são da marca).
 6. **Não concorre com a Apex:** fica de fora quem vende liberação miofascial, acupuntura para dor ou recovery em Itajaí.
+
+## Primeiros 3 · 04/12/2026
+Critério do Guilherme: começar por quem dá para falar direto com quem decide. As três são a própria profissional, atendem pelo próprio WhatsApp e cuidam do próprio Instagram.
+
+| Lead | Por que primeiro | Instagram | Hoje |
+|---|---|---|---|
+| Amanda Patrício, nutricionista (#5) | Já paga por presença: tem página no Canva com três planos de acompanhamento (Start, Plus e Premium) e diz ter mais de 2 mil pacientes. O passo dela é sair do Canva para um site com domínio próprio. Acompanha pacientes pelo WhatsApp, o que abre a porta para o agente | não conferido | página no Canva |
+| Dra. Israela Testoni Dal'Asta, fisioterapia pélvica (#9) | Além do consultório, vende online (a bio do Facebook fala em 180 alunas). Não tem site, e o Instagram manda agendar e tirar dúvida por link | @fisio.israelatestoni, posts recentes | nada |
+| Dra. Gabriela Vipych Azevedo, osteopatia pediátrica (#10) | Nicho claro (bebês: assimetria craniana, torcicolo, refluxo) e agenda divulgada no Instagram. Não tem site. Atende na Clínica Recompor, mas divulga a própria agenda | @fisio.gabrielavipych (profissional) e @gabrielavipych (pessoal, mais de 2,2 mil seguidores) | nada |
+
+Fonte: ficha do Google, página no Canva e busca no Google em 04/12/2026. Número de seguidores do perfil profissional e preço das consultas ainda não conferidos.
 
 ## Lista 1 · Itajaí · 03/12/2026
 Dados da ficha do Google em 03/12/2026. Instagram ativo e ticket ainda não conferidos: confiro antes de montar cada demonstração.
