@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-01
+atualizado: 2026-12-03
 autor: claude
 ---
 # Prospecção ativa
@@ -15,6 +15,7 @@ Busca ativa de contratos PJ em sites de vaga, plataformas de freela e LinkedIn. 
 | [[plataformas]] | onde prospectar e o estado de cada conta |
 | [[mensagens]] | modelos de proposta, candidatura e abordagem |
 | [[registro]] | cada contato feito, com status e próximo passo |
+| [[sites-locais]] | frente de caixa rápido: site para negócio local, critérios e lista de empresas |
 | [[03-processos/prospeccao-ativa]] | o passo a passo de cada rodada |
 
 Trajetória, números e textos prontos vêm de [[04-clientes/hub3ps/perfil/README|perfil]]. Número fora de lá não se usa.
