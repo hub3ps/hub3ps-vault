@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-07 · hub3ps · Prospecção ativa, rodada das 12h: nada novo passou no filtro em Gmail, 99Freelas, Upwork, LinkedIn, Trampos, Remotar, Gupy e Indeed (social media para saúde, loja Shopify, Stealth Manager, CPV, WRMAX e mídia júnior no Trampos descartados); aba Freela do Trampos não abriu; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-07.md`
 - 2026-12-07 · hub3ps · Prospecção ativa, rodada das 10h (primeira desde 04/12 às 20h, janela de 48 horas): 5 oportunidades no 99Freelas (4 recorrentes: captação B2B com tracking e CRM, Grupo Bem Instalado com 3 marcas, ecommerce de semijoias e professora de inglês; 1 pontual: lançamento de curso de UGC fora do Brasil); robô de preços em n8n passou no filtro e ficou de fora pelo limite; nada passou em Gmail, Upwork, LinkedIn, Trampos, Remotar, Gupy e Indeed; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-07.md`
 - 2026-12-04 · hub3ps · Prospecção ativa, rodada das 20h (começou às 22h05): nada novo passou no filtro em Gmail, 99Freelas, Upwork, LinkedIn, Trampos, Remotar, Gupy e Indeed; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-04.md`
 - 2026-12-04 · hub3ps · Prospecção ativa, rodada das 18h: nada novo passou no filtro em Gmail, 99Freelas, Upwork, LinkedIn, Trampos (aba Freela abriu desta vez), Remotar, Gupy e Indeed; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-04.md`
