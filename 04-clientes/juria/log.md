@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-07 · Página de Rastreamento publicada
+- **Pedido (Guilherme, 07/12):** publicar o hub com o tracking atualizado em 04/12.
+- **O que fiz:** commit `bb453fb` na `main` só com os arquivos do JurIA (tags, `gerar-eventos.py`, `eventos.json` e a minha linha do `CLAUDE.md`; a mudança do Churrasco no mesmo arquivo ficou de fora) e push. Conferido no ar: `juria.hub3ps.com/rastreamento` com os 12 eventos, 9 na Meta, sem erro no console.
+- **O que achei no ar:** a seção "Análise interna" tinha texto fixo no HTML dizendo que nenhum daqueles eventos ia à Meta, e "O que a conta mede hoje" dizia que todos guiam a otimização. Corrigidos em `rastreamento.html`, commit `6813e3d`, conferido no ar.
+- **Próximo passo:** leitura do m18 em 16/12.
+
 ### 2026-12-04 · IDs da 3009, documentos de tracking e arquivos no Drive
 - **Pedido (Guilherme, 04/12):** resolver as pendências que eram só minhas.
 - **IDs da 3009:** conferidos na API e preenchidos na ficha, com o nome do conjunto 2 (`Ad Set-INST - Aberto - 9 Estados - 28-60 - Notas`). O `gerar-dados-campanha.py` já tinha os mesmos IDs.
@@ -15,7 +21,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **CAPI, de 20/11 a 03/12:** o servidor mandou só `Lead` e uma `Purchase` (03/12). `CompleteRegistration`, `ViewRegister`, `PageView` e as etapas chegam só pelo navegador. Nota do `Lead` em 7,7 (era 8,0), com o clique do anúncio de volta a 100%: a queda de outubro era mistura de tráfego.
 - **Runbook `configurar-ga4-juria`** e a linha do `CLAUDE.md` sobre o fim do onboarding atualizados para o fluxo de 25/11. O funil do hub (`gerar-funil.py`) ficou como está: cobre até 22/11, antes da troca.
 - **Arquivos no Drive:** já tinham subido com a sessão central em 26/11 e 29/11; conferido pelo conector. No Downloads sobraram só `NF_Mobiletec_Novembro-26.pdf` e `material-produtos-mobiletec.zip`, que são da Mobiletec, não do JurIA.
-- **Nada commitado.** O hub só muda no ar com push.
+- **Nada commitado em 04/12.** Publicado em 07/12 (entrada acima).
 - **Próximo passo:** leitura do m18 em 16/12.
 
 ### 2026-12-02 · Vídeos da 2810 num conjunto novo da 1310, pelo Lead
