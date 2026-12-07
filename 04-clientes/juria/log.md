@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-07 · IG-CAR-02 conferido e corrigido antes de publicar
+- **Pedido (Guilherme, 07/12):** achar o post que falta no @juria.app e mandar com a legenda; depois, conferir de novo se tudo segue correto. Ele publica.
+- **O que achei:** o que falta é o IG-CAR-02 (NFS-e); o perfil tem 3 posts, o último de 11/11. Contra o site no ar: R$ 69 no Solo, 7 dias sem cartão, NFS-e no Solo, padrão nacional e municípios com integração própria, e a legenda inteira estão certos; o link da bio abre `www.juria.app.br`. Duas telas prometiam mais do que o Solo tem: a 03 começava em "contrato com o cliente" (contrato de honorários é do financeiro avançado, do Plus em diante) e a 05 dizia "Financeiro e nota fiscal, tudo no plano de entrada".
+- **O que fiz (OK do Guilherme):** 03 com "valor combinado com o cliente" e 05 com "Contas a pagar e a receber e nota fiscal, já no plano de entrada", nos HTML e nos PNG. O `render.sh` aponta para um Chrome de Linux e o Mac não tem a Inter instalada: renderizei com o Chrome do Mac e a Inter variável (cópia do Obsidian) injetada só na renderização; as telas 01, 02 e 04 renderizadas assim ficaram iguais às originais (diferença abaixo de 0,3%). Atualizei os JPG da prévia em `lps/instagram/img/` e a nota da legenda. Sem commit.
+- **Próximo passo:** Guilherme publica; depois, fechar a tarefa e registrar o post no README do Instagram.
+
 ### 2026-12-07 · Página de Rastreamento publicada
 - **Pedido (Guilherme, 07/12):** publicar o hub com o tracking atualizado em 04/12.
 - **O que fiz:** commit `bb453fb` na `main` só com os arquivos do JurIA (tags, `gerar-eventos.py`, `eventos.json` e a minha linha do `CLAUDE.md`; a mudança do Churrasco no mesmo arquivo ficou de fora) e push. Conferido no ar: `juria.hub3ps.com/rastreamento` com os 12 eventos, 9 na Meta, sem erro no console.

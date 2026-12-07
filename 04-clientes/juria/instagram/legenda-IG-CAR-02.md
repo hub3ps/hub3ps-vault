@@ -1,7 +1,7 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-11-27
+atualizado: 2026-12-07
 autor: claude
 origem: agencia_marketing, clients/juria/creatives/instagram/legenda-IG-CAR-02.md (migrado em 27/11/2026)
 ---
@@ -15,6 +15,14 @@ Guilherme em 20/10/2026) e preço de `comercial/planos-e-creditos.md`.
 **Status:** aprovada pelo Guilherme em 20/10/2026.
 
 **Revisão da Isadora (26/10/2026):** aplicada no HTML, nos PNG e nesta legenda.
+
+**Correção nas artes (07/12/2026, OK do Guilherme):** conferido contra o site no
+ar, duas telas prometiam mais do que o Solo tem. Na 03, "contrato com o cliente"
+virou "valor combinado com o cliente" (contrato de honorários é do financeiro
+avançado, do Plus em diante). Na 05, "Financeiro e nota fiscal, tudo no plano de
+entrada" virou "Contas a pagar e a receber e nota fiscal, já no plano de
+entrada". A legenda não mudou. Os PNG foram gerados no Mac com a Inter variável
+injetada só na renderização, porque a Inter não está instalada aqui.
 
 ---
 
