@@ -48,6 +48,19 @@ Revisada com as clientes em 05/11, à tarde: saíram 5 e entraram 6, e a lista f
 | 30 | 11/11/2026 | Reel | "Nobody becomes an exocad expert overnight": apresenta o Zero to Hero para dentista, técnico e estudante. Vai para a distribuição da base, não para a captação | 470 (161 comentários) | [abrir](https://www.instagram.com/reel/Dfmt9uiBN0g/) | proposto por nós em 16/11 |
 | 31 | 19/11/2026 | Reel | "Comment ZERO TO HERO": a Marjorie apresenta a comunidade nova (169 s). Vai para a captação de seguidores (Guilherme, 23/11). Anunciável na API em 23/11 | 186 (81 comentários) | [abrir](https://www.instagram.com/reel/Df7Zrz-NOv6/) | mandado pela Julia no grupo em 19/11 |
 
+## Posts novos, mapeados em 02/12
+Lidos na API em 02/12/2026, do #28 em diante. Ficaram fora os do lançamento (#31, o carrossel "Everything you need to know" de 24/11, o "It's finally live" de 27/11 e o "comment ZERO TO HERO" de 29/11) e o resumo do Update Digital Congress no Rio (17/11), que é evento. Os três abaixo são dicas de exocad, mas a legenda termina chamando o Zero to Hero. Falta o ok do Guilherme e da Julia para entrar na fila.
+
+| # | Data | Formato | Conteúdo | Curtidas | Link | Origem |
+|---|---|---|---|---|---|---|
+| 32 | 06/11/2026 | Imagem | Bibliotecas de dentes nativas preferidas, anteriores. Legenda: "exocad: Zero to Hero will be full of them" | 188 (10 comentários) | [abrir](https://www.instagram.com/p/DfZ31cSsMDS/) | mapeado por nós em 02/12 |
+| 33 | 22/11/2026 | Carrossel | Bibliotecas de dentes nativas preferidas, posteriores. Mesma chamada na legenda | 76 | [abrir](https://www.instagram.com/p/DgDG6OToGkX/) | mapeado por nós em 02/12 |
+| 34 | 28/11/2026 | Carrossel | Dica que economiza cliques e armazenamento. Legenda: "exocad: Zero to Hero Circle is full of them" | 71 | [abrir](https://www.instagram.com/p/DgTORWIkgN2/) | mapeado por nós em 02/12 |
+
+O #28 ("Old me vs. me now") segue em espera e é o post com mais alcance orgânico do perfil: 2.784 curtidas e 639 comentários em 02/12. Termina com "Comment ZERO TO HERO".
+
+Fora da lista e mais antigo: o carrossel do fluxo de placa no DentalCAD (`DNFtfyqR3mY`, 08/08/2025, 549 curtidas, legenda em inglês primeiro). Não sei se foi descartado na revisão de 05/11.
+
 ## Lista inicial das clientes: os 10 para postar primeiro
 A Julia mandou no grupo em 05/11 a "lista pra postar inicial", com a numeração da lista de 26 que o Guilherme enviou. A mensagem só chegou ao vault em 06/11, reenviada pelo Guilherme. Uma lista de prioridade montada antes, sem ela, foi descartada.
 

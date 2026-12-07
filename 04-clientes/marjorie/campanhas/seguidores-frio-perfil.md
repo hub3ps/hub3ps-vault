@@ -9,7 +9,7 @@ inicio: 2026-11-06
 verba-diaria: 10
 evento-otimizacao: PROFILE_AND_PAGE_ENGAGEMENT
 lp: https://instagram.com/marjoriedentalcad
-atualizado: 2026-11-30
+atualizado: 2026-12-02
 autor: claude
 ---
 # Seguidores | Frio | Perfil
@@ -37,17 +37,18 @@ Conferida na API em 09/11/2026.
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-24` | `120251098026000554` | `IG-24 \| Reels \| Candy Coating` | `120251098025990554` | pausado em 25/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-20` | `120251186839450554` | `IG-20 \| Reels \| Calculadora` | `120251186840330554` | reprovado pela Meta em 26/11, sem pedido de revisão, pausado pelo Guilherme em 27/11 |
 | `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-17` | `120251196326530554` | `IG-17 \| Reels \| Ferramentas escondidas` | `120251196329060554` | pausado em 27/11 |
-| `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-16` | `120251222317360554` | `IG-16 \| Reels \| Estratificação de cerâmica` | `120251222321970554` | ativo desde 27/11, aprovado |
+| `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-16` | `120251222317360554` | `IG-16 \| Reels \| Estratificação de cerâmica` | `120251222321970554` | pausado em 02/12 |
+| `Interesse CAD dental \| EUA \| Visita ao perfil \| IG-13` | `120251287129610554` | `IG-13 \| Reels \| Dica de enceramento` | `120251287131420554` | ativo desde 02/12, em análise |
 
 ## Criativos no ar
 | ID | Anúncio | Desde |
 |---|---|---|
 | IG-12 | `IG-12 \| Reels \| Setup em casa` | 12/11/2026 |
-| IG-16 | `IG-16 \| Reels \| Estratificação de cerâmica` | 27/11/2026 |
+| IG-13 | `IG-13 \| Reels \| Dica de enceramento` | 02/12/2026 |
 
 Regra (Guilherme, 25/11): na captação de seguidores não entra vídeo que explica o curso ou a comunidade. Por isso o #27 e o #31 ficam fora desta campanha.
 
-Próximo da fila: o #15, depois o #23 e o #13. O #17 entrou em 26/11 e saiu em 27/11, e o #16 entrou em 27/11.
+Próximo da fila: o #15 ou um dos novos, #32 a #34, a decidir. O #13 entrou em 02/12. O #15 ficou para depois, porque a legenda abre com o convite do CIOSP em português (janeiro de 2026), e o #23 é imagem do mesmo Candy Coating do IG-24. Posts novos mapeados em 02/12: #32 a #34 em [[2026-11-05-posts-para-captacao]]. O #17 entrou em 26/11 e saiu em 27/11, e o #16 entrou em 27/11.
 
 ## Resultado por rodada
 Rodada 1, de 06 a 09/11/2026. Seguidores pelo campo de seguidores do Instagram da API, valores de 09/11.
@@ -103,3 +104,5 @@ Rodada 5, de 19 a 23/11/2026, com o dia 23 ainda aberto. Valores da API em 23/11
 - 2026-11-27 · IG-17 pausado pelo MCP e IG-16 publicado pelo MCP, a pedido do Guilherme · o IG-17 gastou US$ 9,30 em dois dias e trouxe 12 visitas ao perfil e 1 seguidor (US$ 9,30 por seguidor, conta nossa), contra US$ 5,70, 63 visitas e 2 seguidores do IG-12 no mesmo período. Entra o #16 ("Por que uma CAD designer remota estudou estratificação de cerâmica", `DVKEn2njVkr`, mídia `18074830334528749`). Conjunto `120251222317360554` copiado do IG-12, com a mesma configuração e US$ 5 por dia. Anúncio `120251222321970554` (criativo `1096437650109988`) com o post orgânico, botão "Ver perfil do Instagram" e link do perfil, montado igual ao IG-17. Conferido na API: conjunto do IG-16 ativo, anúncio em análise, conjunto do IG-17 pausado e rascunho vazio. Com o IG-20 reprovado, entregam o IG-12 e, depois da análise, o IG-16. A campanha segue a US$ 10 por dia
 - 2026-11-30 · leitura de 27 a 30/11, sem mudança · o IG-16 foi aprovado e entrega. No período, o IG-16 gastou US$ 15,68 e trouxe 42 visitas e 3 seguidores (US$ 5,23 por seguidor), e o IG-12 gastou US$ 15,93 e trouxe 195 visitas e 2 seguidores (US$ 7,97). No IG-12, dia a dia: de 18 a 24/11, 210 visitas e 41 seguidores com US$ 35,19 (20% das visitas viravam seguidor, US$ 0,86 cada); de 25 a 30/11, 290 visitas e 7 seguidores com US$ 25,82 (2%, US$ 3,69 cada). CPM e frequência estáveis (US$ 11 e 1,0). Contas nossas. A queda começa em 25/11, quando as vendas abriram, e pega os dois anúncios, então a hipótese é o perfil em modo de venda, não o criativo. O campo de seguidores da API também pode subcontar; falta conferir com o crescimento real do perfil
 - 2026-11-30 · IG-20 deixado de lado · correção: o Guilherme não mandou o IG-20 para a revisão da Meta, para não arriscar a conta, e o post sai do rodízio. O registro de 26/11 dizia que a revisão tinha sido pedida. O conjunto `120251186839450554` foi pausado pelo Guilherme em 27/11 (`PAUSED` na API, atualizado às 04h28 do Pacífico)
+- 2026-12-02 · leitura de 27/11 a 01/12, depois do fim das vendas, e IG-13 montado em rascunho · de 27/11 a 01/12, o IG-12 gastou US$ 25,74 e trouxe 322 visitas e 5 seguidores (US$ 5,15 por seguidor, 1,6% das visitas), e o IG-16 gastou US$ 24,74 e trouxe 66 visitas e 4 seguidores (US$ 6,19, 6%), com CPM perto de US$ 18 contra US$ 11 do IG-12. Contas nossas. Em 01/12, o primeiro dia inteiro sem a campanha de vendas, o IG-12 teve 72 visitas e 2 seguidores e o IG-16 13 visitas e 1 seguidor: a taxa não voltou aos 20% de 18 a 24/11, mas é um dia só. O seguidor real do perfil não deu para conferir: o token da BM não lê a conta do Instagram (erro 100). Conjunto do IG-13 (`120251287129610554`) copiado do IG-12 pelo MCP, com a mesma configuração e US$ 5 por dia, e anúncio `120251287131420554` (criativo `1740438637498042`, post `DNNc_dHxBNR`, botão "Ver perfil do Instagram", link do perfil, aprimoramentos todos desligados, inclusive Comentários relevantes, igual ao IG-16 e ao IG-17). Sem erro no rascunho. Proposta: pausar o IG-16 e publicar o IG-13, à espera do ok do Guilherme
+- 2026-12-02 · IG-16 pausado pelo MCP e IG-13 publicado pelo MCP, com o ok do Guilherme · conferido na API: conjunto do IG-16 `PAUSED`, conjunto e anúncio do IG-13 ativos e em análise (`IN_PROCESS`), rascunho vazio. Entregam o IG-12 e, depois da análise, o IG-13. A campanha segue a US$ 10 por dia

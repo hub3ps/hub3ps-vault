@@ -32,6 +32,15 @@ Posts só do @churrasco_da_elite, sem colab. "Música" quer dizer música licenc
 | 13 | 13/10 | POV: achavas que só fazíamos churrasco? (mesa de entradas) | 27 | música | [abrir](https://www.instagram.com/reel/DecKx1CKGI7/) |
 | 14 | 11/11 | Quantos kg de carne para 20 pessoas (600 g por pessoa) | 25 | post de feed | [abrir](https://www.instagram.com/p/DfmAg_1G8lm/) |
 
+### Uso na campanha (atualizado em 02/12)
+- **IG-01:** no ar desde 18/11 no conjunto `Homem` (de 16 a 23/11 também no conjunto aberto). De 18/11 a 02/12: 96,43 € e 367 seguidores (0,26 € cada); nos últimos 7 dias, 51,67 € e 181 (0,29 €)
+- **IG-02:** testado de 16 a 23/11, pausado: 6,29 € e 7 seguidores
+- **IG-03:** não aparece na lista de posts que a conta pode anunciar (MCP, 02/12). Provavelmente por causa da música licenciada. Fica de fora
+- **IG-04:** disponível para anúncio (ID de mídia `17908428432536517`, MCP, 02/12). **É o próximo da fila**
+- **IG-05 a IG-14:** não conferidos. Os que têm música podem sumir da lista como o IG-03
+
+Os posts publicados depois de 12/11 não entraram: falam com quem contrata catering (empresa, casamento, Natal), não com quem quer viver de churrasco.
+
 ## Bons, mas em colab
 Pela lição de 05/11, post em colab fica fora do impulsionamento. Os com @omestredochurraspt são do próprio Lucas, e talvez dê para impulsionar pelo lado dele: a conferir no Gerenciador.
 

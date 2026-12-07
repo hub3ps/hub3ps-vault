@@ -1,7 +1,7 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 autor: claude
 origem: agencia_marketing, clients/juria/campanhas/9estados-institucional-3009.md (migrado em 27/11/2026)
 ---
@@ -21,20 +21,19 @@ desativada junto com as demais.
 
 ## IDs
 
-⚠️ **Preencher depois de montar no Ads Manager.** Esta ficha é o único lugar
-onde os IDs numéricos do Meta ficam registrados, e o
-`ferramentas/gerar-dados-campanha.py` depende deles para cruzar anúncio e
+Conferidos na API em 04/12/2026. A campanha está pausada desde 19/10. Os mesmos
+IDs já estavam no `ferramentas/gerar-dados-campanha.py`, que cruza anúncio e
 criativo no painel do hub.
 
-| Nível | Nome | ID |
+| Nível | Nome no Meta | ID |
 |---|---|---|
-| Campanha | JurIA - Leads - 9 Estados - Institucional - View_Register | `{{ TODO }}` |
-| Conjunto 1 | Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos | `{{ TODO }}` |
-| Conjunto 2 | ⚠️ nome não registrado | `{{ TODO }}` |
-| Anúncio | INST-B-01-Estático-Cinco-Sistemas | `{{ TODO }}` |
-| Anúncio | INST-B-02-Estático-Mudança | `{{ TODO }}` |
-| Anúncio | INST-NAT-01-Estático-Notas-Escuro | `{{ TODO }}` |
-| Anúncio | INST-NAT-02-Estático-Notas-Claro | `{{ TODO }}` |
+| Campanha | JurIA - Leads - 9 Estados - Institucional - View_Register | `120249306206250208` |
+| Conjunto 1 | Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos | `120249306206280208` |
+| Conjunto 2 | Ad Set-INST - Aberto - 9 Estados - 28-60 - Notas | `120249306451570208` |
+| Anúncio (conj. 1) | INST-B-01_inst_sistemas_v2 | `120249306206260208` |
+| Anúncio (conj. 1) | INST-B-02_inst_mudanca_v1 | `120249306374650208` |
+| Anúncio (conj. 2) | INST-NAT-01-Estático-Notas-Escuro | `120249306451580208` |
+| Anúncio (conj. 2) | INST-NAT-02-Estático-Notas-Claro | `120249306591270208` |
 
 ## As quatro peças e suas UTMs
 
@@ -73,8 +72,6 @@ cadastro. Três consequências:
 
 | O quê | De quem |
 |---|---|
-| IDs numéricos do Meta, acima | Guilherme, depois de montar |
-| Nome do conjunto 2 | Guilherme |
 | Nomes dos clientes da Mobiletec, para a página de autoridade | Mobiletec |
 
 ⚠️ **INST-A-01, INST-C-01 e INST-D-01 continuam com "14 dias" na arte** e não

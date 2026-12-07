@@ -1,6 +1,6 @@
 ---
 tipo: processo
-atualizado: 2026-11-27
+atualizado: 2026-12-04
 autor: claude
 origem: agencia_marketing/docs/processos/configurar-ga4-juria.md (migrado em 27/11/2026)
 ---
@@ -21,6 +21,16 @@ processo se repete: evento novo do produto nasce empurrado ao dataLayer e não
 encaminhado, e aí é só somar o nome na RegEx da etapa 3 e registrar a dimensão
 da etapa 2.
 
+**Repetido em 26/11/2026, versão 16 do GTM:** o `onboarding_import_started`
+entrou na RegEx, com a variável `dl_include_archived`, o parâmetro
+`include_archived` na tag e a dimensão "Inclui arquivados". O texto abaixo já
+está com ele.
+
+**O onboarding mudou em 25/11/2026.** Os passos do `onboarding_step_done`
+passaram de `lawyer`, `intimations` e `portfolio` para `lawyer`, `portfolio` e
+`whatsapp`, e o `onboarding_completed` passou a sair quando a pessoa salva o
+WhatsApp. Ligar as intimações foi para o Meu Dia e não gera evento.
+
 O ponto de partida, para quem ler isto depois: o produto empurrava **9 eventos**
 ao dataLayer e o container encaminhava **1** ao GA4. Os seis passos do meio do
 funil não chegavam a lugar nenhum.
@@ -32,8 +42,8 @@ parâmetro que chega sem dimensão registrada é análise perdida.
 | # | Etapa | Onde |
 |---|---|---|
 | 1 | Retenção de dados para 14 meses | GA4 |
-| 2 | Registrar as 8 dimensões personalizadas | GA4 |
-| 3 | Encaminhar os 7 eventos do funil | GTM |
+| 2 | Registrar as 9 dimensões personalizadas | GA4 |
+| 3 | Encaminhar os 8 eventos do funil | GTM |
 | 4 | Trocar os parâmetros mortos da tag do cadastro | GTM |
 | 5 | Marcar os 2 eventos principais | GA4 |
 | 6 | Montar as duas análises | GA4 |
@@ -67,7 +77,7 @@ caracteres.
 
 | Nome da dimensão | Parâmetro | Descrição |
 |---|---|---|
-| Passo do onboarding | `step` | Qual passo do onboarding foi concluído: lawyer, intimations ou portfolio. Vem do onboarding_step_done, que dispara uma vez por passo. |
+| Passo do onboarding | `step` | Qual passo do onboarding foi concluído: lawyer, portfolio ou whatsapp (desde 25/11/2026; antes lawyer, intimations ou portfolio). Vem do onboarding_step_done, que dispara uma vez por passo. |
 | Passo pulado | `skipped` | true quando a pessoa clicou em pular, false quando concluiu. Vem do onboarding_step_done. Sem ela, pular conta como concluir. |
 | Método de cadastro | `method` | Se a conta nasceu por e-mail ou pelo Google. Vem do signup_account_created e do form_submit_trial. |
 | Porte do escritório | `porte` | Porte do escritório informado no cadastro. Vem do signup_office_created. Permite ler o funil por tamanho de escritório. |
@@ -75,6 +85,7 @@ caracteres.
 | Plano | `plan` | Plano escolhido no cadastro. Vem do form_submit_trial. Hoje é sempre trial, e muda quando houver mais planos. |
 | Caminho do cadastro | `flow` | Qual fluxo gerou o cadastro. Vem do form_submit_trial. Hoje só existe create_office. |
 | Página de origem | `landing_page` | Landing page que originou o cadastro. Vem do form_submit_trial, do objeto de atribuição que o produto guarda no navegador. |
+| Inclui arquivados | `include_archived` | true quando a pessoa pediu para importar também os processos arquivados. Vem do onboarding_import_started. Criada em 26/11/2026. |
 
 O campo do parâmetro aceita um nome que o GA4 ainda não recebeu. É de propósito:
 registrar antes de publicar a tag é o certo.
@@ -92,13 +103,13 @@ versão gratuita é 50 dimensões de evento, então sobra folga.
 
 ---
 
-## 3. Encaminhar os 7 eventos do funil
+## 3. Encaminhar os 8 eventos do funil
 
 Uma tag só, com nome de evento `{{Event}}`. O genérico é a encanação: como o
 nome do evento vem da variável, **cada evento chega ao GA4 com o nome próprio** e
-aparece separado no relatório, igual se fossem sete tags.
+aparece separado no relatório, igual se fossem oito tags.
 
-### 3.1 Cinco variáveis de camada de dados
+### 3.1 Seis variáveis de camada de dados
 
 **Variáveis > Definidas pelo usuário > Nova > Variável da camada de dados.**
 Versão 2 em todas, sem valor padrão.
@@ -109,6 +120,7 @@ dl_skipped     →  skipped
 dl_method      →  method
 dl_porte       →  porte
 dl_processos   →  processos
+dl_include_archived  →  include_archived
 ```
 
 ### 3.2 Um acionador
@@ -123,7 +135,7 @@ dl_processos   →  processos
 | Dispara em | Todos os eventos personalizados |
 
 ```
-^(signup_started|signup_method_selected|signup_account_created|signup_email_verified|signup_office_created|onboarding_step_done|onboarding_completed)$
+^(signup_started|signup_method_selected|signup_account_created|signup_email_verified|signup_office_created|onboarding_step_done|onboarding_import_started|onboarding_completed)$
 ```
 
 ⚠️ **Manter o `^` e o `$`.** Sem as âncoras, a RegEx casa por pedaço e qualquer
@@ -151,10 +163,11 @@ skipped     {{dl_skipped}}
 method      {{dl_method}}
 porte       {{dl_porte}}
 processos   {{dl_processos}}
+include_archived   {{dl_include_archived}}
 ```
 
 Parâmetro cujo evento não traz valor simplesmente não é enviado, então a mesma
-tag serve os sete eventos sem sujar nenhum.
+tag serve os oito eventos sem sujar nenhum.
 
 ⚠️ **As duas exceções de ambiente não vêm de graça.** Tag nova nasce sem elas, e
 foi assim que um preview do Vercel mandou evento para produção em 14/09/2026.
@@ -176,8 +189,8 @@ falta de tag. O que responde é a lista de tags acionadas.
 
 No **DebugView** do GA4, ao mesmo tempo, conferir:
 
-- os sete nomes de evento chegando
-- o `onboarding_step_done` chegando **três vezes**, com `step` diferente
+- os oito nomes de evento chegando
+- o `onboarding_step_done` chegando uma vez por passo, com `step` diferente: `lawyer`, `portfolio` (só quem importa os processos) e `whatsapp`
 - `skipped` aparecendo também quando é `false`, não só quando é `true`
 
 Se `skipped=false` não aparecer, é o GTM descartando o valor booleano falso. O
@@ -342,6 +355,9 @@ mais, só escolher e nomear:
 | 6 | Escritório criado | evento `signup_office_created` |
 | 7 | Onboarding completo | evento `onboarding_completed` |
 
+Desde 25/11/2026 a etapa 7 é o WhatsApp salvo, último passo do onboarding novo.
+O nome da etapa no GA4 continua "Onboarding completo"; não renomear a análise.
+
 ⚠️ **Na etapa 1, o `page_location` entra pelo botão "+ Adicionar parâmetro" da
 linha do `page_view`, nunca como uma segunda condição ligada por "E".** São
 coisas diferentes: parâmetro quer dizer "um page_view CUJA url contém
@@ -410,8 +426,11 @@ eventos conta disparos, e `onboarding_step_done` dispara uma vez por passo;
 usuários ativos conta pessoas. Passo que alguém refaz aparece inflado na
 primeira e não na segunda.
 
-Lê-se direto: cada linha é um dos três passos (`lawyer`, `intimations`,
-`portfolio`), e a coluna separa quem concluiu de quem clicou em pular. Passo com
+Lê-se direto: cada linha é um dos três passos (`lawyer`, `portfolio` e
+`whatsapp` desde 25/11/2026; antes `lawyer`, `intimations` e `portfolio`), e a
+coluna separa quem concluiu de quem clicou em pular. No código do portal de
+04/12/2026, só o `lawyer` sai com `skipped` verdadeiro, quando a pessoa clica em
+"Continuar sem importar agora". Passo com
 muito `skipped=true` é passo que incomoda. Passo que simplesmente não aparece é
 passo que ninguém alcança.
 

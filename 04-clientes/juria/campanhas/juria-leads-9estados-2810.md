@@ -10,7 +10,7 @@ inicio: 2026-10-29
 verba-diaria: 27
 evento-otimizacao: COMPLETE_REGISTRATION
 lp: https://www.juria.app.br
-atualizado: 2026-11-27
+atualizado: 2026-12-02
 autor: claude
 origem: agencia_marketing, clients/juria/campanhas/9estados-videos-2810.md (anexado em 27/11/2026)
 ---
@@ -39,6 +39,8 @@ Conferida na API em 04/11/2026.
 | `120249694552080208` | INST-VID-03-Vídeo-Categoria-Locução | 28/10/2026 |
 
 UTMs: `utm_campaign=juria-leads-9estados-2810`, `utm_content=inst_video_categoria_musica_v1` ou `inst_video_categoria_locucao_v1`, `utm_term=geral_aberto`.
+
+> **02/12/2026:** os dois vídeos voltaram ao ar num conjunto novo da `juria-leads-9estados-1310`, otimizando pelo `LEAD`, com criativos novos. Ver a ficha da 1310, seção "Conjunto de vídeos · 02/12/2026".
 
 ## Histórico de otimizações
 - 2026-10-28 · publicada pelo Guilherme · teste de música contra locução, com a mesma imagem e a mesma copy
@@ -128,9 +130,9 @@ WhatsApp, Threads e desktop. ⬜ **Decisão do Guilherme.**
 - ⬜ Posicionamento: manter automático ou voltar ao manual da `...-1310`
 - ⬜ Renomear o 2º conjunto: hoje termina em "— Cópia". Sugestão: trocar
       "Vídeos" por "Vídeos - Música" no 1º e "Vídeos - Locução" no 2º
-- ⬜ Conferir no Ads Manager as 5 variações de texto dos dois anúncios: o
-      preview devolveu, ligado aos vídeos, o texto principal do INST-B-01 ("...pela
-      sua OAB"), sinal de que a duplicação pode ter trazido variações antigas
+- ✅ As 5 variações de texto dos dois anúncios: conferidas na API em 02/12
+      (`asset_feed_spec` dos criativos `2035935813777206` e `1675796874073515`).
+      São as 5 da copy aprovada, sem texto do INST-B-01
 - ⬜ Saída de `IN_PROCESS`
 - ⬜ Cadastrar nos geradores do hub, depois das decisões acima (trocar o evento
       pode mudar o conjunto)

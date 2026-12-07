@@ -1,7 +1,7 @@
 ---
 tipo: conteudo
 cliente: hub3ps
-atualizado: 2026-12-01
+atualizado: 2026-12-04
 autor: claude
 ---
 # Banco de conteúdo do Guilherme
@@ -22,3 +22,4 @@ Pasta de pautas do [[04-clientes/hub3ps/guimiguelmkt/README|@guimiguelmkt]] (at�
 | GTA 6 com humor, ligado ao tráfego e à IA (lança em 19/11) | ideia 1 escolhida, roteiro em 11/11 | Reels | [[pauta-gta-6]] |
 | Claude edita meus Reels: corte de enrolação e respiro, legenda e logos, no Mac e de graça | v0 em 12/11, em lapidação com a edição manual | Reels de bastidor | [[03-processos/editar-video]] |
 | Menos é mais: manter cliente e subir o ticket com IA, em vez de escalar número de cliente | pauta de 11/11, sem roteiro | Reels | [[04-clientes/hub3ps/guimiguelmkt/roteiros/2026-11-11-fim-do-gestor-de-trafego#Pauta que surgiu na gravação\|gravação do roteiro 1]] |
+| Modo teste do Instagram é teste A/B, igual ao Meta Ads | pauta de 04/12, gravar só depois do primeiro lote de testes, com os números dele | Reels de bastidor ou opinião | [[04-clientes/hub3ps/guimiguelmkt/fontes/2026-12-04-reel-anna-ferrari-modo-teste#Pauta que sai daqui\|modo teste]] |

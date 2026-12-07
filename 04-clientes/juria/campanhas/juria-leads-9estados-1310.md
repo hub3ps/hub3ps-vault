@@ -6,10 +6,10 @@ plataforma: meta
 id-campanha: "120249475110530208"
 status: ativa
 inicio: 2026-10-13
-verba-diaria: 42
+verba-diaria: 69
 evento-otimizacao: LEAD
 lp: https://www.juria.app.br
-atualizado: 2026-11-27
+atualizado: 2026-12-02
 autor: claude
 origem: agencia_marketing, clients/juria/campanhas/9estados-lead-1310.md (anexado em 27/11/2026)
 ---
@@ -22,6 +22,7 @@ Conferida na API em 04/11/2026.
 
 - **Objetivo:** Leads, otimizando conversão no site com o evento `LEAD` (conta criada, `form_submit_trial`, antes do onboarding) do Pixel `1009120801605718`
 - **Conjunto:** `120249475110560208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos - Lead, ativo, R$ 42/dia (ABO)
+- **Conjunto:** `120250198540690208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Vídeos - Lead, criado em 02/12/2026 e ativado no mesmo dia com o OK do Guilherme, R$ 27/dia (ABO). Cópia do conjunto de estáticos, sem os anúncios. Verba da campanha somada: R$ 69/dia
 - **Público:** de 28 a 60 anos, aberto, sem Advantage+ Audience, em BA, DF, GO, MG, PR, RJ, RS, SC e SP
 - **Posicionamento:** manual, só Facebook e Instagram, só no celular
 
@@ -31,13 +32,16 @@ Conferida na API em 04/11/2026.
 | ID | Anúncio | Desde |
 |---|---|---|
 | `120249475110570208` | INST-B-01_inst_sistemas_v2 | 13/10/2026 |
-| `120249475110540208` | INST-B-02_inst_mudanca_v1 | 13/10/2026 |
+| `120249475110540208` | INST-B-02_inst_mudanca_v1, **pausado** (conferido na API em 02/12) | 13/10/2026 |
+| `120250198549370208` | INST-VID-02-Vídeo-Categoria-Música, conjunto de vídeos (em análise na Meta ao ativar) | 02/12/2026 |
+| `120250198550940208` | INST-VID-03-Vídeo-Categoria-Locução, conjunto de vídeos | 02/12/2026 |
 
 ## Histórico de otimizações
 - 2026-10-13 · publicada a R$ 37/dia · teste do evento `LEAD` contra o `ViewRegister`
 - TODO · verba alterada para R$ 57/dia, segundo a ficha do repo em 28/10
 - TODO · verba alterada para R$ 42/dia, conforme a API em 04/11. Registrar quando e por quê
 - 2026-11-13 · avaliar, conforme o registro do hub
+- 2026-12-02 · conjunto de vídeos criado e ativado a R$ 27/dia, a pedido do Guilherme · os dois vídeos da `2810` só rodaram otimizando por `CompleteRegistration`; aqui testam pelo `LEAD`. No hub, teste m18, leitura em 16/12
 
 ## Ficha completa
 
@@ -307,8 +311,61 @@ seu conjunto.** Registrado também em
       `ANUNCIOS`
 - ⬜ Primeiro clique real chegando com `utm_campaign=juria-leads-9estados-1310`
 
+### Conjunto de vídeos · 02/12/2026
+
+Pedido do Guilherme em 02/12: subir os dois vídeos do eixo Categoria, que só
+rodaram na `juria-leads-9estados-2810` otimizando por `CompleteRegistration`,
+num conjunto novo desta campanha, para testar os dois pelo `LEAD`.
+
+| Nível | Nome no Meta | ID | Status em 02/12 |
+|---|---|---|---|
+| Conjunto | Ad Set-INST - Aberto - 9 Estados - 28-60 - Vídeos - Lead | `120250198540690208` | ACTIVE |
+| Anúncio | INST-VID-02-Vídeo-Categoria-Música | `120250198549370208` | PENDING_REVIEW |
+| Anúncio | INST-VID-03-Vídeo-Categoria-Locução | `120250198550940208` | ACTIVE |
+
+Criativos novos: `1755023136251153` (VID-02, vídeo `1886157788868805`) e
+`2186959415301764` (VID-03, vídeo `2274744859925297`). Os da `2810` não
+serviam: a UTM apontava para a `2810`, e criativo não se edita.
+
+- **Conjunto:** cópia do `120249475110560208` pela API (`/copies`, sem os
+  anúncios), renomeado e com R$ 27/dia, a verba que cada conjunto de vídeo tinha
+  na `2810`. Público, praça, posicionamento manual (Facebook e Instagram, só
+  celular), filtro `FACEBOOK_STRICT`, atribuição 7d clique + 1d visualização e
+  evento `LEAD` iguais aos dos estáticos, conferidos na API
+- **Um conjunto para os dois vídeos**, como pediu o Guilherme. Não é mais o
+  teste de música contra locução da `2810`: a Meta decide quanto cada um recebe
+- **Criativo:** criado pelo MCP (`ads_create_creative`); anúncio pela Marketing
+  API, com o token da BM, sem passar pelo `ads_create_ad`
+- **Copy:** a da `2810` ([[04-clientes/juria/copies/juria-leads-9estados-2810/2026-10-28-INST-VID-02]]),
+  com 2 trocas para tirar o preço do texto, regra do Guilherme de 18/11:
+  - texto 1: "Planos a partir de R$ 69 por mês, e o teste não pede cartão." virou
+    "O teste de 7 dias não pede cartão."
+  - descrição 4: "A partir de R$ 69 por mês" virou "IA inclusa no plano"
+- **Aprimoramentos:** só Comentários relevantes ligado. Na `2810` estavam
+  ligados também brilho e contraste, animação, figurinhas, 3D e tradução
+- **CTA** Saiba mais, link de exibição `juria.app.br`, Instagram `17841433146896769`
+- **Declaração de IA:** não marcada. A locução do VID-03 é da ElevenLabs, mas a
+  Meta só aplica a declaração fora do Brasil
+
+UTMs, lidas no anúncio criado:
+
+```
+INST-VID-02 → ...utm_campaign=juria-leads-9estados-1310&utm_content=inst_video_categoria_musica_v1&utm_term=geral_aberto
+INST-VID-03 → ...utm_campaign=juria-leads-9estados-1310&utm_content=inst_video_categoria_locucao_v1&utm_term=geral_aberto
+```
+
+O `utm_content` é o mesmo da `2810`, de propósito: a peça é a mesma. O que
+separa é o `utm_campaign` e o `ad_id`.
+
+- ✅ Ativados em 02/12, com o OK do Guilherme, depois de reconferir as UTMs na API. O VID-03 saiu da análise no mesmo dia; o VID-02 ficou em análise
+- ✅ Cadastrados em 02/12 em `gerar-dados-campanha.py` (`ADS`, `AD_STATUS`, `AD_SET`, `SETS`) e em `gerar-anuncios.py`, e o teste entrou no hub como m18. O m13 (música contra locução) foi encerrado como inconclusivo
+- ⬜ Ver o VID-02 sair da análise e trocar o status dele nos dois geradores
+- ⬜ Primeiro clique real chegando com `utm_campaign=juria-leads-9estados-1310` e o `utm_content` de vídeo
+
 ### Histórico
 
+- **02/12/2026:** conjunto de vídeos e dois anúncios criados pausados, conferidos na API.
+- **02/12/2026:** UTMs reconferidas e publicado com o OK do Guilherme. Cadastrado nos geradores do hub.
 - **13/10/2026:** ficha aberta, antes da montagem.
 - **13/10/2026, 10:13:** campanha duplicada da View_Register pelo Guilherme e
   deixada em rascunho. Conferida na API: UTMs ainda apontando para a campanha de

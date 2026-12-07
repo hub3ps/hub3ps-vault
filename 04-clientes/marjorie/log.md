@@ -6,6 +6,34 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-07 · Cobranças do cartão conferidas com o gasto
+- **Resumo no grupo (ok do Guilherme):** enviei no "CURSO EXOCAD 🚀🇧🇷" o resumo dos anúncios de 06/11 a 03/12, lido pelo MCP na vida toda de cada campanha. Seguidores: US$ 277,86, 1.670 visitas e 226 seguidores (US$ 1,23 por seguidor). Distribuição: US$ 69,49, 8.673 pessoas e 8.571 ThruPlays (US$ 0,01). Lembrete da lista de espera: US$ 13,74 e 71 inscrições (US$ 0,19). Carrinho: US$ 40,00, 334 visitas na página e 7 cliques no botão de compra (US$ 5,71). Seguidores somando todas as campanhas: 324. Total de US$ 401,09, batendo com o cartão. Vendas ficaram de fora, porque se medem na Circle. O `send_message` do MCP deu "connection reset", nada chegou ao grupo, e o envio saiu por POST direto na ponte, que confirmou
+- **O que fiz:** a pedido do Guilherme, comparei as cobranças da conta `2540479789760330` com o gasto. As cobranças vieram dos eventos "Account billed" do histórico da conta, lidos pelo MCP, e o gasto veio dos insights diários da API
+- **Resultado:** 20 cobranças de 06/11 a 06/12, que somam US$ 401,10. O gasto total é de US$ 401,09, de 06/11 a 03/12, e confere com o `amount_spent` da conta. Saldo devedor zero. A diferença de 1 centavo é arredondamento: uma das cobranças foi de US$ 43,01
+- **Cobranças:** em limites crescentes, US$ 2 e US$ 4 (06 e 07/11), US$ 7 (08/11), US$ 10 (09 e 10/11), US$ 17 (11 a 13/11), US$ 28 (15 a 21/11) e US$ 43 (23/11 a 01/12). A última, de US$ 20,09 em 06/12, fecha o gasto de 02 e 03/12
+- **Gasto parado:** a campanha [[seguidores-frio-perfil]] foi desativada em 03/12, 09h20 do Pacífico, pelo perfil Gustavo Silva Campos, em linha com a pausa de dezembro. Nenhum gasto desde então
+- **Contra o acordo:** o combinado foi "uns US$ 15 por dia" para começar, escalando ou mantendo pelo resultado (Guilherme, grupo, 04/11, 15h44), com o "pode ser esse valor que tu falou por dia" da Julia (15h51). Em 28 dias de veiculação, 06/11 a 03/12, isso daria US$ 420. Foram gastos US$ 401,09, uma média de US$ 14,32 por dia. Em 11 dias o gasto passou de US$ 15, com pico de US$ 24,78 em 29/11, no carrinho, quando a soma das verbas ativas era US$ 20 por dia. Não achei aviso dessa subida nas mensagens de texto do grupo depois de 10/11 (busca por "dia", "verba" e "US$"). Os áudios não foram conferidos
+- **Não conferido:** status de cada cobrança (aprovada ou recusada) e o cartão usado em cada uma. O histórico não traz esses dados, a API não abre as transações (`transactions` dá erro 100) e o navegador do app não está logado no Meta. A conta tem um cartão só cadastrado
+
+### 2026-12-03 · Grupo de 02/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 02/12, 14h24 a 14h52, com um áudio da Julia transcrito
+- **Resultado em:** `fontes/2026-12-03-whatsapp-grupo.md`
+- **Estratégia:** o Guilherme perguntou qual estratégia de venda do curso elas vão manter daqui para frente e ofereceu ajuda (14h25). A Julia: "Não pensamos kkk" e "Queremos ajuda" (14h27)
+- **Mudança:** a residência da Julia na Espanha foi aprovada, e "Vamos mudar agora dia 14 de dezembro" (Julia, 14h27). Elas achavam que seria só no fim de janeiro (14h36)
+- **Pausa:** em áudio (14h28), a Julia pediu para pausar em dezembro e voltar "com tudo" em janeiro: dezembro é mês fraco para o público, janeiro e fevereiro devem ser melhores, e elas vão estar ocupadas com casa e documentação. A Marjorie fica duas semanas sem as lives semanais e compensa depois. O Guilherme: "Claro, vamos pausar e voltamos em janeiro então" (14h35)
+- **Vendas (dito no grupo):** "fechamos 14 vendas hoje" (Julia, 14h37). Não fica claro se são 14 no dia ou 14 no total; a meta dela em 30/11 era chegar a 14 no total. Primeira live da Marjorie na comunidade às 14h57, pela Julia ("daqui 20 min")
+- **Decisões:** pausa em dezembro e volta em janeiro (pedido da Julia, ok do Guilherme, 02/12, 14h35). O que exatamente pausa (campanha de seguidores, fee) não foi dito no grupo
+- **Próximo passo:** o Guilherme define o escopo da pausa. Pela nota de 02/12, a [[seguidores-frio-perfil]] segue no ar com IG-12 e IG-13. Montar com a Julia a estratégia de venda de janeiro
+
+### 2026-12-02 · Seguidores depois das vendas, IG-13 em rascunho e posts novos
+- **O que fiz:** a pedido do Guilherme, li na API a [[seguidores-frio-perfil]] de 18/11 a 02/12, dia a dia, montei pelo MCP o conjunto e o anúncio do IG-13 em rascunho e mapeei os posts do Instagram publicados depois da lista de 05/11
+- **Seguidores:** de 27/11 a 01/12, IG-12 a US$ 5,15 por seguidor (322 visitas, 5 seguidores) e IG-16 a US$ 6,19 (66 visitas, 4 seguidores, CPM de US$ 18). Contas nossas. Em 01/12, o primeiro dia sem vendas, a conversão de visita em seguidor não voltou aos 20% de 18 a 24/11 (IG-12 com 72 visitas e 2 seguidores). Um dia só não fecha a hipótese do perfil em modo de venda
+- **IG-13:** conjunto `120251287129610554` e anúncio `120251287131420554`, copiados do IG-12, em rascunho sem erro. Pulei o #15 (legenda abre com o convite do CIOSP em português) e o #23 (imagem do mesmo Candy Coating do IG-24)
+- **Posts novos:** três dicas de exocad entraram como candidatas, #32 a #34, em [[2026-11-05-posts-para-captacao]]. As três chamam o Zero to Hero na legenda
+- **Não conferido:** o seguidor real do perfil. O token da BM não lê a conta do Instagram
+- **Aplicado (ok do Guilherme):** IG-16 pausado e IG-13 publicado pelo MCP. Conferido na API: IG-16 pausado, IG-13 ativo e em análise, rascunho vazio
+- **Próximo passo:** confirmar a aprovação do IG-13 e reler em 03/12 e 04/12 se a conversão volta. Levar #32 a #34 para o ok da Julia
+
 ### 2026-11-30 · Leitura das campanhas e grupo de 30/11
 - **O que fiz:** a pedido do Guilherme ("vamos otimizar as campanhas"), li na API as duas campanhas ativas de 27 a 30/11 e o grupo da manhã de 30/11. Nada mudou nas campanhas: a proposta ficou para o ok dele
 - **Resultado em:** [[2026-11-30-whatsapp-grupo-2]], e a leitura nos históricos da [[seguidores-frio-perfil]] e da [[vendas-quente-carrinho-aberto]]

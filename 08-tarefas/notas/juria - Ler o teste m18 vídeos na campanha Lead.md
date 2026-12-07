@@ -1,0 +1,12 @@
+---
+title: "Ler o teste m18: vídeos na campanha Lead"
+status: a-fazer
+cliente: juria
+due: 2026-12-16
+tags:
+  - task
+  - trafego-pago
+dateCreated: 2026-12-02T00:00:00.000-03:00
+id: 26106d4f-41f8-4d47-9160-d6e7fa180695
+---
+Conjunto "Vídeos - Lead" (`120250198540690208`) na `1310` desde 02/12, R$ 27/dia. Comparar com os estáticos da mesma campanha: escritórios criados e escritórios que importaram. Ficha em [[04-clientes/juria/campanhas/juria-leads-9estados-1310]].

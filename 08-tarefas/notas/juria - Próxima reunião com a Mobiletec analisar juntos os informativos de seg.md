@@ -10,3 +10,5 @@ tags:
 dateCreated: 2026-11-18T00:00:00.000-03:00
 id: ee459f7a-21a4-4603-8696-64c768adb8a5
 ---
+
+Reunião feita. As decisões o Guilherme passa depois (02/12/2026 (Guilherme)).

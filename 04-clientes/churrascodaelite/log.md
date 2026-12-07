@@ -12,6 +12,22 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-04 · Grupo de 03/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 03/12, 09h48 a 19h07, com três áudios transcritos (dois do Lucas e um do Guilherme) e uma imagem
+- **Resultado em:** `fontes/2026-12-04-whatsapp-grupo.md`
+- **Silêncio de 02/12:** o Lucas explicou em áudio (09h48) que passou mal em 02/12, com dor de cabeça e no olho, e evitou o telefone. "Hoje to on"
+- **Reunião:** o Guilherme pediu em áudio (09h56) um horário com o Lucas no computador para ajustar os funis de captação e do curso e organizar o que roda daqui para frente. Às 16h21 perguntou se ele estava livre. O Lucas respondeu "Bora" às 18h20, e o Guilherme mandou o link do Google Meet às 18h22. Pelo grupo, a reunião começou por volta das 18h22. O que se conversou e o que se decidiu não está no grupo
+- **Durante a reunião:** o Lucas mandou um número português, +351 936 608 889, sem dizer de quem é (18h51). O Guilherme mandou o e-mail guilherme@hub3ps.com (19h02). O Lucas mandou às 19h07 o print de um menu de aplicativo com o "GenTeam" circulado, sem texto junto
+- **Decisões:** nenhuma registrada no grupo
+- **Próximo passo:** o Guilherme registra a pauta e as decisões da reunião de 03/12 (IVA, remarketing do começo do mês, data do presencial, funil). Fechamento da Black e relatório ao Lucas seguem em aberto
+
+### 2026-12-03 · Grupo de 02/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 02/12, 10h44 a 14h26. Só mensagens do Guilherme
+- **Resultado em:** `fontes/2026-12-03-whatsapp-grupo.md`
+- **Reunião:** o Guilherme chamou o Lucas duas vezes: "Quando estiver livre, da um toque" (10h44) e "Está corrido por ai hoje?" (14h26). Nenhuma resposta do Lucas no grupo até a coleta. Não há registro no grupo de que a conversa de 02/12 aconteceu
+- **Decisões:** nenhuma nova
+- **Próximo passo:** fechar a conversa com o Lucas (IVA, remarketing do começo do mês, data do presencial). Fechamento da Black e relatório ao Lucas seguem em aberto
+
 ### 2026-12-02 · Grupo de 01/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 01/12, 10h14 a 15h05, com um áudio do Lucas transcrito
 - **Resultado em:** `fontes/2026-12-02-whatsapp-grupo.md`
@@ -335,3 +351,14 @@ Formato:
 - **Correção (29/11, Guilherme):** o rascunho aparecia no Ads Manager sem o público de seguidores e com o Advantage+ ativado. A campanha foi refeita pausada pela Marketing API (`120250867134260559`), com público e Advantage+ conferidos na leitura, e os anúncios estão em análise. O rascunho antigo (`120250866939150559`) fica para descartar com o OK do Guilherme. Detalhe na ficha
 - **No ar (29/11):** o Guilherme corrigiu o rascunho no Ads Manager e publicou a `120250866939150559`. Revisão do Claude na API: público e Advantage+ certos, mas a expansão do público ficou ligada nos dois conjuntos, a UTM do VL-14 saiu como `vl-15` e o "image_animation" ficou ligado. A campanha que o Claude criou pela API (`120250867134260559`) ficou duplicada e pausada, para arquivar. Detalhe na ficha
 - **Expansão do público (30/11):** o Guilherme decidiu deixar ligada nos dois conjuntos. Nada mudou na campanha, e a duplicada pausada segue sem arquivar
+
+## 02/12 · Leitura da captação de seguidores
+- **O que:** a pedido do Guilherme, leitura da `Seguidores | Frio | Perfil` e da fila de posts. A `Vendas | Quente | Black Week` está pausada (Guilherme, para rever estratégia e preço do curso)
+- **Resultado:** só o `Homem | IG-01` no ar, 0,26 € por seguidor desde 18/11 e 0,29 € nos últimos 7 dias. A lista de 13/11 é a fila: IG-03 não está disponível para anúncio, o próximo é o IG-04
+- **Resultado em:** [[campanhas/seguidores-frio-perfil|ficha]] e [[2026-11-13-posts-para-captacao|lista de posts]]
+- **Próximo passo:** subir o IG-04 num conjunto novo e comparar em 3 dias
+- **Correção (02/12, Guilherme):** o MCP cria, sim, o conjunto de visita ao perfil. Conjunto IG-04 (`120250918933010559`, 5 € por dia) e anúncio (`120250918934560559`) criados em rascunho e validados
+- **Publicado (02/12):** com o OK do Guilherme. O orçamento publicou como 7 € e não 5 €; corrigido e conferido na API. Campanha de seguidores agora com 12 € por dia (IG-01 7 €, IG-04 5 €). Leitura de comparação em 05/12
+
+## 04/12 · Report no grupo
+A pedido do Lucas, report curto enviado no grupo "Churrasco da Elite - Tráfego" com o OK do Guilherme, números da Meta até 04/12: 303,42 € investidos; seguidores 548 a 0,25 € (135,87 €); Black Week 14 finalizações de compra iniciadas a 2,36 € (33,08 €); lista de espera 37 inscritos a 3,63 € (134,47 €). Finalização é o InitiateCheckout, não venda: as vendas estão na Hotmart.

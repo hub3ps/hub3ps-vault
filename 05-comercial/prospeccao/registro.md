@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-04
+atualizado: 2026-12-07
 autor: claude
 ---
 # Registro de prospecção
@@ -12,6 +12,14 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 07/12/2026 | 99Freelas | Captação B2B high-ticket no Google e no Meta, com GTM, API de Conversões, CRM e alerta no WhatsApp (26 propostas) | https://www.99freelas.com.br/project/gestao-de-trafego-planejamento-e-estrategias-803495 | tráfego e IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-07.md` (R$ 2.500 de implantação + R$ 2.500 por mês) |
+| 07/12/2026 | 99Freelas | Grupo Bem Instalado, Google Ads e Meta Ads de 3 marcas (2 ecommerces e um SaaS), contrato mensal (39 propostas) | https://www.99freelas.com.br/project/gestao-mensal-de-trafego-no-google-ads-e-meta-ads-3-marcas-803268 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-07.md` (R$ 3.500 por mês pelas 3 marcas) |
+| 07/12/2026 | 99Freelas | Ecommerce de semijoias a lançar, Meta Ads e depois Google (34 propostas) | https://www.99freelas.com.br/project/gestao-de-trafego-pago-para-e-commerce-803441 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-07.md` (R$ 2.000 por mês) |
+| 07/12/2026 | 99Freelas | Professora de inglês online, captação de alunos para o WhatsApp (39 propostas) | https://www.99freelas.com.br/project/gestao-de-trafego-para-aulas-de-ingles-online-com-meta-ads-e-google-ads-803276 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-07.md` (R$ 2.000 por mês; verba pela regra pode não caber) |
+| 07/12/2026 | 99Freelas | Lançamento de curso de UGC no Meta para brasileiras nos EUA e na Europa, dez a jan (17 propostas) | https://www.99freelas.com.br/project/meta-ads-para-lancamento-de-curso-de-ugc-captacao-de-leads-fora-do-brasil-803426 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-07.md` (R$ 3.500 fechado, gestão mensal opcional) |
+| 04/12/2026 | 99Freelas | T2F, tráfego no Meta Ads para lançamento de curso ao vivo para psicólogos e médicos, ticket de R$ 397 a R$ 597 (19 propostas) | https://www.99freelas.com.br/project/gestao-de-trafego-pago-no-meta-ads-para-lancamento-de-curso-online-803068 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (R$ 5.000 pelo lançamento, gestão mensal opcional) |
+| 04/12/2026 | 99Freelas | Desbloqueio de WABA banida (erro 141014) e ativação da API oficial do WhatsApp (11 propostas) | https://www.99freelas.com.br/project/desbloqueio-de-waba-e-ativacao-da-api-oficial-do-whatsapp-erro-141014-803118 | IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (R$ 400 + R$ 600 na ativação, suporte opcional de R$ 500 por mês) |
+| 04/12/2026 | 99Freelas | Página de vendas, checkout e afiliados na Hotmart para um livro, conta da Espanha (1 proposta) | https://www.99freelas.com.br/project/criacao-de-pagina-de-vendas-checkout-e-configuracao-afiliados-na-hotmart-803044 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (R$ 1.500, 7 dias úteis, tráfego mensal opcional) |
 | 04/12/2026 | 99Freelas | Gestão de tráfego para infoproduto no perpétuo, Meta Ads, contrato mensal (16 propostas) | https://www.99freelas.com.br/project/gestao-de-trafego-pago-para-infoproduto-no-perpetuo-802981 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (R$ 2.500 por mês) |
 | 04/12/2026 | 99Freelas | Marketing para plataforma de estudos, social media e tráfego (22 propostas) | https://www.99freelas.com.br/project/marketing-para-plataforma-de-estudos-802953 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (só tráfego, R$ 2.000 por mês) |
 | 04/12/2026 | 99Freelas | Melhoria de campanha no Google Ads com sugestões do consultor do Google (24 propostas) | https://www.99freelas.com.br/project/melhoria-de-campanha-no-google-ads-802967 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-04.md` (R$ 500, 4 dias úteis, suporte mensal opcional) |

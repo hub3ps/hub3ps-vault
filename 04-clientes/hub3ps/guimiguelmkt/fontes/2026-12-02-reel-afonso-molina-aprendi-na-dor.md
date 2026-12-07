@@ -58,6 +58,7 @@ Entra na frente **"Vida em 7 segundos"** da [[estrategia]], como variação do f
 - Lote de 3, gravado num dia só, com takes dos álbuns do Google Fotos ou gravados na hora
 - Edição no Edits: cena de 7 a 10 s, música de fundo, gancho escrito no alto (caixa branca do padrão dele), sem legenda falada porque não tem fala
 - Legenda: método em passos curtos e numerados, fechando com "segue para ver os próximos". Sem "comenta X" por enquanto
+- Postar como Reel de teste (só para não seguidores), como está no [[fontes/2026-12-04-reel-anna-ferrari-modo-teste|modo teste]]
 - Postar nas sextas (frente "vida") ou em dias seguidos de uma mesma semana, e anotar views, seguidores ganhos, salvamentos e compartilhamentos de cada um
 - Comparar com os reels de 7 s com gancho de lista ("8 coisas que eu aprendi em 8 anos rodando anúncio"). Se "aprendi na dor" ganhar em seguidores por view, vira formato fixo; se empatar, fica como variação
 - Antes de postar, passar pelo [[ganchos#Checklist antes de postar: os 4 erros que matam o Reels (@leticiavaz)|checklist dos 4 erros]]

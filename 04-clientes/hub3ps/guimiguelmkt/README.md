@@ -21,7 +21,7 @@ Pasta do Instagram pessoal do Guilherme. Criada em 11/11/2026, a pedido dele.
 | `roteiros/` | um roteiro por vídeo, em tópicos, com data no nome, e a avaliação da gravação |
 | `campanhas/` | uma ficha por campanha paga do perfil, com os IDs e a lista de posts `IG-NN` |
 | Google Fotos | álbum **"Takes para conteúdo"** na conta gmdbra10 (perfil Guilherme do Chrome), criado em 27/11/2026: vídeos de treino, viagem, praia e café para reaproveitar. Vídeo com outra pessoa (criança, amigos) só com autorização dela. Sem camisa, não (pedido de 27/11) |
-| `fontes/` | transcrições das gravações brutas, que não se editam, e referências de conteúdo transcritas ([[fontes/2026-11-26-reel-julio-pacheco-marca-pessoal\|estrutura de marca pessoal]], [[fontes/2026-11-26-tiktok-leticia-vaz-grade-de-conteudo\|grade de conteúdo]], [[fontes/2026-12-01-reel-leticia-vaz-arquitetura-de-conteudo\|arquitetura de conteúdo e quadro fixo]], [[fontes/2026-12-01-perfil-1kevones-virais\|virais do @1kevones]], [[fontes/2026-12-02-reel-afonso-molina-aprendi-na-dor\|formato "aprendi na dor"]]) |
+| `fontes/` | transcrições das gravações brutas, que não se editam, e referências de conteúdo transcritas ([[fontes/2026-11-26-reel-julio-pacheco-marca-pessoal\|estrutura de marca pessoal]], [[fontes/2026-11-26-tiktok-leticia-vaz-grade-de-conteudo\|grade de conteúdo]], [[fontes/2026-12-01-reel-leticia-vaz-arquitetura-de-conteudo\|arquitetura de conteúdo e quadro fixo]], [[fontes/2026-12-01-perfil-1kevones-virais\|virais do @1kevones]], [[fontes/2026-12-02-reel-afonso-molina-aprendi-na-dor\|formato "aprendi na dor"]], [[fontes/2026-12-04-reel-anna-ferrari-modo-teste\|modo teste]], [[fontes/2026-12-04-reel-mate-jimenez-sistema-tofu\|sistema TOFU]]) |
 
 **Tudo de conteúdo fica nesta pasta** (decisão do Guilherme em 01/12/2026, que juntou a antiga `04-clientes/hub3ps/conteudo/` aqui). Os bastidores da operação que viram pauta ficam em [[pautas/README|pautas]]; o roteiro que sai deles vai para `roteiros/`.
 
@@ -29,6 +29,7 @@ Pasta do Instagram pessoal do Guilherme. Criada em 11/11/2026, a pedido dele.
 
 | Data | Vídeo | Público | Estado |
 |---|---|---|---|
+| 04/12 | [[roteiros/2026-12-04-calendario-dezembro\|Calendário de dezembro: 41 posts de 05 a 31/12]] | dono de negócio e gestor | ajustado em 04/12 (sem modo teste); P1, P2 e C4 prontos; faltam os takes; gravação 1 até 06/12 e 2 até 16/12 |
 | 11/11 | [[roteiros/2026-11-11-fim-do-gestor-de-trafego\|O fim do gestor de tráfego]] | gestor de tráfego | gravado em 11/11, corte sugerido na nota, falta editar e postar |
 | 11/11 | [[roteiros/2026-11-11-claude-meta-ads-contexto\|Não conecte o Claude no seu Meta Ads sem fazer isso antes]] | gestor de tráfego | publicado em 12/11 (IG-06), impulsionado desde 13/11 |
 | 17/11 | [[roteiros/2026-11-17-agente-whatsapp-tarefas\|Agente de IA que acompanha os grupos de WhatsApp]] | gestor de tráfego | publicado em 17/11 (IG-07), impulsionado no mesmo dia |

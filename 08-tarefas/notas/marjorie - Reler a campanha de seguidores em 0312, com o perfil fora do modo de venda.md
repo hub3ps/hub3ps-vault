@@ -14,3 +14,7 @@ Na [[seguidores-frio-perfil]], a visita ao perfil virava seguidor em 20% das vez
 - Ler de 01 a 03/12 o custo por seguidor do IG-12 e do IG-16, e a taxa de visita em seguidor
 - Conferir o campo de seguidores da API com o crescimento real do perfil, porque pode subcontar
 - Se a taxa voltar, segue o rodízio normal (próximo da fila: #15, com a legenda em português no começo). Se não voltar, o problema não é o perfil
+
+**02/12:** primeira leitura feita. Em 01/12 a conversão não voltou (IG-12 com 72 visitas e 2 seguidores), mas é um dia só. O IG-13 entrou em rascunho no lugar do #15, e a proposta é pausar o IG-16. O seguidor real do perfil não deu para conferir pela API. Aplicado no mesmo dia, com o ok do Guilherme: IG-16 pausado e IG-13 publicado (em análise). A releitura de 03/12 compara IG-12 e IG-13.
+
+**03/12 (rotina WhatsApp):** em 02/12, 14h35, o Guilherme combinou com a Julia pausar em dezembro e voltar em janeiro. Se a pausa incluir a campanha de seguidores, esta releitura perde o sentido. Ver [[marjorie - Definir o escopo da pausa de dezembro]].

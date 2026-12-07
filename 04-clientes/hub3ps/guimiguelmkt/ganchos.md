@@ -52,7 +52,7 @@ O próprio vídeo é um formato: título fixo no alto ("10 ganchos que sempre fu
 ## Formato: reels de 7 segundos com a lista na legenda (@afonsomolina)
 Do reel de [@afonsomolina](https://www.instagram.com/p/Deroxqvpgz1/) (19/10/2026, 59 s, 64 mil curtidas), mandado em 27/11. Ele dá o crédito da ideia a outro perfil.
 - **Vídeo:** 7 segundos de uma cena informal, sem falar nada: treinando, correndo, trabalhando, dirigindo
-- **Som:** música de fundo no Edits. Não precisa ser a que está em alta
+- **Som:** música de fundo no Edits. Não precisa ser a que está em alta (a @annaferraribs diz o contrário; vamos testar as duas no [[fontes/2026-12-04-reel-anna-ferrari-modo-teste|modo teste]])
 - **Texto na tela:** um gancho de curiosidade com número, como "7 coisas que eu aprendi para alcançar esse resultado"
 - **A lista vai na legenda, não no vídeo.** A pessoa lê a legenda enquanto o vídeo repete, e a repetição faz o Instagram entregar mais
 - O CTA dele ("digita 100K e olha o direct") pede entrega automática por DM. **Decisão de 27/11/2026:** automação de DM está liberada, mas só quando o perfil tiver mais seguidores
