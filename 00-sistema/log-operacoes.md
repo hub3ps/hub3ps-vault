@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-08 · hub3ps · Prospecção ativa, rodada das 18h: interrompida pelo limite de uso do Claude depois da leitura do runbook, da estratégia e do registro; nenhuma fonte foi buscada, nenhum rascunho escrito e nenhum aviso enviado. A rodada das 20h pega o que ficou para trás
 - 2026-12-08 · churrascodaelite · Site único estruturado em protótipo: home, orçamento, obrigado, casamentos, empresas, sobre, curso, loja e blog · `agencia_marketing/clients/churrascodaelite/site/`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 16h: 2 oportunidades pontuais de IA no 99Freelas, com suporte mensal opcional (estrutura de IA no Claude para growth hacker, R$ 3.000; CRM com WhatsApp oficial para imobiliário, R$ 3.500); social media, Raízes Vivas e dev no 99Freelas, Solidity no Upwork, Scoop e Blacksmith no LinkedIn descartados; nada passou em Gmail, Trampos, Remotar, Gupy e Indeed; Chrome "Browser 1"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
 - 2026-12-08 · churrascodaelite · Protótipo do site único: /orcamento e /obrigado, sem publicar · `agencia_marketing/clients/churrascodaelite/site/`
