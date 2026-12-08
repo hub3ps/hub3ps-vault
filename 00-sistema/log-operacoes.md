@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-08 · churrascodaelite · Protótipo do site único: /orcamento e /obrigado, sem publicar · `agencia_marketing/clients/churrascodaelite/site/`
 - 2026-12-08 · churrascodaelite · Rascunho do funil de captação de clientes de eventos, do zero · `04-clientes/churrascodaelite/entregas/2026-12-08-funil-captacao-clientes.md`
 - 2026-12-08 · churrascodaelite · Mapa de serviços e pontos de contato do Lucas, a partir da bio · `04-clientes/churrascodaelite/entregas/2026-12-08-mapa-servicos-e-contatos.md`
 - 2026-12-08 · churrascodaelite · Reunião de 03/12 com o Lucas registrada pela transcrição: decisões no cliente.md e 10 tarefas novas · `04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas.md`

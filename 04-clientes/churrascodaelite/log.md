@@ -382,3 +382,6 @@ Lido no navegador, a partir de `bio.churrascodaelite.pt`: serviços de evento, f
 
 ## 08/12 · Funil de captação de clientes, rascunho
 A auditoria da estrutura atual parou: o acesso ao Genspark é só contato no GenTeam e o Kapso não veio. O Guilherme decidiu estruturar do zero. Rascunho em [[entregas/2026-12-08-funil-captacao-clientes]], no modelo do Apex, com 3 decisões dele e 7 insumos do Lucas.
+
+## 08/12 · Protótipo da página de orçamento
+Decisões do Guilherme: formulário antes do WhatsApp, anúncios para a página de orçamento dentro de um site único (eventos, curso, produtos), verba depois. A página de orçamento é landing completa, e a bio aponta para o site principal. Protótipo em Astro em `agencia_marketing/clients/churrascodaelite/site/`: `/orcamento` (formulário em 2 passos no topo, serviços, extras, tipos de evento, como funciona, Lucas e TV, opiniões do Google, perguntas) e `/obrigado` (resumo e WhatsApp com a mensagem preenchida). Conferido no navegador, computador e celular, e o envio de teste chegou ao obrigado. Sem Pixel, sem planilha e com noindex. Não publicado, não commitado. Rascunho de mensagem ao Lucas pedindo os insumos, à espera do ok.
