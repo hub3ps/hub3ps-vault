@@ -12,6 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-08 · Grupo de 04 a 07/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 04/12, 11h35, a 07/12, 09h16, com um áudio do Lucas transcrito
+- **Resultado em:** `fontes/2026-12-08-whatsapp-grupo.md`
+- **Tráfego:** o Lucas pediu em áudio (04/12, 11h35) para direcionar o tráfego "só para o churrasco, pelo menos por enquanto", até organizar a questão do curso. O Guilherme: só a captação de seguidores está rodando, e os anúncios do curso já foram pausados (11h46)
+- **Métricas:** o Lucas pediu as métricas para fazer ele mesmo o abandono de carrinho (11h35). O Guilherme prometeu "um resumo hoje" de tudo que rodou até agora (04/12, 11h46). Não há envio do resumo no grupo até 07/12, 09h16
+- **Anúncio:** o Lucas mandou um post do Instagram (`instagram.com/p/DeSSnzAMnWm`) com "Então tá rodando esse anúncio aqui" (16h40). Não diz de quem é o post. O Guilherme: "Vou dar uma olhada no funil dele" (17h12)
+- **Grupo:** o Lucas perguntou se dá para converter a galera do grupo neste começo de mês (05/12, 08h26). O Guilherme: "Com certeza", vai ajustar o valor do curso na Hotmart e na LP e então mandar no grupo de novo (07/12, 09h15). O preço novo não foi dito
+- **Decisões:** tráfego pago só para captação de seguidores, curso pausado (pedido do Lucas, confirmado pelo Guilherme, 04/12). Nova oferta no grupo depois do ajuste de preço (Guilherme, 07/12)
+- **Próximo passo:** mandar ao Lucas o resumo de métricas prometido para 04/12. Definir o preço, ajustar Hotmart e LP e reenviar no grupo. Olhar o funil do post que o Lucas mandou. Registrar as decisões da reunião de 03/12 segue em aberto
+
 ### 2026-12-04 · Grupo de 03/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 03/12, 09h48 a 19h07, com três áudios transcritos (dois do Lucas e um do Guilherme) e uma imagem
 - **Resultado em:** `fontes/2026-12-04-whatsapp-grupo.md`

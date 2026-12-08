@@ -6,6 +6,14 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-08 · Grupo de 06 e 07/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 06/12, 17h42, a 07/12, 21h59, com um áudio do Guilherme transcrito e duas imagens
+- **Resultado em:** `fontes/2026-12-08-whatsapp-grupo.md`
+- **Cobranças:** a Julia mandou o recibo da Meta de US$ 20,09 (01 a 03/12) e disse que a Marj percebeu cobrança ainda (06/12, 17h42). O Guilherme respondeu em áudio que as campanhas estão pausadas e que deve ser o saldo da conta (18h31). Em 07/12, 10h13, disse no grupo que a conta está zerada e que o gasto ficou "no máximo $15 por dia". A conferência está na entrada de 07/12 abaixo
+- **Invoice:** a Julia lembrou do invoice do serviço (07/12, 10h42). O Guilherme perguntou se pode mandar pelo Wise, com o valor convertido em USD, e a Marjorie disse "Simm" (15h10). Ele mandou o link às 15h26. A Marjorie pediu a fatura em nome da empresa, **MDC Studio LLC**, 33 N Gould St, Sheridan, Wyoming 82801 (20h17). O Guilherme ajustou e reenviou às 20h23. A Marjorie: "feito! obrigadaaa" (21h59). O valor em USD não foi dito no grupo
+- **Decisões:** invoice pelo Wise, em USD, em nome da MDC Studio LLC (Guilherme e Marjorie, 07/12)
+- **Próximo passo:** o Guilherme confirma no Wise que o pagamento entrou e registra o valor em USD, que fixa o fee em dólar. Escopo da pausa de dezembro e estratégia de janeiro seguem em aberto
+
 ### 2026-12-07 · Cobranças do cartão conferidas com o gasto
 - **Resumo no grupo (ok do Guilherme):** enviei no "CURSO EXOCAD 🚀🇧🇷" o resumo dos anúncios de 06/11 a 03/12, lido pelo MCP na vida toda de cada campanha. Seguidores: US$ 277,86, 1.670 visitas e 226 seguidores (US$ 1,23 por seguidor). Distribuição: US$ 69,49, 8.673 pessoas e 8.571 ThruPlays (US$ 0,01). Lembrete da lista de espera: US$ 13,74 e 71 inscrições (US$ 0,19). Carrinho: US$ 40,00, 334 visitas na página e 7 cliques no botão de compra (US$ 5,71). Seguidores somando todas as campanhas: 324. Total de US$ 401,09, batendo com o cartão. Vendas ficaram de fora, porque se medem na Circle. O `send_message` do MCP deu "connection reset", nada chegou ao grupo, e o envio saiu por POST direto na ponte, que confirmou
 - **O que fiz:** a pedido do Guilherme, comparei as cobranças da conta `2540479789760330` com o gasto. As cobranças vieram dos eventos "Account billed" do histórico da conta, lidos pelo MCP, e o gasto veio dos insights diários da API
