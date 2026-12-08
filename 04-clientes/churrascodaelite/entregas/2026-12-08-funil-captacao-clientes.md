@@ -88,7 +88,37 @@ Do [[2026-12-08-mapa-servicos-e-contatos#Inconsistências para corrigir|mapa]]: 
 | 3 | começo de janeiro | campanhas de eventos e remarketing no ar, painel |
 | 4 | janeiro e fevereiro | pós-evento (avaliação, reativação) e o site novo |
 
-## Decisões do Guilherme
-1. **Número do WhatsApp:** migrar o `936 608 889` do Kapso para o nosso sistema (o Lucas perde a automação atual, e ganha uma ferramenta só, como pediu) ou abrir um número novo só para o funil
-2. **Entrada dos anúncios:** página de orçamento (recomendado: qualifica antes e mede melhor) ou clique direto para o WhatsApp
-3. **Verba e começo das campanhas:** 300 € por mês a partir de janeiro, ou um teste ainda em dezembro para a agenda do verão de 2027
+## Decisões do Guilherme (08/12)
+1. **Formulário antes do WhatsApp.** Por enquanto o número sai da frente: nenhum botão de WhatsApp ou telefone antes do formulário. O contato pelo WhatsApp só entra depois do formulário preenchido. A escolha entre migrar o `936 608 889` do Kapso ou abrir número novo fica para quando o agente entrar
+2. **Os anúncios vão para a página de orçamento**, dentro de um site único do Churrasco da Elite, com eventos e orçamento, curso e produtos
+3. **Verba depois:** primeiro estruturar o funil; a verba se define quando as campanhas forem subir
+
+## Site único: avaliação (08/12)
+Boa opção, com quatro cuidados.
+
+**Por que vale:**
+- Uma marca e um domínio concentram a autoridade no Google e na busca por IA, que era o plano do site novo na call de 03/12 (trajetória, treinamentos, blog)
+- O perfil do Google, a bio e os anúncios passam a apontar para o mesmo lugar, com um Pixel só e um rastreio só
+- Hoje são cinco endereços soltos: loja Shopify em `www`, bio e curso na Vercel, página antiga do curso em `churracodaelitept.com` e um app com login em `churrascodaelite.com`. Some a confusão de três preços e dois telefones
+
+**Cuidados:**
+1. **Eventos é a página principal.** É o negócio que paga as contas; curso e loja entram no menu como secundários. Hoje o `www` abre numa loja de dropshipping, o que derruba a confiança de quem procura catering para casamento
+2. **O anúncio cai direto na página de orçamento**, sem menu para fugir, nunca na home. A navegação completa fica para quem chega pelo Google ou pela bio
+3. **Checkout fica onde está.** Curso na Hotmart e produtos na Shopify. A loja vira `loja.churrascodaelite.pt` (a Shopify aceita subdomínio) ou só o catálogo dentro do site com o botão de compra da Shopify. O curso pode ir para `/curso`, com `curso.churrascodaelite.pt` redirecionando
+4. **Conversões separadas por caminho da URL:** `Lead` de orçamento só em `/orcamento`, as do curso só em `/curso`, para uma campanha não aprender com o público da outra
+
+**Domínio:** `www.churrascodaelite.pt` e a raiz apontam hoje para a Shopify; `bio.` e `curso.` já estão na Vercel; o DNS é do dominios.pt (`host-redirect.com`). Para o site único, `www` vai para a Vercel e a loja para `loja.`, com redirecionamento das URLs de produto. Mexer no `www` é decisão do Lucas, porque mexe na loja dele.
+
+**Proposta de mapa do site:**
+| Caminho | Conteúdo |
+|---|---|
+| `/` | eventos: fogo de chão, buffet, menus, extras, fotos e vídeos, avaliações do Google, "como funciona", chamada para o orçamento |
+| `/orcamento` | formulário em 2 passos (destino dos anúncios e da bio) |
+| `/obrigado` | confirmação e, só aqui, o botão para continuar no WhatsApp |
+| `/casamentos`, `/empresas` | páginas por tipo de evento, para busca e para anúncios específicos |
+| `/sobre` | a trajetória do Lucas |
+| `/curso` | curso online e workshop presencial |
+| `/loja` | produtos, com compra na Shopify |
+| `/blog` | conteúdo semanal (casamento, fogo de chão) |
+
+A bio (`bio.churrascodaelite.pt`) tem hoje cinco botões de WhatsApp e um "Ligar agora". Com a decisão 1, eles passam a levar para `/orcamento` quando o site entrar.
