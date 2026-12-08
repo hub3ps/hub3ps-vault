@@ -113,7 +113,7 @@ Boa opção, com quatro cuidados.
 | Caminho | Conteúdo |
 |---|---|
 | `/` | eventos: fogo de chão, buffet, menus, extras, fotos e vídeos, avaliações do Google, "como funciona", chamada para o orçamento |
-| `/orcamento` | formulário em 2 passos (destino dos anúncios e da bio) |
+| `/orcamento` | landing page completa, sem o menu do site (destino dos anúncios e da bio): promessa e passo 1 do formulário no topo, fotos e vídeo reais, "+1.000 eventos" e "visto na TV", serviços e extras, como funciona, avaliações do Google, perguntas frequentes e o formulário de novo no fim. Não é só o formulário: quem vem do anúncio ainda não conhece a empresa (dúvida do Guilherme, 08/12) |
 | `/obrigado` | confirmação e, só aqui, o botão para continuar no WhatsApp |
 | `/casamentos`, `/empresas` | páginas por tipo de evento, para busca e para anúncios específicos |
 | `/sobre` | a trajetória do Lucas |
@@ -122,3 +122,5 @@ Boa opção, com quatro cuidados.
 | `/blog` | conteúdo semanal (casamento, fogo de chão) |
 
 A bio (`bio.churrascodaelite.pt`) tem hoje cinco botões de WhatsApp e um "Ligar agora". Com a decisão 1, eles passam a levar para `/orcamento` quando o site entrar.
+
+**Link da bio (recomendação, 08/12):** o site principal, com UTM `utm_source=instagram&utm_medium=bio`. Quem vem do Instagram já conhece o Lucas e chega com intenções misturadas (evento, curso, workshop, produto), ao contrário do anúncio, que traz só quem quer orçamento. A home abre com eventos e o botão de orçamento no topo, e leva ao curso e à loja logo abaixo. O segundo link do Instagram vai direto para `/curso`. Com o site no ar, a página `bio.churrascodaelite.pt` deixa de ser preciso e redireciona para a home.
