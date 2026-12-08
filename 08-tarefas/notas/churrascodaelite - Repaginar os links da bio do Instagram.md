@@ -1,0 +1,12 @@
+---
+title: "Repaginar os links da bio do Instagram: contratar evento e comprar o curso"
+status: a-fazer
+cliente: churrascodaelite
+tags:
+  - task
+  - lp-e-site
+dateCreated: 2026-12-08T18:00:00.000-03:00
+autor: claude
+---
+
+Da reunião de 03/12 (00:06:33): deixar claro na bio "aqui é para me contratar, aqui é o meu curso". Hoje o link da bio leva ao formulário que alimenta o atendimento (00:08:41), então a página nova tem que manter esse caminho. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].

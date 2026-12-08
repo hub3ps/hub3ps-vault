@@ -1,0 +1,13 @@
+---
+title: "Marcar com o Lucas a call de acompanhamento, antes do Natal"
+status: a-fazer
+cliente: churrascodaelite
+tags:
+  - task
+  - comercial
+  - gui
+dateCreated: 2026-12-08T18:00:00.000-03:00
+autor: claude
+---
+
+Na reunião de 03/12 o Guilherme propôs nova call "no final da semana que vem" (por volta de 11 ou 12/12), antes do Natal, para mostrar a estrutura nova (00:24:28 e 00:45:56). Dia não marcado. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].

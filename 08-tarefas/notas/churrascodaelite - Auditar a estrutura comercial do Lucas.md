@@ -1,0 +1,15 @@
+---
+title: "Auditar a estrutura comercial do Lucas: fluxo de atendimento, custo das ferramentas e histórico de leads"
+status: a-fazer
+cliente: churrascodaelite
+tags:
+  - task
+  - comercial
+  - gui
+dateCreated: 2026-12-08T18:00:00.000-03:00
+autor: claude
+---
+
+Da reunião de 03/12. Hoje o lead chama no WhatsApp ou preenche o formulário da bio e do site; uma IA (Claude com o Capsul, ligado à API oficial da Meta) pergunta os dados, preenche o formulário, manda o menu do tipo de evento, faz follow-up e tenta marcar reunião online ou presencial. O G-Spark é o "cérebro" do e-mail. O Lucas acha caro: cerca de 20 € por mês no Capsul, mais o Claude e o G-Spark (00:25:12). O Capsul mostra o ID do anúncio e o criativo de quem chegou por anúncio (00:44:40).
+
+O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver se dá para unificar numa só, e levantar no histórico quantos leads se perderam e quantos fecharam. Não mexer na estrutura atual: montar a nova por fora e medir antes (00:23:47). O acesso ao G-Spark saiu na própria reunião; o do Capsul ficou pendente. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].

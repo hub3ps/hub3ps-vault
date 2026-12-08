@@ -372,3 +372,7 @@ Formato:
 
 ## 04/12 · Report no grupo
 A pedido do Lucas, report curto enviado no grupo "Churrasco da Elite - Tráfego" com o OK do Guilherme, números da Meta até 04/12: 303,42 € investidos; seguidores 548 a 0,25 € (135,87 €); Black Week 14 finalizações de compra iniciadas a 2,36 € (33,08 €); lista de espera 37 inscritos a 3,63 € (134,47 €). Finalização é o InitiateCheckout, não venda: as vendas estão na Hotmart.
+
+## 08/12 · Reunião de 03/12 com o Lucas registrada
+Transcrição do Gemini (Gmail e Drive do guitrafegopago) salva em [[fontes/2026-12-03-reuniao-lucas|fontes]]. Decisões: dois funis em paralelo, com o de clientes de eventos primeiro; curso a 19,90 € como produto de entrada, relançado em janeiro com tráfego direto para a página de vendas, sem grupo de WhatsApp; 350 € por mês mantidos até janeiro, vencimento todo dia 10; site novo com SEO e otimização para IA. Acesso ao G-Spark já dado; Capsul e WhatsApp de teste pendentes do Lucas. Dez tarefas novas no quadro do cliente.
+- **Conflito a decidir:** testar tráfego do curso "em uma semana" (reunião) contra o pedido do Lucas em 04/12 de anunciar só o churrasco por enquanto
