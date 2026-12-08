@@ -376,3 +376,6 @@ A pedido do Lucas, report curto enviado no grupo "Churrasco da Elite - Tráfego"
 ## 08/12 · Reunião de 03/12 com o Lucas registrada
 Transcrição do Gemini (Gmail e Drive do guitrafegopago) salva em [[fontes/2026-12-03-reuniao-lucas|fontes]]. Decisões: dois funis em paralelo, com o de clientes de eventos primeiro; curso a 19,90 € como produto de entrada, relançado em janeiro com tráfego direto para a página de vendas, sem grupo de WhatsApp; 350 € por mês mantidos até janeiro, vencimento todo dia 10; site novo com SEO e otimização para IA. Acesso ao G-Spark já dado; Capsul e WhatsApp de teste pendentes do Lucas. Dez tarefas novas no quadro do cliente.
 - **Conflito a decidir:** testar tráfego do curso "em uma semana" (reunião) contra o pedido do Lucas em 04/12 de anunciar só o churrasco por enquanto
+
+## 08/12 · Mapa de serviços e pontos de contato
+Lido no navegador, a partir de `bio.churrascodaelite.pt`: serviços de evento, formação e loja, todos os canais de contato e 7 inconsistências (dois telefones, empresa e endereço errados na loja, curso em três páginas com três preços, site oficial que é loja de dropshipping, bio sem rastreio). Resultado em [[entregas/2026-12-08-mapa-servicos-e-contatos]]. O Guilherme decidiu esperar para iniciar o tráfego do curso.

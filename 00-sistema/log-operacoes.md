@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-08 · churrascodaelite · Mapa de serviços e pontos de contato do Lucas, a partir da bio · `04-clientes/churrascodaelite/entregas/2026-12-08-mapa-servicos-e-contatos.md`
 - 2026-12-08 · churrascodaelite · Reunião de 03/12 com o Lucas registrada pela transcrição: decisões no cliente.md e 10 tarefas novas · `04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas.md`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 14h: 1 oportunidade recorrente no 99Freelas (lançamento da Enfrento Holofote, escola de oratória em SP, Meta Ads para o WhatsApp, R$ 2.000 por mês); cadastro em marketplaces e PWA de vídeo no 99Freelas, Virtustant no LinkedIn, G7 Previdenciária nas publicações e Caiena no Remotar descartados; nada passou em Gmail, Upwork, Trampos, Gupy e Indeed; Chrome "Browser 2"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 12h: nada novo passou no filtro em Gmail, 99Freelas, Upwork, LinkedIn, Trampos, Remotar, Gupy e Indeed (3 LPs sem tráfego no 99Freelas, agência de Angola no Upwork e analista de mídia da PYXYS no Trampos descartados); Chrome "Browser 2"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
