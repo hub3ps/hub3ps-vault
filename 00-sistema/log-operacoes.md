@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-08 · hub3ps · Prospecção ativa, rodada das 10h: 1 oportunidade pontual no 99Freelas (Google Ads e Merchant Center para a ESB Elétrica, loja de energia solar na Nuvemshop, R$ 1.500; exige certificação Google Ads); sites no 99Freelas, ADV Leads e SME Careers no LinkedIn descartados; nada passou em Gmail, Upwork, Trampos, Remotar, Gupy e Indeed; Chrome "Browser 2"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 8h: nada novo passou no filtro em Gmail, 99Freelas, Upwork, LinkedIn, Trampos, Remotar, Gupy e Indeed (media buyer de agência americana no Upwork, Tri Force, Same Day Auto e Spotlight no LinkedIn e Tessa Talent no Remotar descartados); Chrome "Browser 1"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
 - 2026-12-08 · marjorie · WhatsApp diário: grupo de 06 e 07/12 (cobranças conferidas, invoice pelo Wise em nome da MDC Studio LLC, pago segundo a Marjorie); invoice e razão social feitos · `04-clientes/marjorie/fontes/2026-12-08-whatsapp-grupo.md`
 - 2026-12-08 · churrascodaelite · WhatsApp diário: grupo de 04 a 07/12 (tráfego só em seguidores, curso pausado, resumo de métricas prometido, preço novo para reenviar no grupo); 2 tarefas novas · `04-clientes/churrascodaelite/fontes/2026-12-08-whatsapp-grupo.md`
