@@ -15,3 +15,5 @@ Da reunião de 03/12. Hoje o lead chama no WhatsApp ou preenche o formulário da
 O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver se dá para unificar numa só, e levantar no histórico quantos leads se perderam e quantos fecharam. Não mexer na estrutura atual: montar a nova por fora e medir antes (00:23:47). O acesso ao G-Spark saiu na própria reunião; o do Capsul ficou pendente. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].
 
 08/12: primeiro passo feito, o mapa de serviços e canais em [[2026-12-08-mapa-servicos-e-contatos]]. Falta o que só se vê com acesso: Kapso, Genspark e o histórico de leads.
+
+08/12: o "acesso ao Genspark" dado na call é só uma conexão no GenTeam: a conta guilherme@hub3ps.com (plano grátis, 100 créditos) tem o Lucas como contato numa conversa vazia, sem ver as tarefas, os workflows, o GenMail nem o Claw dele. Para auditar, falta o Lucas pôr o Guilherme como membro do workspace dele (edição Business ou equipe) ou mostrar os workflows numa call com a tela aberta.
