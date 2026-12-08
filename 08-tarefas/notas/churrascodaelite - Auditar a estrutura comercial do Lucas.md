@@ -17,3 +17,5 @@ O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver 
 08/12: primeiro passo feito, o mapa de serviços e canais em [[2026-12-08-mapa-servicos-e-contatos]]. Falta o que só se vê com acesso: Kapso, Genspark e o histórico de leads.
 
 08/12: o "acesso ao Genspark" dado na call é só uma conexão no GenTeam: a conta guilherme@hub3ps.com (plano grátis, 100 créditos) tem o Lucas como contato numa conversa vazia, sem ver as tarefas, os workflows, o GenMail nem o Claw dele. Para auditar, falta o Lucas pôr o Guilherme como membro do workspace dele (edição Business ou equipe) ou mostrar os workflows numa call com a tela aberta.
+
+08/12: o Guilherme deixou a auditoria de lado ("deixa pra lá"); o funil será feito do zero.

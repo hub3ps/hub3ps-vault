@@ -379,3 +379,6 @@ Transcrição do Gemini (Gmail e Drive do guitrafegopago) salva em [[fontes/2026
 
 ## 08/12 · Mapa de serviços e pontos de contato
 Lido no navegador, a partir de `bio.churrascodaelite.pt`: serviços de evento, formação e loja, todos os canais de contato e 7 inconsistências (dois telefones, empresa e endereço errados na loja, curso em três páginas com três preços, site oficial que é loja de dropshipping, bio sem rastreio). Resultado em [[entregas/2026-12-08-mapa-servicos-e-contatos]]. O Guilherme decidiu esperar para iniciar o tráfego do curso.
+
+## 08/12 · Funil de captação de clientes, rascunho
+A auditoria da estrutura atual parou: o acesso ao Genspark é só contato no GenTeam e o Kapso não veio. O Guilherme decidiu estruturar do zero. Rascunho em [[entregas/2026-12-08-funil-captacao-clientes]], no modelo do Apex, com 3 decisões dele e 7 insumos do Lucas.
