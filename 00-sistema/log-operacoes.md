@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-09 · churrascodaelite · WhatsApp diário: grupo de 08/12 registrado (curso no grupo com valor novo, funil de clientes nesta semana, obra em janeiro, login do Kapso); 4 tarefas atualizadas e 1 nova; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-09-whatsapp-grupo.md`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 20h: 1 oportunidade recorrente no 99Freelas (tráfego para infoproduto com teste de custo por venda, R$ 2.000 por mês); precificação com IA para supermercado, social media de software house e demais projetos fora do escopo no 99Freelas, Inbound Sales no Upwork, Virtustant, Bahia Education e Obramax no LinkedIn descartados; nada passou em Gmail, Trampos, Remotar, Gupy e Indeed; Chrome "Browser 1"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-08.md`
 - 2026-12-08 · hub3ps · Prospecção ativa, rodada das 18h: interrompida pelo limite de uso do Claude depois da leitura do runbook, da estratégia e do registro; nenhuma fonte foi buscada, nenhum rascunho escrito e nenhum aviso enviado. A rodada das 20h pega o que ficou para trás
 - 2026-12-08 · churrascodaelite · Site único estruturado em protótipo: home, orçamento, obrigado, casamentos, empresas, sobre, curso, loja e blog · `agencia_marketing/clients/churrascodaelite/site/`

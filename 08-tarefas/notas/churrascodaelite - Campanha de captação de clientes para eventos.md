@@ -11,3 +11,5 @@ autor: claude
 ---
 
 Da reunião de 03/12: depois de entender a estrutura comercial, rodar campanha para captar cliente de evento e medir o funil inteiro para ver onde perde gente (00:11:10). O Lucas pensa em uns 300 € por mês em tráfego; um evento ou uma obra (5 a 30 mil €) paga tudo (00:18:49). O investimento da obra ele ainda vai alinhar com os sócios, e o Guilherme se ofereceu para explicar a eles. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].
+
+09/12: em 08/12, 08h28, o Guilherme pediu ao Lucas que inicie a estruturação do funil de captação de clientes e disse que os anúncios começam "essa semana". Às 11h35: revisa tudo, avisa o Lucas para conversarem e sobe os anúncios novos "ainda essa semana". O Lucas: "Bora meter marcha pra testar". Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-09-whatsapp-grupo|2026-12-09-whatsapp-grupo]].

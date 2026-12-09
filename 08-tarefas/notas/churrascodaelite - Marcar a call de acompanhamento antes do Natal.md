@@ -11,3 +11,5 @@ autor: claude
 ---
 
 Na reunião de 03/12 o Guilherme propôs nova call "no final da semana que vem" (por volta de 11 ou 12/12), antes do Natal, para mostrar a estrutura nova (00:24:28 e 00:45:56). Dia não marcado. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-03-reuniao-lucas|2026-12-03-reuniao-lucas]].
+
+09/12: em 08/12 o Lucas propôs uma call para a obra, "pra agilizar isso com calma" (11h36), e o Guilherme quer fazer antes do fim do ano, para começar a obra na primeira semana de janeiro (11h37). Dia segue sem marcar. Dá para juntar na mesma call: funis e obra. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-09-whatsapp-grupo|2026-12-09-whatsapp-grupo]].

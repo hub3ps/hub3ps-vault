@@ -12,6 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-09 · Grupo de 08/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 08/12, 08h28 a 18h31. Sem áudio
+- **Resultado em:** `fontes/2026-12-09-whatsapp-grupo.md`
+- **Curso no grupo:** o Guilherme disse que "hoje já podemos movimentar o grupo, com o valor novo do curso" (08h28). O valor não foi dito no grupo. A fonte da LP no repositório (`lps/lista-black/black/`) ainda mostra 49,90 € + IVA e as datas da Black (conferido pela rotina em 09/12); a Hotmart não foi conferida
+- **Funil de clientes:** o Guilherme pediu ao Lucas que inicie a estruturação do funil de captação de clientes, com start dos anúncios "essa semana" (08h28). O Lucas: "Bora meter marcha pra testar" (11h34). O Guilherme revisa tudo e avisa para conversarem e subirem os anúncios novos, "ainda essa semana" (11h35)
+- **Obra:** o Lucas disse que a obra vai avançar, para começar em janeiro, e pediu para ver se o Guilherme "dava pra ajudar neste começo até entrar pelo menos 1 trabalho da obra". Vai mandar o Instagram para o Guilherme ver o que melhorar, e propôs uma call para isso (11h36). O Guilherme quer a call antes do fim do ano, para dar o start na primeira semana de janeiro com tudo pronto (11h37). Dia não marcado. O pedido de ajuda no começo não teve resposta no grupo
+- **Kapso:** o Guilherme chamou de Kapso o sistema da reunião de 03/12 e pediu o login hoje (14h58). O Lucas mandou o e-mail da conta, churrasco.da.elite@gmail.com, e sugeriu tentar acessar "de outro modo pra ver se manda pro e-mail" (18h31). Sem senha no grupo
+- **Decisões:** anúncios do funil de clientes começam nesta semana (Guilherme, 08/12). Call da obra antes do fim do ano e start da obra na primeira semana de janeiro (Guilherme, 08/12, sem dia marcado)
+- **Próximo passo:** o Guilherme tenta o acesso ao Kapso com o e-mail do Lucas. Conferir se o preço novo está na Hotmart e na LP antes de o Lucas soltar no grupo. Marcar a call (obra e funis). Resumo de métricas prometido em 04/12 segue sem envio no grupo
+
 ### 2026-12-08 · Grupo de 04 a 07/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 04/12, 11h35, a 07/12, 09h16, com um áudio do Lucas transcrito
 - **Resultado em:** `fontes/2026-12-08-whatsapp-grupo.md`
