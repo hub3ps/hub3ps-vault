@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-09 · Site novo em prévia na Vercel
+- **O que:** a pedido do Guilherme, o site único (com a bio) subiu como prévia no projeto Vercel `churrasco-da-elite` (time hub3psmarketing), pela CLI, a partir de uma cópia do build no scratchpad. Sem `--prod`: o `curso.churrascodaelite.pt` e o `churrascodaelite.vercel.app` seguem com a LP da lista, conferido depois
+- **Resultado em:** `https://churrasco-da-elite-a9s3l4nyn-hub3psmarketing.vercel.app` (pede login na Vercel, pela proteção do projeto). Link de partilha criado em 09/12, vale até 10/12 às 17h35. As 10 páginas, o robots.txt (fechado), o llms.txt e o mapa do site respondem 200
+- **Decisões:** prévia e não produção, porque a produção do projeto é a LP do curso. Segue com `noindex`, sem Pixel e sem gravar o pedido
+- **Próximo passo:** ferramenta que recebe os leads; depois, domínio e produção
+
 ### 2026-12-09 · Página nova do link na bio
 - **O que:** a pedido do Guilherme ("refazer o site do link na bio, uma página top"), a bio foi refeita como `/bio` dentro do site único, no visual do site. Topo com capa, logo no selo que gira, provas (+1.000 eventos, 4,8 no Google, até 500 convidados) e o botão "Pedir orçamento"; atalhos por tipo de evento, que abrem o formulário com o tipo escolhido; mesa de entradas de Natal com contador, que sai sozinha da página depois de 22/12; cartões com foto para casamentos, empresas, curso, loja e a história do Lucas; lista de espera do workshop no mesmo Google Form da bio antiga; galeria, opiniões do Google em carrossel e fecho com orçamento
 - **Resultado em:** `agencia_marketing/clients/churrascodaelite/site/src/pages/bio.astro`, conferida em 375 px e no computador. Cada botão leva a origem `utm_source=instagram&utm_medium=bio&utm_content=<botão>`, que agora fica guardada em qualquer página do site (antes só na de orçamento). A mesa de Natal abre o formulário com o extra "Mesa de entradas" marcado
