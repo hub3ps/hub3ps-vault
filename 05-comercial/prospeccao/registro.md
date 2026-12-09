@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 autor: claude
 ---
 # Registro de prospecção
@@ -12,6 +12,8 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 09/12/2026 | 99Freelas | Automação diária de dados comerciais: robô coleta CRM e WhatsApp, análise com IA, Drive, envio e dashboard publicado (37 propostas) | https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049 | IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-09.md` (R$ 3.500 de implantação, suporte opcional de R$ 600 por mês) |
+| 09/12/2026 | 99Freelas | Integração de APIs de marketing para plataforma SaaS: OpenAI para imagens, Instagram, Facebook, TikTok, LinkedIn e 4 APIs de anúncios, parceria de longo prazo (42 propostas) | https://www.99freelas.com.br/project/integracao-de-apis-de-marketing-redes-sociais-e-ia-804005 | IA | sugerido | Guilherme aprova e decide se pega Google, TikTok e LinkedIn; rascunho em `rascunhos/2026-12-09.md` (R$ 7.500 nas etapas 1 e 2, acompanhamento opcional de R$ 1.200 por mês) |
 | 08/12/2026 | 99Freelas | Tráfego para infoproduto com página de vendas pronta, teste para medir o custo por venda antes de escalar, gestão mensal (3 propostas) | https://www.99freelas.com.br/project/trafego-para-infoprodutos-803967 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-08.md` (R$ 2.000 por mês; preço do produto a perguntar para fechar a verba) |
 | 08/12/2026 | 99Freelas | Estrutura de IA no Claude para growth hacker (fundador de agência, para a própria operação): projetos, 7 especialistas, automações e treino; pede sessões preferencialmente presenciais (33 propostas) | https://www.99freelas.com.br/project/configuracao-e-implementacao-avancada-de-ia-no-claude-803896 | IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-08.md` (R$ 3.000 em 15 dias úteis, acompanhamento opcional de R$ 600 por mês) |
 | 08/12/2026 | 99Freelas | CRM com WhatsApp oficial para imobiliário: funil, 5 follow-ups com pausa na resposta, reativação e treino (34 propostas) | https://www.99freelas.com.br/project/implementar-crm-com-whatsapp-oficial-803858 | IA | sugerido | Guilherme aprova e decide que exemplo mostrar (pede projetos imobiliários); rascunho em `rascunhos/2026-12-08.md` (R$ 3.500 de implantação, suporte opcional de R$ 600 por mês) |
