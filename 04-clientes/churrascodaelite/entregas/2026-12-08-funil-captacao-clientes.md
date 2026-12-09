@@ -124,3 +124,5 @@ Boa opção, com quatro cuidados.
 A bio (`bio.churrascodaelite.pt`) tem hoje cinco botões de WhatsApp e um "Ligar agora". Com a decisão 1, eles passam a levar para `/orcamento` quando o site entrar.
 
 **Link da bio (recomendação, 08/12):** o site principal, com UTM `utm_source=instagram&utm_medium=bio`. Quem vem do Instagram já conhece o Lucas e chega com intenções misturadas (evento, curso, workshop, produto), ao contrário do anúncio, que traz só quem quer orçamento. A home abre com eventos e o botão de orçamento no topo, e leva ao curso e à loja logo abaixo. O segundo link do Instagram vai direto para `/curso`. Com o site no ar, a página `bio.churrascodaelite.pt` deixa de ser preciso e redireciona para a home.
+
+**Atualização (09/12):** a pedido do Guilherme, a bio ganhou página própria, `/bio` no site único, em vez de levar à home: botão de orçamento no topo, atalhos por tipo de evento, mesa de Natal, curso, workshop, loja e opiniões. O link do Instagram vai para `www.churrascodaelite.pt/bio` e o `bio.` redireciona para lá. Ver o [[log]] de 09/12.
