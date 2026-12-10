@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 autor: claude
 ---
 # Registro de prospecção
@@ -12,6 +12,7 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 09/12/2026 | Wellfound | MindCloud (Tampa, EUA), vaga remota por contrato para a América do Sul; recrutadora Jacqueline Monique | https://wellfound.com | tráfego | reunião | Candidatura aceita em 09/12. Entrevista de 15 min pelo Google Meet na sexta, 11/12, às 17h (remarcada por ela, era 10/12). Em 10/12 o Guilherme perguntou por e-mail se a conversa é em inglês e pediu a tradução do Meet: esperar a resposta |
 | 09/12/2026 | 99Freelas | Marcos V., negócio digital de escalações e assinatura para o Cartola FC 2027: marca, Instagram, WhatsApp Business, Meta Ads e estratégia de venda (18 propostas) | https://www.99freelas.com.br/project/estruturacao-de-negocio-digital-e-trafego-pago-para-cartola-804046 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-09.md` (R$ 1.800 em 10 dias úteis, gestão mensal opcional de R$ 2.000 na temporada; preço da assinatura a perguntar) |
 | 09/12/2026 | 99Freelas | Automação diária de dados comerciais: robô coleta CRM e WhatsApp, análise com IA, Drive, envio e dashboard publicado (37 propostas) | https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049 | IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-09.md` (R$ 3.500 de implantação, suporte opcional de R$ 600 por mês) |
 | 09/12/2026 | 99Freelas | Integração de APIs de marketing para plataforma SaaS: OpenAI para imagens, Instagram, Facebook, TikTok, LinkedIn e 4 APIs de anúncios, parceria de longo prazo (42 propostas) | https://www.99freelas.com.br/project/integracao-de-apis-de-marketing-redes-sociais-e-ia-804005 | IA | sugerido | Guilherme aprova e decide se pega Google, TikTok e LinkedIn; rascunho em `rascunhos/2026-12-09.md` (R$ 7.500 nas etapas 1 e 2, acompanhamento opcional de R$ 1.200 por mês) |
