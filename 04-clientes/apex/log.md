@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-10 · Ajustes da reunião de 30/11 com a Beatriz
+- **O que fiz:** li a ata do Gemini (e-mail de 30/11) e comparei com o sistema. Construí os ajustes: a sessão é confirmada sem esperar o pagamento, e o link vale até o horário dela; "Pagamento recebido" quando o link é pago; pagamento na ficha, com o botão para marcar à mão; "Pagamentos a conferir" na tela inicial; a sessão que passou sem atualização vira realizada sozinha; a agenda abre a ficha; o opt-in de novidades aparece na ficha. Decisões do Guilherme: o que passa sem pagamento fica "a conferir", nunca pago sozinho, e o link vale até a sessão.
+- **Resultado em:** repo `whatsapp-langchain`, ADR 0023, merge `36cc30c`
+- **O que achei:** em 01/12 o link de teste falhou por dois motivos, ambos na InfinitePay: a conta não tinha chave Pix, e Pix abaixo de R$ 1,00 não gera QR Code. O teste agora usa `INFINITEPAY_VALOR_TESTE_CENTAVOS=200`. A InfinitePay não tem API pública de extrato, por isso o que é pago fora do link é marcado à mão.
+- **Próximo passo:** redeploy de `api`, `worker` e `frontend`; Beatriz revisar os textos novos de pagamento junto com os templates; teste T10.
+
 ### 2026-11-19 · Revisão do quadro de tarefas
 - **O que fiz:** comparei o quadro com o `ESTADO.md` do repo (17/11). A Fase 6 foi para Feito (virou WA-4b). Quatro tarefas que dependem do Guilherme ganharam `gui`. Criei as tarefas dos testes reais T1 a T9, do go-live com o número real pela API oficial, do logo da Apex e dos fluxos por perfil de lead da Beatriz, e registrei como feito o que entrou em 17 e 18/11. Atualizei o estado e os acessos na nota do cliente.
 - **Resultado em:** `08-tarefas/notas/apex - *.md`, `04-clientes/apex/cliente.md`
