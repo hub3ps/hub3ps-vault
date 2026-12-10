@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-10 · churrascodaelite · WhatsApp diário: grupo de 09 e 10/12 registrado (formulário instantâneo para empresas no fim de ano, fotos de eventos, acesso pelo login do Google, público de evento aberto segundo o Lucas, ligação rápida); senha omitida; 4 tarefas atualizadas e 1 nova; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-10-whatsapp-grupo.md`
 - 2026-12-09 · churrascodaelite · Site único em prévia no projeto Vercel churrasco-da-elite, sem mexer na produção (curso.) · `https://churrasco-da-elite-a9s3l4nyn-hub3psmarketing.vercel.app`
 - 2026-12-09 · churrascodaelite · Página nova do link na bio, como /bio no site único (orçamento no topo, tipos de evento, mesa de Natal, curso, workshop, loja, opiniões, sem WhatsApp antes do formulário) · `agencia_marketing/clients/churrascodaelite/site/src/pages/bio.astro`
 - 2026-12-09 · hub3ps · Prospecção ativa, rodada das 10h: 1 oportunidade pontual no 99Freelas, com gestão mensal opcional (negócio digital e tráfego para dicas de Cartola FC 2027, R$ 1.800); IA com voz e assistente humano no 99Freelas, Growper (agência) e vagas presenciais ou híbridas no LinkedIn descartadas; nada passou em Gmail, Upwork, publicações do LinkedIn, Trampos, Remotar, Gupy e Indeed; Chrome "Browser 1"; aviso enviado no WhatsApp · `05-comercial/prospeccao/rascunhos/2026-12-09.md`

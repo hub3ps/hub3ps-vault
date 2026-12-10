@@ -12,6 +12,19 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-10 · Grupo de 09 e 10/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 09/12, 09h18, a 10/12, 07h55, com três áudios (um do Lucas e dois do Guilherme) e um print
+- **Resultado em:** `fontes/2026-12-10-whatsapp-grupo.md`. A senha que o Lucas colou às 11h42 foi omitida. O primeiro áudio do Guilherme (09h20) saiu com o mesmo texto do áudio do Lucas: falha provável da ponte, conteúdo não conferido
+- **Empresas no fim de ano:** o Lucas perguntou em áudio (09h18) se algum post impulsionado serve para o público empresarial, porque "tem muita empresa agora procurando servir comida para os funcionários", e sugeriu uma campanha para pegar mais 1 a 3 eventos no fim do ano. O Guilherme propôs formulário instantâneo do Facebook, com redirecionamento para o WhatsApp para quem tiver urgência (09h20). O Lucas: já fez um "faz tempo", um carrossel, sem saber se converte, e "Pode ser tbm, mais rápido né" (09h21). O Guilherme: "Já vou subir isso hoje" (09h22). Não conferido se subiu
+- **Fotos:** o Guilherme pediu a pasta do Drive com fotos de eventos (10h58). O Lucas tem várias e vai passar o acesso (11h11). O Guilherme quer tudo, para escolher as melhores (11h12)
+- **Acesso:** o Lucas colou uma senha às 11h42, sem dizer de qual sistema. Não funcionou: a conta entra pelo login do Google, confirmou o Lucas (11h57). O Guilherme disse que no Genspark não achou muita coisa e que o usuário dele parece ter acesso limitado (12h23)
+- **Agente do Lucas:** o Lucas mostrou o "CHURRASCO AGENTE", do Genspark, no WhatsApp: marca as reuniões e manda o resumo com horário e link ao cliente, "tudo pelo zap" (12h10)
+- **Teste do formulário:** o Guilherme testou em 08/12 o formulário do Google e o WhatsApp e não recebeu mais mensagem (12h24). O Lucas: chegou um alerta para ele, porque o "teste" escrito no formulário foi lido como concorrente (15h19)
+- **Público:** o Lucas acha que o público de evento pode ser aberto, porque em 2025, "90% dos contatos veio por mulheres. Esposas" (10/12, 07h55). Hoje a campanha de seguidores roda só para homens, desde 18/11
+- **Call:** o Guilherme pediu uma ligação rápida em 09/12 ou na manhã de 10/12 (15h21 e 16h44). O Lucas, em 10/12, 07h54: "Daqui a pouco"
+- **Decisões:** formulário instantâneo para empresas, combinado pelo Guilherme e pelo Lucas em 09/12, com subida prometida para o mesmo dia
+- **Próximo passo:** conferir se a campanha de formulário para empresas subiu. Ligação rápida com o Lucas em 10/12. Esperar o acesso à pasta de fotos. Decidir se abre o público para mulheres nas campanhas de evento
+
 ### 2026-12-09 · Site novo em prévia na Vercel
 - **O que:** a pedido do Guilherme, o site único (com a bio) subiu como prévia no projeto Vercel `churrasco-da-elite` (time hub3psmarketing), pela CLI, a partir de uma cópia do build no scratchpad. Sem `--prod`: o `curso.churrascodaelite.pt` e o `churrascodaelite.vercel.app` seguem com a LP da lista, conferido depois
 - **Resultado em:** `https://churrasco-da-elite-a9s3l4nyn-hub3psmarketing.vercel.app` (pede login na Vercel, pela proteção do projeto). Link de partilha criado em 09/12, vale até 10/12 às 17h35. As 10 páginas, o robots.txt (fechado), o llms.txt e o mapa do site respondem 200
