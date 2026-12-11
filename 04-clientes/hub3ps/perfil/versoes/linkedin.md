@@ -19,11 +19,11 @@ Gestor de Tráfego | Performance e Growth | Meta e Google Ads | +R$ 15M investid
 (Descartados: "Gestor de Performance e Growth | ...", porque "gestor de tráfego" é o termo de busca e tem que abrir o título; e a versão de 135 caracteres com "Meta Ads e Google Ads desde 2018", que cortava o fim no celular.)
 
 ### Sobre
-Proposta 4 de 11/12. Histórico: a 1 copiava frases do Rafael Zanetti; a 2 abria com o dropshipping (reprovada); a 3 seguia a estrutura dele. Na 4, pedido do Guilherme: meio mais técnico (CAC, LTV, margem, API de Conversões server-side, Tech Provider da Meta com a API oficial do WhatsApp), IA em segundo plano e **sem citar o relatório automatizado**. Aguarda OK.
+Proposta 4 de 11/12. Histórico: a 1 copiava frases do Rafael Zanetti; a 2 abria com o dropshipping (reprovada); a 3 seguia a estrutura dele. Na 4, pedido do Guilherme: meio mais técnico (CAC, LTV, margem, API de Conversões server-side, Tech Provider da Meta com a API oficial do WhatsApp), IA em segundo plano e **sem citar o relatório automatizado**. Ajuste de 11/12: sem "oferta de entrada, reconquista de cancelados, criativos por ângulo" no app fitness, e o grupo da Nova Zelândia é "o maior grupo de clínicas odontológicas da Nova Zelândia" (afirmação do Guilherme, 11/12/2026). Aguarda OK.
 
 Gestor de tráfego desde 2018. Nesse tempo, passaram pelas minhas mãos mais de R$ 15 milhões em Meta Ads e Google Ads, em contas de infoproduto, apps e SaaS, ecommerce e clínicas, no Brasil, nos EUA, em Portugal e na Nova Zelândia.
 
-Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google: oferta de entrada, reconquista de cancelados, criativos por ângulo e leitura de custo por cadastro em cada período. Também atendi um grupo de clínicas odontológicas na Nova Zelândia, com Meta Ads e Google Ads.
+Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google, com campanhas de aquisição e de reativação de base e leitura de custo por cadastro e por conversão a cada período. Também fui responsável pelo Meta Ads e pelo Google Ads do maior grupo de clínicas odontológicas da Nova Zelândia.
 
 Meu jeito de trabalhar
 → Mensuração antes de verba: Pixel e API de Conversões server-side com deduplicação, GA4, GTM e UTMs. A campanha otimiza para o evento que vira receita, não para o que é fácil de contar.
