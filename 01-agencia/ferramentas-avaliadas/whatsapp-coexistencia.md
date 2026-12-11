@@ -49,22 +49,22 @@ Quando um ponto vem de parceiro (360dialog, Infobip, Telnyx) e não da Meta, ele
 
 ### Da Meta, para qualquer cliente
 
-| Recurso | O que acontece na Coexistência |
-|---|---|
-| Aparelhos vinculados (WhatsApp Web, Desktop, tablet) | **Todos são desconectados na hora da conexão.** Depois dá para religar até 4, menos WhatsApp para Windows e para WearOS. O Evolution conta como aparelho vinculado, então conectar derruba o Evolution |
-| Mensagem recebida num aparelho não suportado | Não gera webhook. O agente não vê essa mensagem |
-| Grupos | Não são sincronizados nem atendidos pela API |
-| Lista de transmissão | Desativada. As antigas ficam só leitura e não se cria nova |
-| Mensagem temporária, visualização única, localização em tempo real | Desativadas em todas as conversas individuais |
-| Chamadas de voz e vídeo | Seguem no app, mas não passam pela API |
-| Catálogo, pedidos, status, canais, saudação, mensagem de ausência, respostas rápidas, etiquetas | Seguem no app, mas a API não enxerga nem usa |
-| Perfil da empresa (nome, endereço, site) | Só se edita no app, não pela API |
-| Velocidade | Fixa em 20 mensagens por segundo, sem aumento. Na prática não limita uma clínica |
-| Sincronizar contatos e histórico | Uma vez só por conexão e em até 24h. Passou do prazo, só desconectando e conectando de novo |
-| Desconectar | Só pelo celular: Configurações › Conta › Plataforma Business › Desconectar. Não dá para desconectar pela API |
-| Celular parado | A Meta desconecta se o app principal ficar inativo por cerca de 14 dias. Um aparelho vinculado cai com cerca de 30 dias. Parceiros dizem para abrir o app pelo menos a cada 13 dias **(parceiro, não confirmado na Meta)** |
-| Primeira mensagem de um anúncio Click to WhatsApp | Às vezes chega como "mensagem não suportada" (erro 131060) e se resolve em segundos. Nesse caso, a equipe confere no app |
-| Verificação da empresa clássica | Não disponível para contas em Coexistência **(parceiro, não confirmado na Meta)** |
+| Recurso                                                                                         | O que acontece na Coexistência                                                                                                                                                                                             |
+| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Aparelhos vinculados (WhatsApp Web, Desktop, tablet)                                            | **Todos são desconectados na hora da conexão.** Depois dá para religar até 4, menos WhatsApp para Windows e para WearOS. O Evolution conta como aparelho vinculado, então conectar derruba o Evolution                     |
+| Mensagem recebida num aparelho não suportado                                                    | Não gera webhook. O agente não vê essa mensagem                                                                                                                                                                            |
+| Grupos                                                                                          | Não são sincronizados nem atendidos pela API                                                                                                                                                                               |
+| Lista de transmissão                                                                            | Desativada. As antigas ficam só leitura e não se cria nova                                                                                                                                                                 |
+| Mensagem temporária, visualização única, localização em tempo real                              | Desativadas em todas as conversas individuais                                                                                                                                                                              |
+| Chamadas de voz e vídeo                                                                         | Seguem no app, mas não passam pela API                                                                                                                                                                                     |
+| Catálogo, pedidos, status, canais, saudação, mensagem de ausência, respostas rápidas, etiquetas | Seguem no app, mas a API não enxerga nem usa                                                                                                                                                                               |
+| Perfil da empresa (nome, endereço, site)                                                        | Só se edita no app, não pela API                                                                                                                                                                                           |
+| Velocidade                                                                                      | Fixa em 20 mensagens por segundo, sem aumento. Na prática não limita uma clínica                                                                                                                                           |
+| Sincronizar contatos e histórico                                                                | Uma vez só por conexão e em até 24h. Passou do prazo, só desconectando e conectando de novo                                                                                                                                |
+| Desconectar                                                                                     | Só pelo celular: Configurações › Conta › Plataforma Business › Desconectar. Não dá para desconectar pela API                                                                                                               |
+| Celular parado                                                                                  | A Meta desconecta se o app principal ficar inativo por cerca de 14 dias. Um aparelho vinculado cai com cerca de 30 dias. Parceiros dizem para abrir o app pelo menos a cada 13 dias **(parceiro, não confirmado na Meta)** |
+| Primeira mensagem de um anúncio Click to WhatsApp                                               | Às vezes chega como "mensagem não suportada" (erro 131060) e se resolve em segundos. Nesse caso, a equipe confere no app                                                                                                   |
+| Verificação da empresa clássica                                                                 | Não disponível para contas em Coexistência **(parceiro, não confirmado na Meta)**                                                                                                                                          |
 
 **A janela de 24h vale para a API.** Ela abre quando o paciente manda mensagem depois da conexão, e cada nova mensagem dele renova as 24h. Fora da janela, a API só manda template aprovado, que é pago. Se o paciente escreveu pouco antes da conexão, a primeira resposta pela API já precisa ser template.
 
