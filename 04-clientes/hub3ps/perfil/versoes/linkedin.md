@@ -91,9 +91,9 @@ Datas confirmadas pelo Guilherme em 11/12/2026. Correção de 11/12: a "Universi
 - **Competências:** Marketing digital, Publicidade
 
 ### Destaque
-Decisão de 11/12/2026: **sem o currículo**. O próprio perfil faz papel de currículo (Guilherme). Só os 2 a 4 primeiros itens aparecem sem rolar ([[linkedin-guia|guia]]).
-1. **Mídia: print do ecommerce** ([CA02 no Drive](https://drive.google.com/file/d/1iQ_ONG4yETm21ypmYd5XBhy6OKok53an/view), print liberado). Título: "Ecommerce: 16.385 compras a R$ 18,67". Descrição: "Campanha de vendas no Meta Ads, com R$ 305.976,33 em mídia."
-2. Sugestão, ainda não feita: documento em PDF com o case do app fitness, sem o nome do cliente (o PDF original da MFIT mostra o nome e não pode ir). Depois, posts no formato de diagnóstico de conta entram aqui também.
+Decisão de 11/12/2026: **sem o currículo** (o próprio perfil faz esse papel) e **um PDF completo com todos os cases liberados** (Guilherme). Sem mapear números novos de cliente: só o que já tem "sim" em [[../resultados|resultados]].
+- PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto (só "acima de 7 dígitos"), clínicas da Nova Zelândia (nomes liberados, sem número), nichos e contato.
+- Fonte: `clients/hub3ps/linkedin/cases/index.html` no repo `agencia_marketing`; o `build.py` gera `guilherme-miguel-cases.pdf` com o Chrome. Aguarda OK do Guilherme.
 
 ---
 
