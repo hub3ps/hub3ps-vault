@@ -8,7 +8,7 @@ autor: claude
 
 ## Reposicionamento de 11/12/2026 (rascunho, nada publicado)
 
-Pedido do Guilherme: foco em tráfego, estratégia e growth, com a IA em segundo plano, nos detalhes. Referência de estrutura: perfil de Rafael Zanetti (linkedin.com/in/rafael-zanetti), lido em 11/12. Dele vem a forma: título com cargo, canais, número e método; Sobre com "Como eu trabalho" e "Resultados"; experiência com resultado por cliente. Os números são só os liberados em [[../resultados|resultados]], sem nome de cliente.
+Pedido do Guilherme: foco em tráfego, estratégia e growth, com a IA em segundo plano, nos detalhes. Referência de estrutura: perfil de Rafael Zanetti (linkedin.com/in/rafael-zanetti), lido em 11/12. Dele vem só a ideia geral: título com cargo, canais, número e método, e resultado com número na experiência. Texto e estrutura de seção não se copiam (Guilherme, 11/12). Os números são só os liberados em [[../resultados|resultados]], sem nome de cliente.
 
 Regras de cada seção: [[linkedin-guia|guia de posicionamento no LinkedIn]].
 
@@ -19,24 +19,21 @@ Gestor de Tráfego | Performance e Growth | Meta e Google Ads | +R$ 15M investid
 (Descartados: "Gestor de Performance e Growth | ...", porque "gestor de tráfego" é o termo de busca e tem que abrir o título; e a versão de 135 caracteres com "Meta Ads e Google Ads desde 2018", que cortava o fim no celular.)
 
 ### Sobre
-Proposta de 11/12, ajustada ao guia: abertura de 242 caracteres antes do "ver mais", nichos iguais aos do título, uma chamada para ação só. Total de 1.447 caracteres. Aguarda OK do Guilherme.
+Proposta 2 de 11/12. A primeira copiava frases e a estrutura do Sobre do Rafael Zanetti e foi descartada pelo Guilherme: ele é referência de forma, não de texto. Esta abre com a história do próprio Guilherme (dropshipping, do carrossel de 29/10/2026) e usa o "um só responsável" do currículo dele. Abertura de 201 caracteres, total de 1.359. **A frase da lição do dropshipping é redação do Claude: precisa do OK dele.**
 
-Trabalho com tráfego pago desde 2018 e já investi mais de R$ 15 milhões em Meta Ads e Google Ads, somando as contas que gerenciei. Clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia, em infoproduto, apps e SaaS, ecommerce e clínicas.
+Comecei no digital com uma loja própria de dropshipping, que não sobreviveu à pandemia. Foi ali que aprendi o que levo para cada cliente até hoje: anúncio bom é o que paga a conta, não o que dá clique.
 
-Como eu trabalho
-→ Começo pela medição. Antes de mexer em campanha, confiro Pixel, API de Conversões, GA4 e GTM. Otimizar em cima de dado errado é queimar verba.
-→ Olho o funil inteiro: anúncio, página, oferta e comercial. Muitas vezes o gargalo não está na campanha.
-→ Falo de venda, custo por resultado e margem. Métrica de vaidade fica de fora.
-→ Uso IA e automação nos bastidores, em análise e relatório, para entregar mais rápido e com menos erro.
+Desde 2018 faço gestão de tráfego para outras empresas. Somando as contas que gerenciei, são mais de R$ 15 milhões investidos em Meta Ads e Google Ads, para clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia.
 
-Resultados
-• App fitness, um dos maiores do Brasil: na Meta, o custo por cadastro caiu de R$ 14,92 para R$ 8,64 e os cadastros foram de 2.082 para 3.741. No Google, as conversões foram de 8.687 para 13.848. De novembro de 2024 a fevereiro de 2025, contra o período anterior.
-• Ecommerce: R$ 341.170,33 investidos entre 2022 e 2024, com a campanha de vendas fazendo 16.385 compras a R$ 18,67 cada.
-• Infoproduto: clientes que passaram dos 7 dígitos em vendas.
-• Clínicas: Meta Ads e Google Ads para um grupo odontológico na Nova Zelândia, com relatório de mídia automatizado.
+Alguns números de que me orgulho:
+• Num dos maiores apps fitness do Brasil, o custo por cadastro na Meta caiu de R$ 14,92 para R$ 8,64, e os cadastros foram de 2.082 para 3.741. No Google, as conversões foram de 8.687 para 13.848 (nov/2024 a fev/2025, contra o período anterior).
+• Num ecommerce, a campanha de vendas fez 16.385 compras a R$ 18,67 cada, com R$ 341.170,33 investidos entre 2022 e 2024.
+• Em infoproduto, clientes que passaram dos 7 dígitos em vendas.
+• Para um grupo de clínicas odontológicas na Nova Zelândia, Meta Ads e Google Ads com relatório de mídia automatizado.
 
-Atuo como PJ, 100% remoto, em gestão de tráfego, performance e growth, para empresas e agências.
-Quer conversar? Me manda mensagem aqui ou escreve para guilherme@hub3ps.com.
+No dia a dia, eu mesmo penso a estratégia, mexo na conta e explico o resultado, sem repassar para outra pessoa. Cuido do tracking, leio o funil do anúncio até a venda e uso IA nos bastidores para analisar e reportar mais rápido.
+
+Trabalho como PJ, remoto, com empresas e agências. Se fizer sentido conversar, me chama aqui ou em guilherme@hub3ps.com.
 
 ### Experiência
 **Consultor de Performance e Tráfego Pago** · Autônomo · jan. de 2018 até o momento · Brasil, remoto
