@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-11 · apex · Limite de mensagens com aviso (A6b), limpeza de número de teste atualizada e backup cifrado fora da VPS (ADR 0025) · repo `whatsapp-langchain`, merges `f8e4c9c`, `6ed83e1`, `aadbadc`
 - 2026-12-11 · apex · Ligar e desligar a Amanda e os ajustes de go-live pelo painel (ADR 0024) · repo `whatsapp-langchain`, merge `f96c938`
 - 2026-12-11 · churrascodaelite · WhatsApp diário: grupo de 10/12 registrado (estrutura inicial da captação de clientes pronta, à espera da aprovação do Lucas; ligação proposta sem horário de resposta); 2 tarefas atualizadas; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-11-whatsapp-grupo.md`
 - 2026-12-10 · apex · Ajustes da reunião de 30/11 com a Beatriz (ADR 0023): sessão confirmada sem esperar o pagamento, pagamento na ficha, "a conferir", sessão passada vira realizada, agenda abre a ficha, opt-in na ficha; merge `36cc30c` · `04-clientes/apex/log.md`

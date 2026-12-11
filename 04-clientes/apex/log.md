@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-11 · Limite de mensagens, limpeza de número e backup fora da VPS
+- **O que fiz:** três itens da lista de go-live. Quem passa do limite de mensagens por hora agora recebe um aviso, uma vez por hora, e as mensagens aparecem em Conversas (antes sumiam); o limite padrão subiu para 60. O script de limpeza de número de teste apaga as tabelas novas, ganhou `--manter-cadastro` e `--sql` (para colar no console do EasyPanel). O backup diário vai cifrado para um bucket fora da VPS, com alerta de falha (serviço `backup`, ADR 0025).
+- **Resultado em:** repo `whatsapp-langchain`, merges `f8e4c9c`, `6ed83e1` e `aadbadc`
+- **O que achei:** o 429 do limite fazia a Meta reenviar a mensagem, que podia entrar horas depois. O script de limpeza podia travar por causa das divergências de agenda. No script de backup, o bash ignorava o erro de um pg_dump dentro de `if`, e o monitor receberia "ok"; corrigido e testado com falha real. O backup foi decifrado e restaurado no banco local (306 cadastros).
+- **Próximo passo:** Guilherme criar o bucket (Cloudflare R2), o monitor (healthchecks.io), guardar a senha da cifra no gerenciador e subir o serviço `backup` (passo 8 do DEPLOY); redeploy de `api`, `worker` e `frontend`.
+
 ### 2026-12-11 · Ligar e desligar a Amanda pelo painel
 - **O que fiz:** levei para o painel o que antes era variável do EasyPanel. Em Ajustes › Amanda há três modos (ligada, em teste, desligada), com confirmação, aviso no topo de toda tela e histórico de quem mudou. As abas Pagamento e Agenda recebem a chave da InfinitePay e a agenda do Google, cada uma com botão de teste, e o número de encaminhamento fica na aba Amanda. Com a Amanda desligada, as mensagens aparecem em Conversas para a equipe.
 - **Resultado em:** repo `whatsapp-langchain`, ADR 0024, merge `f96c938`
