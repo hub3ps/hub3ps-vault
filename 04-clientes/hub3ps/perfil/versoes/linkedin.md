@@ -64,7 +64,7 @@ Versão final de 11/12/2026. Nomes como o LinkedIn sugere na lista (competência
 **Na Experiência (aplicado pelo Guilherme em 11/12/2026):** Gestão de tráfego, Google Ads, Facebook Ads, Meta Ads, Marketing de performance, Marketing digital, Growth hacking, Google Analytics, Gerenciador de tags do Google, Análise de dados.
 Nomes da base do LinkedIn em português (11/12): "Marketing de performance" existe; "Growth marketing" e "Google Tag Manager" não. Usados "Growth hacking" e "Gerenciador de tags do Google".
 
-**Principais competências do Sobre (5):** Gestão de tráfego, Marketing de performance, Meta Ads, Google Ads, Growth hacking.
+**Principais competências do Sobre (5, aplicadas pelo Guilherme em 11/12/2026):** Gestão de tráfego, Marketing de performance, Meta Ads, Google Ads, Growth hacking.
 
 **Só na seção Competências:** Geração de leads, Otimização da taxa de conversão, Funil de vendas, Estratégia de marketing digital, Landing pages, Ecommerce, Looker Studio, Inteligência artificial, Automação de marketing.
 
