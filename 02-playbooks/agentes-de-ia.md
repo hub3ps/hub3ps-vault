@@ -42,7 +42,7 @@ Feita uma vez, na ordem.
 ## Ferramentas e skills
 
 - n8n, Supabase
-- WhatsApp Cloud API ou Evolution
+- WhatsApp Cloud API ou Evolution. Na API oficial, a Hub3Ps usa a Coexistência: limites, custos e o checklist do cliente novo em [[whatsapp-coexistencia]]
 - Claude
 
 ## Indicadores
