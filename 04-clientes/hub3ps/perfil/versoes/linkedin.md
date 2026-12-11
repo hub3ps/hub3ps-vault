@@ -69,7 +69,7 @@ Nomes da base do LinkedIn em português (11/12): "Marketing de performance" exis
 **Só na seção Competências:** Geração de leads, Otimização da taxa de conversão, Funil de vendas, Estratégia de marketing digital, Landing pages, Ecommerce, Looker Studio, Inteligência artificial, Automação de marketing.
 
 ### Formação
-Datas confirmadas pelo Guilherme em 11/12/2026. Falta saber o que é a instituição "São Judas" que aparece no perfil.
+Datas confirmadas pelo Guilherme em 11/12/2026. A outra instituição do perfil ("São Judas") sai, por decisão dele em 11/12.
 - **Instituição:** Universidade do Vale do Itajaí (Univali)
 - **Diploma:** Bacharelado
 - **Área de estudo:** Publicidade e Propaganda
@@ -78,8 +78,10 @@ Datas confirmadas pelo Guilherme em 11/12/2026. Falta saber o que é a institui�
 - **Competências:** Marketing digital, Publicidade
 
 ### Destaque
-1. Currículo em guimiguel.site/curriculo.
-2. Case do ecommerce, com o print da CA02 (liberado).
+Proposta de 11/12. Só os 2 a 4 primeiros aparecem sem rolar ([[linkedin-guia|guia]]). Aguarda OK.
+1. **Mídia: print do ecommerce** ([CA02 no Drive](https://drive.google.com/file/d/1iQ_ONG4yETm21ypmYd5XBhy6OKok53an/view), print liberado). Título: "Ecommerce: 16.385 compras a R$ 18,67". Descrição: "Campanha de vendas no Meta Ads, com R$ 305.976,33 em mídia."
+2. **Link: currículo**, guimiguel.site/curriculo. Título: "Currículo". Descrição: "Experiência, cases e ferramentas em duas páginas."
+Observação: o currículo e o site ainda abrem com "Gestor de Tráfego e IA" e "Tráfego que atrai, IA que converte", com a IA na frente, ao contrário do LinkedIn novo.
 
 ---
 
