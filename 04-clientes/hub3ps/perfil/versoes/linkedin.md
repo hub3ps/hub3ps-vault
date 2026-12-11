@@ -13,27 +13,30 @@ Pedido do Guilherme: foco em tráfego, estratégia e growth, com a IA em segundo
 Regras de cada seção: [[linkedin-guia|guia de posicionamento no LinkedIn]].
 
 ### Título
-Escolhido em 11/12, depois de pesquisa de termos em vagas reais; o Guilherme aplica à mão:
-Gestor de Tráfego | Performance e Growth | Meta Ads e Google Ads desde 2018 | +R$ 15M investidos | Infoproduto, SaaS, ecommerce e saúde
+Escolhido em 11/12 (versão de 120 caracteres, para caber inteiro no celular e na busca), depois de pesquisa de termos em vagas reais; o Guilherme aplica à mão:
+Gestor de Tráfego | Performance e Growth | Meta e Google Ads | +R$ 15M investidos | Infoproduto, SaaS, ecommerce e saúde
 
-(Primeiro rascunho, descartado: "Gestor de Performance e Growth | ...". "Gestor de tráfego" é o termo de busca e tem que abrir o título.)
+(Descartados: "Gestor de Performance e Growth | ...", porque "gestor de tráfego" é o termo de busca e tem que abrir o título; e a versão de 135 caracteres com "Meta Ads e Google Ads desde 2018", que cortava o fim no celular.)
 
 ### Sobre
-Trabalho com tráfego pago desde 2018 e já investi mais de R$ 15 milhões em Meta Ads e Google Ads, somando as contas que gerenciei, para clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia. Ecommerce, infoproduto, saúde, fitness, SaaS, mercado financeiro e negócio local.
+Proposta de 11/12, ajustada ao guia: abertura de 242 caracteres antes do "ver mais", nichos iguais aos do título, uma chamada para ação só. Total de 1.447 caracteres. Aguarda OK do Guilherme.
+
+Trabalho com tráfego pago desde 2018 e já investi mais de R$ 15 milhões em Meta Ads e Google Ads, somando as contas que gerenciei. Clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia, em infoproduto, apps e SaaS, ecommerce e clínicas.
 
 Como eu trabalho
 → Começo pela medição. Antes de mexer em campanha, confiro Pixel, API de Conversões, GA4 e GTM. Otimizar em cima de dado errado é queimar verba.
 → Olho o funil inteiro: anúncio, página, oferta e comercial. Muitas vezes o gargalo não está na campanha.
 → Falo de venda, custo por resultado e margem. Métrica de vaidade fica de fora.
-→ Uso IA e automação nos bastidores, em análise, relatório e atendimento, para entregar mais rápido e com menos erro.
+→ Uso IA e automação nos bastidores, em análise e relatório, para entregar mais rápido e com menos erro.
 
 Resultados
-• App fitness: na Meta, o custo por cadastro caiu de R$ 14,92 para R$ 8,64 e os cadastros foram de 2.082 para 3.741. No Google, as conversões foram de 8.687 para 13.848. Período de novembro de 2024 a fevereiro de 2025, contra o anterior.
+• App fitness, um dos maiores do Brasil: na Meta, o custo por cadastro caiu de R$ 14,92 para R$ 8,64 e os cadastros foram de 2.082 para 3.741. No Google, as conversões foram de 8.687 para 13.848. De novembro de 2024 a fevereiro de 2025, contra o período anterior.
 • Ecommerce: R$ 341.170,33 investidos entre 2022 e 2024, com a campanha de vendas fazendo 16.385 compras a R$ 18,67 cada.
 • Infoproduto: clientes que passaram dos 7 dígitos em vendas.
+• Clínicas: Meta Ads e Google Ads para um grupo odontológico na Nova Zelândia, com relatório de mídia automatizado.
 
-Atuo como PJ, 100% remoto, em gestão de mídia paga, performance e growth, para empresas e agências.
-Contato: guilherme@hub3ps.com
+Atuo como PJ, 100% remoto, em gestão de tráfego, performance e growth, para empresas e agências.
+Quer conversar? Me manda mensagem aqui ou escreve para guilherme@hub3ps.com.
 
 ### Experiência
 **Consultor de Performance e Tráfego Pago** · Autônomo · jan. de 2018 até o momento · Brasil, remoto
