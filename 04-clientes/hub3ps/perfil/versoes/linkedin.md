@@ -19,17 +19,18 @@ Gestor de Tráfego | Performance e Growth | Meta e Google Ads | +R$ 15M investid
 (Descartados: "Gestor de Performance e Growth | ...", porque "gestor de tráfego" é o termo de busca e tem que abrir o título; e a versão de 135 caracteres com "Meta Ads e Google Ads desde 2018", que cortava o fim no celular.)
 
 ### Sobre
-Proposta 3 de 11/12. A 1 copiava frases do Rafael Zanetti; a 2 abria com a história do dropshipping e o Guilherme achou o início péssimo. Pedido dele: mesma estrutura e mesmo tipo de conteúdo do Rafael (anos e verba, trabalho de destaque, jeito de trabalhar, resultados, PJ e contato), com frases e fatos dele. Aguarda OK.
+Proposta 4 de 11/12. Histórico: a 1 copiava frases do Rafael Zanetti; a 2 abria com o dropshipping (reprovada); a 3 seguia a estrutura dele. Na 4, pedido do Guilherme: meio mais técnico (CAC, LTV, margem, API de Conversões server-side, Tech Provider da Meta com a API oficial do WhatsApp), IA em segundo plano e **sem citar o relatório automatizado**. Aguarda OK.
 
 Gestor de tráfego desde 2018. Nesse tempo, passaram pelas minhas mãos mais de R$ 15 milhões em Meta Ads e Google Ads, em contas de infoproduto, apps e SaaS, ecommerce e clínicas, no Brasil, nos EUA, em Portugal e na Nova Zelândia.
 
-Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google, com oferta de entrada, reconquista de cancelados e criativos por ângulo. Depois, atendi um grupo de clínicas odontológicas na Nova Zelândia, onde montei um relatório de mídia automatizado para acompanhar cada clínica.
+Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google: oferta de entrada, reconquista de cancelados, criativos por ângulo e leitura de custo por cadastro em cada período. Também atendi um grupo de clínicas odontológicas na Nova Zelândia, com Meta Ads e Google Ads.
 
 Meu jeito de trabalhar
-→ Sou eu do início ao fim: quem monta a estratégia é quem opera a conta e apresenta o resultado.
-→ Antes de subir verba, garanto que o tracking está certo: Pixel, API de Conversões, GA4 e GTM.
-→ A conversa é sobre venda e custo por resultado, não sobre curtida e alcance.
-→ A IA trabalha nos bastidores, na análise e nos relatórios, e me sobra mais tempo para a estratégia.
+→ Mensuração antes de verba: Pixel e API de Conversões server-side com deduplicação, GA4, GTM e UTMs. A campanha otimiza para o evento que vira receita, não para o que é fácil de contar.
+→ Decisão por unidade econômica: CAC, LTV, ROAS e margem. CPC e CTR servem para diagnóstico, não para meta.
+→ Funil inteiro na mesa: anúncio, página, oferta, checkout e comercial.
+→ Como Tech Provider da Meta, conecto meus clientes à API oficial do WhatsApp, com atendimento e automação sem depender de ferramenta não oficial.
+→ Uma pessoa só do começo ao fim: quem desenha a estratégia opera a conta e apresenta o número. IA e automação rodam nos bastidores para dar velocidade.
 
 Números
 • App fitness: custo por cadastro na Meta de R$ 14,92 para R$ 8,64 e cadastros de 2.082 para 3.741. No Google, conversões de 8.687 para 13.848. De novembro de 2024 a fevereiro de 2025, contra o período anterior.
@@ -46,7 +47,7 @@ Vamos conversar? guilherme@hub3ps.com
 Gestão de mídia paga, mensuração e estratégia de funil, como PJ, para ecommerce, infoproduto, saúde, fitness, SaaS e negócio local, no Brasil e no exterior.
 • App fitness (2024 e 2025): custo por cadastro na Meta de R$ 14,92 para R$ 8,64 e cadastros de 2.082 para 3.741. No Google, conversões de 8.687 para 13.848 e custo por conversão de R$ 7,99 para R$ 5,01.
 • Ecommerce (2022 a 2024): R$ 341.170,33 investidos; a campanha de vendas fez 16.385 compras a R$ 18,67.
-• Grupo odontológico na Nova Zelândia (2025 e 2026): Meta Ads e Google Ads para várias clínicas, com relatório de mídia automatizado.
+• Grupo odontológico na Nova Zelândia (2025 e 2026): Meta Ads e Google Ads para várias clínicas. (Sem citar relatório automatizado: Guilherme, 11/12.)
 • Infoproduto e mercado financeiro (2021 a 2023): clientes acima de 7 dígitos em vendas.
 • Mensuração antes de escalar verba: Pixel, API de Conversões, GA4, GTM e UTMs.
 
