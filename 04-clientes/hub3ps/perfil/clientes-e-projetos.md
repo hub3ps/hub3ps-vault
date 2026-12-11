@@ -6,7 +6,7 @@ autor: claude
 ---
 # Clientes e projetos
 
-**Uso interno.** Em público, só o nicho (Guilherme, 01/12/2026).
+**Uso interno.** Em público, só o nicho (Guilherme, 01/12/2026). Exceção: os nomes das clínicas do grupo da Nova Zelândia podem ser públicos; o do app fitness e o dos experts de infoproduto, não (Guilherme, 11/12/2026).
 Fontes: pastas de clientes do Drive ("1. CLIENTES ATIVOS", de 09/10/2020, e "Clientes Inativos"), relatórios e as notas de `04-clientes/`.
 
 | Época | Cliente | Nicho | Serviço | Fonte |

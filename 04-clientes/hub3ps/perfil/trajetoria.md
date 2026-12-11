@@ -13,7 +13,7 @@ Fontes: carrossel de 29/10/2026 ([[04-clientes/hub3ps/guimiguelmkt/posicionament
 - **Aos 16 anos:** jovem aprendiz, com bolsa integral numa das melhores escolas da cidade (carrossel).
 - **6 anos numa multinacional.** Efetivado, ganhava R$ 1.200 por 10 horas de trabalho (carrossel).
 - **Dropshipping nas pausas do trabalho.** Em 3 meses pediu demissão da multinacional (carrossel).
-- **2018: começa como gestor de tráfego, autônomo** (currículo; confirmado pelo Guilherme em 01/12/2026).
+- **Abril de 2018: começa como gestor de tráfego, autônomo** (currículo; ano confirmado pelo Guilherme em 01/12/2026, mês em 11/12/2026).
 - **Primeiro escritório, de dropshipping.** A pandemia e a falta de experiência quebraram a empresa (carrossel; "era de dropshipping", Guilherme, 01/12/2026).
 - **Recomeço só no tráfego.** Entre 2021 e 2022 bateu os primeiros 6 dígitos e ajudou clientes a faturar múltiplos 7 dígitos (carrossel). Prova dos 7 dígitos: print da Eduzz, interno (ver [[resultados]]).
 - **Mercado financeiro** foi o nicho com mais experiência até 2024 ("Leia aqui", 26/08/2024).

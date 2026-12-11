@@ -41,15 +41,22 @@ Trabalho como PJ, 100% remoto, com empresas e agências que precisam de gestão 
 Vamos conversar? guitrafegopago@gmail.com
 
 ### Experiência
-**Consultor de Performance e Tráfego Pago** · Autônomo · jan. de 2018 até o momento · Brasil, remoto
-(O mês de janeiro é suposição: só o ano é conhecido.)
+Proposta de 11/12. Decisões do Guilherme em 11/12/2026: **uma entrada só**; início em **abril de 2018**; sem nome de cliente. O app fitness e os experts de infoproduto não podem ter o nome publicado; as clínicas da Nova Zelândia poderiam, mas ficam sem nome para a entrada não girar só em torno delas. Aguarda OK.
 
-Gestão de mídia paga, mensuração e estratégia de funil, como PJ, para ecommerce, infoproduto, saúde, fitness, SaaS e negócio local, no Brasil e no exterior.
-• App fitness (2024 e 2025): custo por cadastro na Meta de R$ 14,92 para R$ 8,64 e cadastros de 2.082 para 3.741. No Google, conversões de 8.687 para 13.848 e custo por conversão de R$ 7,99 para R$ 5,01.
-• Ecommerce (2022 a 2024): R$ 341.170,33 investidos; a campanha de vendas fez 16.385 compras a R$ 18,67.
-• Grupo odontológico na Nova Zelândia (2025 e 2026): Meta Ads e Google Ads para várias clínicas. (Sem citar relatório automatizado: Guilherme, 11/12.)
-• Infoproduto e mercado financeiro (2021 a 2023): clientes acima de 7 dígitos em vendas.
-• Mensuração antes de escalar verba: Pixel, API de Conversões, GA4, GTM e UTMs.
+**Cargo:** Gestor de Tráfego | Performance e Growth
+**Tipo de emprego:** Autônomo · **Empresa:** Autônomo
+**Período:** abr. de 2018 até o momento · **Local:** Brasil · Remoto
+**Competências da entrada (até 5):** Gestão de tráfego pago, Meta Ads, Google Ads, Marketing de performance, Growth marketing
+
+Gestão de tráfego pago, mensuração e estratégia de crescimento, como PJ, para infoproduto, apps e SaaS, ecommerce e clínicas, no Brasil, nos EUA, em Portugal e na Nova Zelândia. Mais de R$ 15 milhões investidos em Meta Ads e Google Ads.
+
+• App fitness, um dos maiores do Brasil e da América Latina: aquisição e reativação de base no Meta e no Google. No Google, as conversões subiram 59% com 8,6% menos verba. No Meta, o custo por cadastro caiu 42%.
+• Maior grupo de clínicas odontológicas da Nova Zelândia: Meta Ads e Google Ads para as clínicas do grupo.
+• Ecommerce: 16.385 compras a R$ 18,67 cada na campanha de vendas, com R$ 305.976,33 em mídia.
+• Infoproduto: campanhas de lançamento e de venda para experts, com clientes acima de 7 dígitos em vendas.
+• Mensuração: Pixel e API de Conversões server-side com deduplicação, GA4, GTM e UTMs, com a otimização apontada para o evento que gera receita.
+• Landing pages e páginas de venda publicadas e medidas, do anúncio ao checkout.
+• Tech Provider da Meta: API oficial do WhatsApp para o atendimento e a automação dos clientes.
 
 ### Competências (as 5 primeiras aparecem no topo)
 Marketing de performance, Meta Ads, Google Ads, Growth marketing, Estratégia de funil, Google Analytics 4, Google Tag Manager, API de Conversões, Otimização da taxa de conversão, Automação de marketing.
