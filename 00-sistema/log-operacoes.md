@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-11 · apex · Histórico do celular na Coexistência e resumo por paciente para a Amanda (ADR 0027) · repo `whatsapp-langchain`, merge `31f3a01`
 - 2026-12-11 · apex · Horário de atendimento e dias fechados pelo painel (ADR 0026) · repo `whatsapp-langchain`, merge `6f4cae5`
 - 2026-12-11 · agencia · Pesquisa da Coexistência do WhatsApp na doc oficial da Meta: vantagens, limites, custos em reais e checklist · `01-agencia/ferramentas-avaliadas/whatsapp-coexistencia.md`
 - 2026-12-11 · apex · Limite de mensagens com aviso (A6b), limpeza de número de teste atualizada e backup cifrado fora da VPS (ADR 0025) · repo `whatsapp-langchain`, merges `f8e4c9c`, `6ed83e1`, `aadbadc`
