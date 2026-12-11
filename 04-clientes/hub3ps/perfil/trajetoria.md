@@ -32,7 +32,7 @@ Fontes: carrossel de 29/10/2026 ([[04-clientes/hub3ps/guimiguelmkt/posicionament
 - Só contrato PJ de prestação de serviço, sempre com mais de um cliente ao mesmo tempo. Não busca emprego nem exclusividade (Guilherme, 01/12/2026).
 
 ## Formação
-- Publicidade e Propaganda na Universidade do Vale do Itajaí (Univali), superior incompleto, até o 7º período. Início em 21/07/2016 (Guilherme, 11/12/2026). TODO: ano de saída (currículo; faculdade informada pelo Guilherme em 03/12/2026).
+- Publicidade e Propaganda na Universidade do Vale do Itajaí (Univali), superior incompleto, até o 7º período. Início em 21/07/2016 e saída em 2020 (Guilherme, 11/12/2026) (currículo; faculdade informada pelo Guilherme em 03/12/2026).
 
 ## Lacunas
 - TODO: ano em que entrou na multinacional, em que pediu demissão e em que abriu o escritório de dropshipping.
