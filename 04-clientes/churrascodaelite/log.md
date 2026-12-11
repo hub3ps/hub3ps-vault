@@ -12,6 +12,14 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-11 · Grupo de 10/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 10/12, 09h25 a 15h13. Sem áudio e sem imagem
+- **Resultado em:** `fontes/2026-12-11-whatsapp-grupo.md`
+- **Captação de clientes:** o Guilherme disse que está com a "estrutura inicial pronta" para dar o start na campanha de captação de clientes e que só precisa aprovar com o Lucas (13h24). O Lucas: "Bora" (13h30)
+- **Call:** o Guilherme pediu para falar em 10/12 (09h25), propôs "daqui 1hr" (14h12) e cobrou às 15h12 e 15h13. Até 15h13 o Lucas não respondeu com horário. Não há registro no grupo de que a ligação aconteceu
+- **Decisões:** nenhuma nova. A estrutura da campanha espera a aprovação do Lucas
+- **Próximo passo:** marcar a ligação com o Lucas para aprovar a estrutura da captação de clientes. Seguem abertos: conferir se o formulário instantâneo para empresas subiu, acesso à pasta de fotos e público aberto para mulheres nas campanhas de evento
+
 ### 2026-12-10 · Grupo de 09 e 10/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 09/12, 09h18, a 10/12, 07h55, com três áudios (um do Lucas e dois do Guilherme) e um print
 - **Resultado em:** `fontes/2026-12-10-whatsapp-grupo.md`. A senha que o Lucas colou às 11h42 foi omitida. O primeiro áudio do Guilherme (09h20) saiu com o mesmo texto do áudio do Lucas: falha provável da ponte, conteúdo não conferido

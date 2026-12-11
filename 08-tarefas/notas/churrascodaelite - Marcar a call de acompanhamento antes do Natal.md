@@ -15,3 +15,5 @@ Na reunião de 03/12 o Guilherme propôs nova call "no final da semana que vem" 
 09/12: em 08/12 o Lucas propôs uma call para a obra, "pra agilizar isso com calma" (11h36), e o Guilherme quer fazer antes do fim do ano, para começar a obra na primeira semana de janeiro (11h37). Dia segue sem marcar. Dá para juntar na mesma call: funis e obra. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-09-whatsapp-grupo|2026-12-09-whatsapp-grupo]].
 
 10/12: o Guilherme pediu uma ligação rápida em 09/12 ou na manhã de 10/12 (15h21 e 16h44). O Lucas respondeu em 10/12, 07h54: "Daqui a pouco". Não está claro se é a call dos funis e da obra ou só uma conversa rápida. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-10-whatsapp-grupo|2026-12-10-whatsapp-grupo]].
+
+11/12: em 10/12 o Guilherme pediu para falar (09h25), propôs "daqui 1hr" (14h12) para aprovar a estrutura da captação de clientes e cobrou às 15h12 e 15h13. Até 15h13 o Lucas não deu horário. Não há registro de que a ligação aconteceu. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-11-whatsapp-grupo|2026-12-11-whatsapp-grupo]].
