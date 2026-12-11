@@ -66,10 +66,23 @@ Nomes da base do LinkedIn em português (11/12): "Marketing de performance" exis
 
 **Principais competências do Sobre (5, aplicadas pelo Guilherme em 11/12/2026):** Gestão de tráfego, Marketing de performance, Meta Ads, Google Ads, Growth hacking.
 
-**Só na seção Competências:** Geração de leads, Otimização da taxa de conversão, Funil de vendas, Estratégia de marketing digital, Landing pages, Ecommerce, Looker Studio, Inteligência artificial, Automação de marketing.
+**Só na seção Competências:** Geração de leads, Otimização da taxa de conversão, Funil de vendas, Estratégia de marketing digital, Landing pages, Ecommerce, Looker Studio, Automação de marketing.
+
+**Limpeza da seção (lida no perfil em 11/12/2026, 30 competências):**
+- Manter: Gestão de tráfego, Marketing de performance, Meta Ads, Google Ads, Growth Hacking, Facebook Ads, Gerenciador de anúncios do Facebook, Google Analytics, Gerenciador de tags do Google, Análise de dados, Marketing digital, Campanhas publicitárias, Publicidade, Inteligência artificial, Automação com IA, Python.
+- Apagar: Comprometimento, Relatório, Habilidades analíticas, Ads, Marketing no Facebook, Análise de tráfego, Marketing de mídias sociais, Campanhas, Contingência, Analítica, Instagram, Facebook, Vendas e marketing, Otimização para mecanismos de busca (SEO).
+
+### Projetos (já no perfil, lidos em 11/12/2026)
+- "Escala de aquisição em Google e Meta Ads para app de fitness": manter. Números batem com o relatório da MFIT (custo por conversão mensal de R$ 7,68 para R$ 3,92).
+- "Agente de IA para atendimento e agendamento via WhatsApp": manter. É o lugar certo para a IA aparecer, nos detalhes.
+
+### Serviços
+Hoje (11/12): Consultoria de marketing, Estratégia de marketing, Geração de leads; descrição antiga com IA na frente e "para SaaS e infoprodutos". Proposta, aguarda OK:
+- **Serviços (até 10, nomes do catálogo do LinkedIn):** Publicidade on-line, Marketing digital, Estratégia de marketing, Geração de leads, Consultoria de marketing, Análise de dados, Otimização da taxa de conversão, Automação de marketing.
+- **Sobre (415 de 500):** Gestão de tráfego pago no Meta Ads e no Google Ads para infoproduto, apps e SaaS, ecommerce e clínicas. Começo pela mensuração (Pixel, API de Conversões server-side, GA4 e GTM) e decido por CAC, ROAS e margem. Mais de R$ 15 milhões investidos desde 2018, no Brasil, nos EUA, em Portugal e na Nova Zelândia. Como Tech Provider da Meta, também conecto o cliente à API oficial do WhatsApp. Atendo como PJ, 100% remoto.
 
 ### Formação
-Datas confirmadas pelo Guilherme em 11/12/2026. A outra instituição do perfil ("São Judas") sai, por decisão dele em 11/12.
+Datas confirmadas pelo Guilherme em 11/12/2026. Correção de 11/12: a "Universidade São Judas Tadeu" não estava no perfil dele; era da caixa "Quem seus visitantes também viram". A Formação tem só a Univali.
 - **Instituição:** Universidade do Vale do Itajaí (Univali)
 - **Diploma:** Bacharelado
 - **Área de estudo:** Publicidade e Propaganda
