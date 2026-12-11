@@ -78,10 +78,9 @@ Datas confirmadas pelo Guilherme em 11/12/2026. A outra instituição do perfil 
 - **Competências:** Marketing digital, Publicidade
 
 ### Destaque
-Proposta de 11/12. Só os 2 a 4 primeiros aparecem sem rolar ([[linkedin-guia|guia]]). Aguarda OK.
+Decisão de 11/12/2026: **sem o currículo**. O próprio perfil faz papel de currículo (Guilherme). Só os 2 a 4 primeiros itens aparecem sem rolar ([[linkedin-guia|guia]]).
 1. **Mídia: print do ecommerce** ([CA02 no Drive](https://drive.google.com/file/d/1iQ_ONG4yETm21ypmYd5XBhy6OKok53an/view), print liberado). Título: "Ecommerce: 16.385 compras a R$ 18,67". Descrição: "Campanha de vendas no Meta Ads, com R$ 305.976,33 em mídia."
-2. **Link: currículo**, guimiguel.site/curriculo. Título: "Currículo". Descrição: "Experiência, cases e ferramentas em duas páginas."
-Observação: o currículo e o site ainda abrem com "Gestor de Tráfego e IA" e "Tráfego que atrai, IA que converte", com a IA na frente, ao contrário do LinkedIn novo.
+2. Sugestão, ainda não feita: documento em PDF com o case do app fitness, sem o nome do cliente (o PDF original da MFIT mostra o nome e não pode ir). Depois, posts no formato de diagnóstico de conta entram aqui também.
 
 ---
 
