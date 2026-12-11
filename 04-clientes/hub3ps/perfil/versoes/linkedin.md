@@ -1,10 +1,59 @@
 ---
 tipo: cliente-doc
 cliente: hub3ps
-atualizado: 2026-12-01
+atualizado: 2026-12-11
 autor: claude
 ---
 # Versão LinkedIn
+
+## Reposicionamento de 11/12/2026 (rascunho, nada publicado)
+
+Pedido do Guilherme: foco em tráfego, estratégia e growth, com a IA em segundo plano, nos detalhes. Referência de estrutura: perfil de Rafael Zanetti (linkedin.com/in/rafael-zanetti), lido em 11/12. Dele vem a forma: título com cargo, canais, número e método; Sobre com "Como eu trabalho" e "Resultados"; experiência com resultado por cliente. Os números são só os liberados em [[../resultados|resultados]], sem nome de cliente.
+
+### Título
+Gestor de Performance e Growth | Meta Ads e Google Ads desde 2018 | +R$ 15M investidos | Funil, mensuração e estratégia para ecommerce, infoproduto e saúde
+
+### Sobre
+Trabalho com tráfego pago desde 2018 e já investi mais de R$ 15 milhões em Meta Ads e Google Ads, somando as contas que gerenciei, para clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia. Ecommerce, infoproduto, saúde, fitness, SaaS, mercado financeiro e negócio local.
+
+Como eu trabalho
+→ Começo pela medição. Antes de mexer em campanha, confiro Pixel, API de Conversões, GA4 e GTM. Otimizar em cima de dado errado é queimar verba.
+→ Olho o funil inteiro: anúncio, página, oferta e comercial. Muitas vezes o gargalo não está na campanha.
+→ Falo de venda, custo por resultado e margem. Métrica de vaidade fica de fora.
+→ Uso IA e automação nos bastidores, em análise, relatório e atendimento, para entregar mais rápido e com menos erro.
+
+Resultados
+• App fitness: na Meta, o custo por cadastro caiu de R$ 14,92 para R$ 8,64 e os cadastros foram de 2.082 para 3.741. No Google, as conversões foram de 8.687 para 13.848. Período de novembro de 2024 a fevereiro de 2025, contra o anterior.
+• Ecommerce: R$ 341.170,33 investidos entre 2022 e 2024, com a campanha de vendas fazendo 16.385 compras a R$ 18,67 cada.
+• Infoproduto: clientes que passaram dos 7 dígitos em vendas.
+
+Atuo como PJ, 100% remoto, em gestão de mídia paga, performance e growth, para empresas e agências.
+Contato: guilherme@hub3ps.com
+
+### Experiência
+**Consultor de Performance e Tráfego Pago** · Autônomo · jan. de 2018 até o momento · Brasil, remoto
+(O mês de janeiro é suposição: só o ano é conhecido.)
+
+Gestão de mídia paga, mensuração e estratégia de funil, como PJ, para ecommerce, infoproduto, saúde, fitness, SaaS e negócio local, no Brasil e no exterior.
+• App fitness (2024 e 2025): custo por cadastro na Meta de R$ 14,92 para R$ 8,64 e cadastros de 2.082 para 3.741. No Google, conversões de 8.687 para 13.848 e custo por conversão de R$ 7,99 para R$ 5,01.
+• Ecommerce (2022 a 2024): R$ 341.170,33 investidos; a campanha de vendas fez 16.385 compras a R$ 18,67.
+• Grupo odontológico na Nova Zelândia (2025 e 2026): Meta Ads e Google Ads para várias clínicas, com relatório de mídia automatizado.
+• Infoproduto e mercado financeiro (2021 a 2023): clientes acima de 7 dígitos em vendas.
+• Mensuração antes de escalar verba: Pixel, API de Conversões, GA4, GTM e UTMs.
+
+### Competências (as 5 primeiras aparecem no topo)
+Marketing de performance, Meta Ads, Google Ads, Growth marketing, Estratégia de funil, Google Analytics 4, Google Tag Manager, API de Conversões, Otimização da taxa de conversão, Automação de marketing.
+
+### Formação
+Publicidade e Propaganda, Universidade do Vale do Itajaí (Univali), superior incompleto, até o 7º período.
+
+### Destaque
+1. Currículo em guimiguel.site/curriculo.
+2. Case do ecommerce, com o print da CA02 (liberado).
+
+---
+
+## Versão de 01/12/2026
 
 Rascunho de 01/12/2026, feito só com o que tem "sim" em [[../resultados|resultados]]. Nada foi publicado. O perfil é linkedin.com/in/guimiguelmkt (o antigo guimiguelads redireciona).
 
