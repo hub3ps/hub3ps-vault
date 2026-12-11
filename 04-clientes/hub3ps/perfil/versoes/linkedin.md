@@ -33,8 +33,8 @@ Meu jeito de trabalhar
 → Uma pessoa só do começo ao fim: quem desenha a estratégia opera a conta e apresenta o número. IA e automação rodam nos bastidores para dar velocidade.
 
 Números
-• App fitness: custo por cadastro na Meta de R$ 14,92 para R$ 8,64 e cadastros de 2.082 para 3.741. No Google, conversões de 8.687 para 13.848. De novembro de 2024 a fevereiro de 2025, contra o período anterior.
-• Ecommerce: 16.385 compras a R$ 18,67 cada na campanha de vendas, com R$ 341.170,33 investidos entre 2022 e 2024.
+• App fitness: no Google, as conversões subiram 59% com 8,6% menos verba, e o custo por conversão caiu de R$ 7,99 para R$ 5,01. No Meta, o custo por cadastro caiu 42%, de R$ 14,92 para R$ 8,64.
+• Ecommerce: R$ 305.976,33 em mídia na campanha de vendas, com 16.385 compras a R$ 18,67 cada.
 • Infoproduto: clientes acima de 7 dígitos em vendas.
 
 Trabalho como PJ, 100% remoto, com empresas e agências que precisam de gestão de tráfego, performance e growth.

@@ -1,7 +1,7 @@
 ---
 tipo: cliente-doc
 cliente: hub3ps
-atualizado: 2026-12-01
+atualizado: 2026-12-11
 autor: claude
 ---
 # Resultados
@@ -20,9 +20,9 @@ Cada número com período, prova e permissão. **Só sai em público o que tem "
 
 | Resultado | Período | Nicho | Prova | Uso público |
 |---|---|---|---|---|
-| R$ 341.170,33 investidos em 4 campanhas; a campanha de vendas fez 16.385 compras a R$ 18,67 cada | 03/05/2022 a 26/08/2024 | ecommerce | [print da CA02](https://drive.google.com/file/d/1iQ_ONG4yETm21ypmYd5XBhy6OKok53an/view), pasta RESULTADOS | **sim, inclusive o print** (Guilherme, 01/12/2026). Em 02/12 ele duvidou do número; em 03/12 confirmou que está correto |
+| R$ 341.170,33 investidos em 4 campanhas; a campanha de vendas fez 16.385 compras a R$ 18,67 cada, com R$ 305.976,33 investidos nela | filtro "Máximo" do print, de 03/05/2022 a 26/08/2024. **Não é o período em que o Guilherme gerenciou a conta** (Guilherme, 11/12/2026): não usar essas datas em público | ecommerce | [print da CA02](https://drive.google.com/file/d/1iQ_ONG4yETm21ypmYd5XBhy6OKok53an/view), pasta RESULTADOS | **sim, inclusive o print** (Guilherme, 01/12/2026). Em 02/12 ele duvidou do número; em 03/12 confirmou que está correto |
 | Meta: cadastros de 2.082 para 3.741 (+79,68%) e custo por cadastro de R$ 14,92 para R$ 8,64 (-42%), com R$ 32.317,81 investidos | 01/11/2024 a 11/02/2025, contra 21/07 a 31/10/2024 | fitness | `MFIT Personal - Análise de desempenho.pdf`, pasta RESULTADOS | **sim** (Guilherme, 01/12/2026) |
-| Google: conversões de 8.687 para 13.848 (+59%) e custo de R$ 7,99 para R$ 5,01 (-37%) | mesmo período | fitness | mesmo PDF | **sim** (Guilherme, 01/12/2026: o case usa os resultados do documento) |
+| Google: conversões de 8.687 para 13.848 (+59%) e custo de R$ 7,99 para R$ 5,01 (-37%), com 8,6% menos verba (R$ 63.786,67 contra R$ 69.786,67) | mesmo período | fitness | mesmo PDF | **sim** (Guilherme, 01/12/2026: o case usa os resultados do documento) |
 
 ## A mapear com calma
 Em 01/12/2026 o Guilherme recusou os números que o Claude tinha tirado das notas de cliente (Jovem Pan News, DS Muay Thai, JurIA e Marjorie): foram coletados de forma superficial e não são resultado. Esses resultados se mapeiam depois, com calma, com relatório de período comparado, como o da MFIT. Até lá, nenhum número desses clientes sai daqui.
