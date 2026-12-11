@@ -78,7 +78,7 @@ Nomes da base do LinkedIn em português (11/12): "Marketing de performance" exis
 
 ### Serviços
 Hoje (11/12): Consultoria de marketing, Estratégia de marketing, Geração de leads; descrição antiga com IA na frente e "para SaaS e infoprodutos". Proposta, aguarda OK:
-- **Serviços (até 10, nomes do catálogo do LinkedIn, conferidos pelo Guilherme em 11/12):** Consultoria de marketing, Estratégia de marketing, Geração de leads, Marketing digital, Propaganda comercial, Marketing de busca (SEM), Análise de dados nos negócios; e, se existirem no catálogo, Otimização da taxa de conversão e Automação de marketing. "Publicidade on-line" e "Análise de dados" não existem no catálogo de serviços.
+- **Serviços (até 10, nomes do catálogo do LinkedIn, conferidos pelo Guilherme em 11/12):** Consultoria de marketing, Estratégia de marketing, Geração de leads, Marketing digital, Propaganda comercial, Marketing de busca (SEM), Análise de dados nos negócios. São 7. "Otimização da taxa de conversão" e "Automação de marketing" também não existem no catálogo; SEO existe, mas fica de fora porque ele não vende SEO. "Publicidade on-line" e "Análise de dados" não existem no catálogo de serviços.
 - **Sobre (415 de 500):** Gestão de tráfego pago no Meta Ads e no Google Ads para infoproduto, apps e SaaS, ecommerce e clínicas. Começo pela mensuração (Pixel, API de Conversões server-side, GA4 e GTM) e decido por CAC, ROAS e margem. Mais de R$ 15 milhões investidos desde 2018, no Brasil, nos EUA, em Portugal e na Nova Zelândia. Como Tech Provider da Meta, também conecto o cliente à API oficial do WhatsApp. Atendo como PJ, 100% remoto.
 
 ### Formação
