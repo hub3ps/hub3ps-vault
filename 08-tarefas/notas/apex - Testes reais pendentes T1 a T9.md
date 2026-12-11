@@ -22,3 +22,4 @@ Código pronto e testado com dados simulados. Combinado em 17/11/2026: fechar to
 - [ ] T8 Amanda pergunta das novidades depois de agendar
 - [ ] T9 campanha real e SAIR
 - [ ] T10 pagamento sem segurar a sessão (ADR 0023): confirma na hora, "Pagamento recebido", "a conferir" depois do horário
+- [ ] T11 ajustes pelo painel (ADR 0024): desligar e religar a Amanda, testar a InfinitePay e a agenda do Google pelos botões

@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-11 · Ligar e desligar a Amanda pelo painel
+- **O que fiz:** levei para o painel o que antes era variável do EasyPanel. Em Ajustes › Amanda há três modos (ligada, em teste, desligada), com confirmação, aviso no topo de toda tela e histórico de quem mudou. As abas Pagamento e Agenda recebem a chave da InfinitePay e a agenda do Google, cada uma com botão de teste, e o número de encaminhamento fica na aba Amanda. Com a Amanda desligada, as mensagens aparecem em Conversas para a equipe.
+- **Resultado em:** repo `whatsapp-langchain`, ADR 0024, merge `f96c938`
+- **O que achei:** a biblioteca de cifra só existia no ambiente de desenvolvimento e derrubaria a API no deploy; virou dependência de produção. Trocar a agenda do Google geraria alertas falsos de "removido"; agora a troca recria as sessões futuras na agenda nova. Sem nada salvo no painel, tudo continua lendo as variáveis do servidor, então o deploy não muda o que roda.
+- **Próximo passo:** redeploy de `api`, `worker` e `frontend`; teste T11.
+
 ### 2026-12-10 · Ajustes da reunião de 30/11 com a Beatriz
 - **O que fiz:** li a ata do Gemini (e-mail de 30/11) e comparei com o sistema. Construí os ajustes: a sessão é confirmada sem esperar o pagamento, e o link vale até o horário dela; "Pagamento recebido" quando o link é pago; pagamento na ficha, com o botão para marcar à mão; "Pagamentos a conferir" na tela inicial; a sessão que passou sem atualização vira realizada sozinha; a agenda abre a ficha; o opt-in de novidades aparece na ficha. Decisões do Guilherme: o que passa sem pagamento fica "a conferir", nunca pago sozinho, e o link vale até a sessão.
 - **Resultado em:** repo `whatsapp-langchain`, ADR 0023, merge `36cc30c`

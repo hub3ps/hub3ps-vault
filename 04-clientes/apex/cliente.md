@@ -15,12 +15,12 @@ drive: https://drive.google.com/drive/folders/1gnE_W07HullYGpF5WbIzEWPtbagEhJRj
 painel: https://apex.hub3ps.com
 repositorios: [guimiguell/whatsapp-langchain]
 proxima-reuniao: TODO
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 autor: claude
 ---
 # Apex
 
-> **Estado atual:** a Amanda está em teste com a equipe, e o lançamento é em janeiro. Os ajustes da reunião de 30/11 com a Beatriz entraram em 10/12 (ADR 0023): a sessão é confirmada sem esperar o pagamento, o pagamento aparece na ficha e as sessões que já passaram sem pagamento ficam "a conferir". Falta o redeploy, os testes reais T1 a T10 e, para o go-live, o número da clínica, o termo LGPD, as chaves da InfinitePay (com chave Pix) e a agenda compartilhada.
+> **Estado atual:** a Amanda está em teste com a equipe, e o lançamento é em janeiro. Desde 11/12 (ADR 0024), ligar e desligar a Amanda, o período de teste, a cobrança, a agenda do Google e o número de encaminhamento se ajustam pelo painel, em Ajustes. Falta o redeploy, os testes reais T1 a T11 e, para o go-live, o número da clínica, o termo LGPD, as chaves da InfinitePay da Apex (com chave Pix) e a agenda compartilhada.
 
 ## Quem é
 - **Negócio:** clínica de liberação miofascial em Itajaí/SC, com acupuntura, fisioterapia e recovery. Fica dentro do Studio Remo, na R. Jorge Tzachel, 200, Fazenda. Matheus Goulart é o profissional único.
