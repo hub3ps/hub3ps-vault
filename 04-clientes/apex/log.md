@@ -6,11 +6,17 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-11 · Horário de atendimento pelo painel
+- **O que fiz:** aba Ajustes › Horários. A equipe muda o horário de cada dia, cria pausa de almoço e fecha a agenda em feriado e férias. A Amanda passa a dizer o horário salvo e avisa dos dias fechados (sem o motivo). Ao salvar, a tela mostra as sessões já marcadas que ficaram fora, que continuam marcadas.
+- **Resultado em:** repo `whatsapp-langchain`, ADR 0026, merge `6f4cae5`
+- **O que achei:** a marcação não conferia o expediente nem os bloqueios; quem garantia era a Amanda usar só o que a consulta devolvia. Agora o banco recusa pela conversa; o painel continua podendo encaixar. Sem migração: as tabelas já existiam.
+- **Próximo passo:** redeploy de `api`, `worker` e `frontend`; teste T12.
+
 ### 2026-12-11 · Pesquisa da Coexistência do WhatsApp
 - **O que fiz:** li a doc oficial da Meta (Coexistência e preços, com a tabela em reais) e montei a nota de referência com vantagens, limites, custos e o checklist de cliente novo.
 - **Resultado em:** [[whatsapp-coexistencia]]
 - **O que achei:** do lado da Meta, a resposta da Amanda é mensagem de serviço: 1.000 grátis por número por mês, depois R$ 0,035; template de utilidade R$ 0,035 (cobrado mesmo dentro da janela desde 01/10/2026); marketing R$ 0,3217; o que a equipe manda pelo celular é grátis. Do nosso lado, três lacunas: o histórico de 180 dias é pedido na conexão mas descartado; o sistema não percebe a desconexão feita pelo celular; edição e exclusão de mensagem não são tratadas.
-- **Próximo passo:** Guilherme decidir se corrige as três lacunas; aba de horários da agenda no painel (pedida na mesma conversa).
+- **Próximo passo:** Guilherme decidir se corrige as três lacunas.
 
 ### 2026-12-11 · Limite de mensagens, limpeza de número e backup fora da VPS
 - **O que fiz:** três itens da lista de go-live. Quem passa do limite de mensagens por hora agora recebe um aviso, uma vez por hora, e as mensagens aparecem em Conversas (antes sumiam); o limite padrão subiu para 60. O script de limpeza de número de teste apaga as tabelas novas, ganhou `--manter-cadastro` e `--sql` (para colar no console do EasyPanel). O backup diário vai cifrado para um bucket fora da VPS, com alerta de falha (serviço `backup`, ADR 0025).
