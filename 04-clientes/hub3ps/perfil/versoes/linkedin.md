@@ -69,7 +69,13 @@ Nomes da base do LinkedIn em português (11/12): "Marketing de performance" exis
 **Só na seção Competências:** Geração de leads, Otimização da taxa de conversão, Funil de vendas, Estratégia de marketing digital, Landing pages, Ecommerce, Looker Studio, Inteligência artificial, Automação de marketing.
 
 ### Formação
-Publicidade e Propaganda, Universidade do Vale do Itajaí (Univali), superior incompleto, até o 7º período.
+Proposta de 11/12. Início confirmado pelo Guilherme em 11/12/2026; falta o ano de saída.
+- **Instituição:** Universidade do Vale do Itajaí (Univali)
+- **Diploma:** Bacharelado
+- **Área de estudo:** Publicidade e Propaganda
+- **Início:** jul. de 2016 · **Término:** TODO
+- **Descrição:** Cursado até o 7º período.
+- **Competências:** Marketing digital, Publicidade
 
 ### Destaque
 1. Currículo em guimiguel.site/curriculo.
