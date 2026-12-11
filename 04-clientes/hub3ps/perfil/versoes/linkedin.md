@@ -41,7 +41,7 @@ Trabalho como PJ, 100% remoto, com empresas e agências que precisam de gestão 
 Vamos conversar? guitrafegopago@gmail.com
 
 ### Experiência
-Proposta de 11/12. Decisões do Guilherme em 11/12/2026: **uma entrada só**; início em **abril de 2018**; sem nome de cliente. O app fitness e os experts de infoproduto não podem ter o nome publicado; as clínicas da Nova Zelândia poderiam, mas ficam sem nome para a entrada não girar só em torno delas. Aguarda OK.
+Proposta de 11/12. Decisões do Guilherme em 11/12/2026: **uma entrada só**; início em **abril de 2018**; sem nome de cliente. O app fitness e os experts de infoproduto não podem ter o nome publicado; as clínicas da Nova Zelândia poderiam, mas ficam sem nome para a entrada não girar só em torno delas. **Aprovada em 11/12/2026.**
 
 **Cargo:** Gestor de Tráfego | Performance e Growth
 **Tipo de emprego:** Autônomo · **Empresa:** Autônomo
@@ -58,8 +58,12 @@ Gestão de tráfego pago, mensuração e estratégia de crescimento, como PJ, pa
 • Landing pages e páginas de venda publicadas e medidas, do anúncio ao checkout.
 • Tech Provider da Meta: API oficial do WhatsApp para o atendimento e a automação dos clientes.
 
-### Competências (as 5 primeiras aparecem no topo)
-Marketing de performance, Meta Ads, Google Ads, Growth marketing, Estratégia de funil, Google Analytics 4, Google Tag Manager, API de Conversões, Otimização da taxa de conversão, Automação de marketing.
+### Competências
+Proposta de 11/12, a partir do [[linkedin-guia|guia]]: os mesmos termos do título, do Sobre e da Experiência. Aguarda OK.
+
+**Principais competências (5, aparecem no Sobre):** Gestão de tráfego pago, Marketing de performance, Meta Ads, Google Ads, Growth marketing.
+
+**Demais (lista da seção Competências):** Estratégia de marketing digital, Funil de vendas, Geração de leads, Otimização da taxa de conversão (CRO), Google Analytics 4, Google Tag Manager, API de Conversões da Meta, Mensuração e rastreamento, Análise de dados, Landing pages, Ecommerce, Marketing de lançamento, Looker Studio, WhatsApp Business API, Automação de marketing, Inteligência artificial.
 
 ### Formação
 Publicidade e Propaganda, Universidade do Vale do Itajaí (Univali), superior incompleto, até o 7º período.
