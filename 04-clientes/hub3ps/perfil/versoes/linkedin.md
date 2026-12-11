@@ -10,8 +10,13 @@ autor: claude
 
 Pedido do Guilherme: foco em tráfego, estratégia e growth, com a IA em segundo plano, nos detalhes. Referência de estrutura: perfil de Rafael Zanetti (linkedin.com/in/rafael-zanetti), lido em 11/12. Dele vem a forma: título com cargo, canais, número e método; Sobre com "Como eu trabalho" e "Resultados"; experiência com resultado por cliente. Os números são só os liberados em [[../resultados|resultados]], sem nome de cliente.
 
+Regras de cada seção: [[linkedin-guia|guia de posicionamento no LinkedIn]].
+
 ### Título
-Gestor de Performance e Growth | Meta Ads e Google Ads desde 2018 | +R$ 15M investidos | Funil, mensuração e estratégia para ecommerce, infoproduto e saúde
+Escolhido em 11/12, depois de pesquisa de termos em vagas reais; o Guilherme aplica à mão:
+Gestor de Tráfego | Performance e Growth | Meta Ads e Google Ads desde 2018 | +R$ 15M investidos | Infoproduto, SaaS, ecommerce e saúde
+
+(Primeiro rascunho, descartado: "Gestor de Performance e Growth | ...". "Gestor de tráfego" é o termo de busca e tem que abrir o título.)
 
 ### Sobre
 Trabalho com tráfego pago desde 2018 e já investi mais de R$ 15 milhões em Meta Ads e Google Ads, somando as contas que gerenciei, para clientes no Brasil, nos EUA, em Portugal e na Nova Zelândia. Ecommerce, infoproduto, saúde, fitness, SaaS, mercado financeiro e negócio local.
