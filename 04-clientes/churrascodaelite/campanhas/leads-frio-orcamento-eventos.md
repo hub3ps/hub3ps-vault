@@ -4,8 +4,8 @@ cliente: churrascodaelite
 nome-campanha: Leads | Frio | Orçamento eventos
 plataforma: meta
 id-campanha: "120251079375200559"
-status: rascunho revisado pelo Guilherme em 12/12; aguardando o pagamento da CA01 (UNSETTLED) para publicar
-inicio:
+status: no ar desde 12/12, 2 anúncios (EV-03 e EV-04)
+inicio: 2026-12-12
 fim:
 verba-diaria: 10
 evento-otimizacao: Lead (Pixel 333549951080063)
@@ -33,7 +33,10 @@ Decisões do Guilherme (11/12): 10 € por dia, Lisboa e arredores, e o pedido c
 
 Aprimoramentos: só "Comentários relevantes" ligado. Sem preço e sem "renda extra" nos textos.
 
-## Pendências antes de publicar
+## Publicação (12/12)
+Com o OK do Guilherme. Antes, a pedido dele, saíram do rascunho os dois anúncios de casamento (EV-01 e EV-02): casamentos vão ter conjunto próprio depois. A primeira publicação subiu só a campanha, porque a Meta recusou o campo `targeting_optimization`, que o rascunho tinha ganho sozinho; tirado o campo, o conjunto e os anúncios subiram. Conferido pela API: campanha ativa a 10 € por dia, conjunto com raio de 80 km, 25 a 65 anos, público Advantage+ desligado (como o Guilherme deixou na revisão), posicionamentos automáticos, `Lead` do Pixel; EV-03 e EV-04 em análise.
+
+## Pendências antigas (antes de publicar)
 1. ~~Planilha, CNAME e teste de ponta a ponta~~: feitos em 12/12 (ver o [[../log|log]])
 4. Conferir no Ads Manager: miniaturas dos vídeos (saíram pequenas, 160 px), "Configuração do criativo" desligada, sem catálogo
 5. OK do Guilherme para publicar
