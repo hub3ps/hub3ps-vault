@@ -73,8 +73,8 @@ Quando um ponto vem de parceiro (360dialog, Infobip, Telnyx) e não da Meta, ele
 Não são limites da Meta. São coisas que ainda não construímos.
 
 1. **O histórico não entra no sistema.** Na conexão pedimos o histórico, mas o webhook descarta os pacotes que chegam. A Amanda começa sem os 180 dias de conversa anterior. Corrigir depois só é possível reconectando, porque o pedido vale uma vez por conexão. **Corrigido em 11/12/2026** (ADR 0027, merge `31f3a01` no repo `whatsapp-langchain`): o histórico é guardado por paciente e a Amanda lê um resumo de cada um. Vale só depois do redeploy, e precisa estar no ar antes de conectar o número.
-2. **O sistema não percebe quando o cliente desconecta pelo celular.** O aviso que a Meta manda nesse caso não é tratado, então o painel continuaria mostrando "conectado".
-3. **Mensagem editada ou apagada não é tratada.** A Meta avisa a edição até 15 minutos depois do envio e a exclusão até 2 dias depois, mas o sistema ignora os dois avisos.
+2. **O sistema não percebe quando o cliente desconecta pelo celular.** O aviso que a Meta manda nesse caso não é tratado, então o painel continuaria mostrando "conectado". **Corrigido em 12/12/2026** (ADR 0028, merge `4e7839d` no repo `whatsapp-langchain`): o aviso `account_update` marca a conexão como caída e o painel mostra uma faixa vermelha em toda tela, com o motivo.
+3. **Mensagem editada ou apagada não é tratada.** A Meta avisa a edição até 15 minutos depois do envio e a exclusão até 2 dias depois, mas o sistema ignora os dois avisos. **Corrigido em 12/12/2026** (ADR 0028, mesmo merge): a edição do paciente vai para a Amanda com o texto novo, a exclusão fica registrada sem resposta, e o que a equipe edita ou apaga pelo celular é corrigido no painel.
 
 ## Custos
 

@@ -20,7 +20,7 @@ autor: claude
 ---
 # Apex
 
-> **Estado atual:** a Amanda está em teste com a equipe, e o lançamento é em janeiro. Desde 11/12, ligar e desligar a Amanda, o horário de atendimento e os dias fechados se fazem pelo painel (ADR 0024 e 0026), o backup diário cifrado fora da VPS está construído (ADR 0025) e o histórico de 180 dias do celular vira um resumo por paciente para a Amanda ao conectar pela Coexistência (ADR 0027, precisa do redeploy antes de conectar o número). Falta o redeploy, os testes reais T1 a T13, o bucket e o monitor do backup e, para o go-live, o número da clínica, o termo LGPD, as chaves da InfinitePay da Apex e a agenda compartilhada.
+> **Estado atual:** a Amanda está em teste com a equipe, e o lançamento é em janeiro. Desde 11/12, ligar e desligar a Amanda, o horário de atendimento e os dias fechados se fazem pelo painel (ADR 0024 e 0026), o backup diário cifrado fora da VPS está construído (ADR 0025) e o histórico de 180 dias do celular vira um resumo por paciente para a Amanda ao conectar pela Coexistência (ADR 0027, redeploy feito). Desde 12/12, o painel avisa quando o número sai da API e trata mensagens editadas ou apagadas (ADR 0028, falta o redeploy). Sequência combinada em 12/12: backup, apagar o cadastro 337, termo LGPD escrito pela Hub3Ps, testes T1 a T14 e, por último, a virada (Amanda para todos, agenda do Matheus e chaves da InfinitePay da Apex).
 
 ## Quem é
 - **Negócio:** clínica de liberação miofascial em Itajaí/SC, com acupuntura, fisioterapia e recovery. Fica dentro do Studio Remo, na R. Jorge Tzachel, 200, Fazenda. Matheus Goulart é o profissional único.

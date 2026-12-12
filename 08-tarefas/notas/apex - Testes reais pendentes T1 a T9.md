@@ -23,3 +23,4 @@ Código pronto e testado com dados simulados. Combinado em 17/11/2026: fechar to
 - [ ] T9 campanha real e SAIR
 - [ ] T10 pagamento sem segurar a sessão (ADR 0023): confirma na hora, "Pagamento recebido", "a conferir" depois do horário
 - [ ] T11 ajustes pelo painel (ADR 0024): desligar e religar a Amanda, testar a InfinitePay e a agenda do Google pelos botões
+- [ ] T14 desconexão e edições (ADR 0028): editar e apagar mensagens com o número da Apex conectado; ver a Amanda responder ao texto novo e o aviso de apagada sem resposta

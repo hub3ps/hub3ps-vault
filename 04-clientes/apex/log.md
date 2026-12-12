@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-12 · Desconexão, edições e a sequência do go-live
+- **O que foi feito:** fechadas as duas lacunas que faltavam na Coexistência (ADR 0028, merge `4e7839d`). Se o número sair da API (desconectado pelo celular ou desligado pela Meta), o painel mostra uma faixa vermelha em toda tela, com o motivo. Mensagem editada pelo paciente chega à Amanda com o texto novo; mensagem apagada fica registrada sem resposta; o que a equipe edita ou apaga pelo celular é corrigido no painel. CI com 892 testes e 190 de banco; faixa conferida no navegador, no computador e no celular.
+- **Decisões do Guilherme (12/12):** o redeploy das ADR 0024, 0026 e 0027 já foi feito; o `MESSAGING_PROVIDER` duplicado foi removido; trocar as três chaves expostas fica para depois; a Hub3Ps escreve o termo LGPD; a Beatriz revisa os textos no fim de semana; pagamento: a Amanda manda o link e confirma, e o paciente paga antes ou na hora (já é o que o sistema faz); saldo de pacote e membership depois da primeira semana de testes; agenda do Matheus, Amanda para todos e chaves da InfinitePay ficam para o último passo.
+- **Próximo passo:** redeploy de `api`, `worker` e `frontend` (migração 023); backup (bucket, monitor e serviço); apagar o cadastro 337; escrever o termo LGPD; testes T1 a T14.
+
 ### 2026-12-11 · Histórico do WhatsApp para a Amanda
 - **O que fiz:** ao conectar o número pela Coexistência, as conversas dos últimos 180 dias do celular passam a ser guardadas no banco, por paciente. A IA faz um resumo curto de cada conversa útil (tratamentos, pacote, preferência de horário, pendências) e a Amanda lê esse resumo quando o paciente escreve. Na conversa do painel aparece o bloco "Antes da Amanda", com o resumo e as mensagens antigas; em Ajustes › WhatsApp, quanto do histórico chegou.
 - **Resultado em:** repo `whatsapp-langchain`, ADR 0027, merge `31f3a01`

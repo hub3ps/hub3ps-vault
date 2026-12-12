@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-12 · apex · Desconexão pelo celular e mensagens editadas ou apagadas na Coexistência (ADR 0028); sequência do go-live combinada · repo `whatsapp-langchain`, merge `4e7839d`
 - 2026-12-11 · churrascodaelite · Site de eventos publicado na Vercel (eventos.churrascodaelite.pt, falta DNS), Pixel e privacidade, script da planilha e campanha de orçamento em rascunho (10 €/dia, Lisboa 80 km) · `04-clientes/churrascodaelite/campanhas/leads-frio-orcamento-eventos.md`
 - 2026-12-11 · apex · Histórico do celular na Coexistência e resumo por paciente para a Amanda (ADR 0027) · repo `whatsapp-langchain`, merge `31f3a01`
 - 2026-12-11 · apex · Horário de atendimento e dias fechados pelo painel (ADR 0026) · repo `whatsapp-langchain`, merge `6f4cae5`
