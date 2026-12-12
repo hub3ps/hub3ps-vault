@@ -19,11 +19,11 @@ Gestor de Tráfego | Performance e Growth | Meta e Google Ads | +R$ 15M investid
 (Descartados: "Gestor de Performance e Growth | ...", porque "gestor de tráfego" é o termo de busca e tem que abrir o título; e a versão de 135 caracteres com "Meta Ads e Google Ads desde 2018", que cortava o fim no celular.)
 
 ### Sobre
-Proposta 4 de 11/12. Histórico: a 1 copiava frases do Rafael Zanetti; a 2 abria com o dropshipping (reprovada); a 3 seguia a estrutura dele. Na 4, pedido do Guilherme: meio mais técnico (CAC, LTV, margem, API de Conversões server-side, Tech Provider da Meta com a API oficial do WhatsApp), IA em segundo plano e **sem citar o relatório automatizado**. Ajuste de 11/12: sem "oferta de entrada, reconquista de cancelados, criativos por ângulo" no app fitness, e o grupo da Nova Zelândia é "o maior grupo de clínicas odontológicas da Nova Zelândia" (afirmação do Guilherme, 11/12/2026). Números sem período. Contato no LinkedIn é o Gmail dele (Guilherme, 11/12). **Versão final, aprovada em 11/12/2026.**
+Proposta 4 de 11/12. Histórico: a 1 copiava frases do Rafael Zanetti; a 2 abria com o dropshipping (reprovada); a 3 seguia a estrutura dele. Na 4, pedido do Guilherme: meio mais técnico (CAC, LTV, margem, API de Conversões server-side, Tech Provider da Meta com a API oficial do WhatsApp), IA em segundo plano e **sem citar o relatório automatizado**. Ajuste de 11/12: sem "oferta de entrada, reconquista de cancelados, criativos por ângulo" no app fitness, e o grupo da Nova Zelândia é "um grupo de clínicas odontológicas da Nova Zelândia": o "maior grupo" saiu em 11/12/2026, porque o Guilherme pesquisou e eles não são. Números sem período. Contato no LinkedIn é o Gmail dele (Guilherme, 11/12). **Versão final, aprovada em 11/12/2026.**
 
 Gestor de tráfego desde 2018. Nesse tempo, passaram pelas minhas mãos mais de R$ 15 milhões em Meta Ads e Google Ads, em contas de infoproduto, apps e SaaS, ecommerce e clínicas, no Brasil, nos EUA, em Portugal e na Nova Zelândia.
 
-Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google, com campanhas de aquisição e de reativação de base e leitura de custo por cadastro e por conversão a cada período. Também fui responsável pelo Meta Ads e pelo Google Ads do maior grupo de clínicas odontológicas da Nova Zelândia.
+Entre 2024 e 2025 cuidei do tráfego de um dos maiores apps fitness do Brasil e da América Latina, no Meta e no Google, com campanhas de aquisição e de reativação de base e leitura de custo por cadastro e por conversão a cada período. Também fui responsável pelo Meta Ads e pelo Google Ads de um grupo de clínicas odontológicas da Nova Zelândia.
 
 Meu jeito de trabalhar
 → Mensuração antes de verba: Pixel e API de Conversões server-side com deduplicação, GA4, GTM e UTMs. A campanha otimiza para o evento que vira receita, não para o que é fácil de contar.
@@ -51,7 +51,7 @@ Proposta de 11/12. Decisões do Guilherme em 11/12/2026: **uma entrada só**; in
 Gestão de tráfego pago, mensuração e estratégia de crescimento, como PJ, para infoproduto, apps e SaaS, ecommerce e clínicas, no Brasil, nos EUA, em Portugal e na Nova Zelândia. Mais de R$ 15 milhões investidos em Meta Ads e Google Ads.
 
 • App fitness, um dos maiores do Brasil e da América Latina: aquisição e reativação de base no Meta e no Google. No Google, as conversões subiram 59% com 8,6% menos verba. No Meta, o custo por cadastro caiu 42%.
-• Maior grupo de clínicas odontológicas da Nova Zelândia: Meta Ads e Google Ads para as clínicas do grupo.
+• Grupo de clínicas odontológicas da Nova Zelândia: Meta Ads e Google Ads para as clínicas do grupo.
 • Ecommerce: 16.385 compras a R$ 18,67 cada na campanha de vendas, com R$ 305.976,33 em mídia.
 • Infoproduto: campanhas de lançamento e de venda para experts, com clientes acima de 7 dígitos em vendas.
 • Mensuração: Pixel e API de Conversões server-side com deduplicação, GA4, GTM e UTMs, com a otimização apontada para o evento que gera receita.
@@ -92,7 +92,7 @@ Datas confirmadas pelo Guilherme em 11/12/2026. Correção de 11/12: a "Universi
 
 ### Destaque
 Decisão de 11/12/2026: **sem o currículo** (o próprio perfil faz esse papel) e **um PDF completo com todos os cases liberados** (Guilherme). Sem mapear números novos de cliente: só o que já tem "sim" em [[../resultados|resultados]].
-- PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto (só "acima de 7 dígitos"), clínicas da Nova Zelândia (nomes liberados, sem número), nichos e contato.
+- PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto com o print da Eduzz enviado em 11/12 (6.305 vendas e R$ 2.527.750,29 de faturamento; o print mostra o filtro de 01/12/2020 a 31/12/2021), aguardando o OK dele para mostrar, clínicas da Nova Zelândia (nomes liberados, sem número, sem "maior grupo"), nichos e contato.
 - Fonte: `clients/hub3ps/linkedin/cases/index.html` no repo `agencia_marketing`; o `build.py` gera `guilherme-miguel-cases.pdf` com o Chrome. Aguarda OK do Guilherme.
 
 ---
