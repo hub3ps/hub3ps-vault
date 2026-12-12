@@ -15,7 +15,7 @@ Cada número com período, prova e permissão. **Só sai em público o que tem "
 | 8 anos como gestor de tráfego | começou em 2018 | currículo; Guilherme, 01/12/2026 | sim |
 | Mais de R$ 15 milhões investidos em anúncios | soma que o próprio Guilherme fez de todas as contas que já gerenciou | palavra dele (01/12/2026). Não há relatório que some | sim, como número dele |
 | Clientes com mais de 7 dígitos em infoproduto | produtor na Eduzz com R$ 2.696.966,35 em ganhos como produtor e coprodutor, faixa Black Belt, até 26/08/2024 | [print da Eduzz](https://drive.google.com/file/d/1q6c_blaLD6OsUphwfMo5EYi55MmTBhHG/view), pasta RESULTADOS | só o texto. **O print não se mostra** (Guilherme, 01/12/2026) |
-| Lançamentos de infoproduto de um expert | 6.305 vendas e R$ 2.527.750,29 de faturamento na Eduzz, filtro de pagamento de 01/12/2020 a 31/12/2021 | print enviado pelo Guilherme no chat em 11/12/2026, cópia em `~/Downloads/linkedin-destaque/infoproduto-print-original.png` | proposto para o PDF de cases em 11/12; **falta o OK** dele para mostrar o print e para confirmar se o período todo foi dele |
+| Lançamentos de infoproduto de um expert | 6.305 vendas e R$ 2.527.750,29 de faturamento na Eduzz, filtro de pagamento de 01/12/2020 a 31/12/2021 | print enviado pelo Guilherme no chat em 11/12/2026, cópia em `~/Downloads/linkedin-destaque/infoproduto-print-original.png` | **sim**, print liberado para o PDF de cases (Guilherme, 12/12/2026). Período e "só Meta Ads" não confirmados por escrito |
 
 ## Resultados por cliente
 

@@ -92,7 +92,7 @@ Datas confirmadas pelo Guilherme em 11/12/2026. Correção de 11/12: a "Universi
 
 ### Destaque
 Decisão de 11/12/2026: **sem o currículo** (o próprio perfil faz esse papel) e **um PDF completo com todos os cases liberados** (Guilherme). Sem mapear números novos de cliente: só o que já tem "sim" em [[../resultados|resultados]].
-- PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto com o print da Eduzz enviado em 11/12 (6.305 vendas e R$ 2.527.750,29 de faturamento; o print mostra o filtro de 01/12/2020 a 31/12/2021), aguardando o OK dele para mostrar, clínicas da Nova Zelândia (nomes liberados, sem número, sem "maior grupo"), nichos e contato.
+- PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto com o print da Eduzz enviado em 11/12 (6.305 vendas e R$ 2.527.750,29 de faturamento; o print mostra o filtro de 01/12/2020 a 31/12/2021), print liberado em 12/12/2026, clínicas da Nova Zelândia (nomes liberados, sem número, sem "maior grupo"), nichos e contato.
 - Fonte: `clients/hub3ps/linkedin/cases/index.html` no repo `agencia_marketing`; o `build.py` gera `guilherme-miguel-cases.pdf` com o Chrome. Aguarda OK do Guilherme.
 
 ---
