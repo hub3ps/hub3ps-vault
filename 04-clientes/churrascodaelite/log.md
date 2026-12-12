@@ -33,6 +33,12 @@ Formato:
 - **Decisões:** formulário instantâneo para empresas, combinado pelo Guilherme e pelo Lucas em 09/12, com subida prometida para o mesmo dia
 - **Próximo passo:** conferir se a campanha de formulário para empresas subiu. Ligação rápida com o Lucas em 10/12. Esperar o acesso à pasta de fotos. Decidir se abre o público para mulheres nas campanhas de evento
 
+### 2026-12-11 · Página de orçamento no ar e campanha de teste em rascunho
+- **O que:** a pedido do Guilherme ("publicar a página de orçamento, leads para uma planilha e a primeira campanha de teste"). Site novo publicado no projeto Vercel `churrascodaelite-eventos` (criado pela CLI), com o domínio `eventos.churrascodaelite.pt` adicionado. Pixel `333549951080063` ligado no site, política de privacidade (`/privacidade`) com link no rodapé, no formulário e no aviso de cookies. Script da planilha em `ferramentas/orcamento.gs`, com uma coluna "estado" para o Lucas acompanhar cada pedido. Campanha montada em rascunho ([[campanhas/leads-frio-orcamento-eventos|ficha]])
+- **Resultado em:** `https://churrascodaelite-eventos.vercel.app` (até o DNS). Fonte em `agencia_marketing/clients/churrascodaelite/site/`
+- **Decisões (Guilherme, 11/12):** endereço `eventos.churrascodaelite.pt`; 10 € por dia; Lisboa e arredores (80 km de Pêro Pinheiro); pedido só na planilha, sem e-mail
+- **Próximo passo:** Guilherme cria a planilha com o script e o CNAME `eventos` (`d15294bd26e58311.vercel-dns-016.com`) no dominios.pt. Depois: endpoint no site, nova publicação, teste de ponta a ponta e o OK para publicar a campanha
+
 ### 2026-12-09 · Site novo em prévia na Vercel
 - **O que:** a pedido do Guilherme, o site único (com a bio) subiu como prévia no projeto Vercel `churrasco-da-elite` (time hub3psmarketing), pela CLI, a partir de uma cópia do build no scratchpad. Sem `--prod`: o `curso.churrascodaelite.pt` e o `churrascodaelite.vercel.app` seguem com a LP da lista, conferido depois
 - **Resultado em:** `https://churrasco-da-elite-a9s3l4nyn-hub3psmarketing.vercel.app` (pede login na Vercel, pela proteção do projeto). Link de partilha criado em 09/12, vale até 10/12 às 17h35. As 10 páginas, o robots.txt (fechado), o llms.txt e o mapa do site respondem 200
