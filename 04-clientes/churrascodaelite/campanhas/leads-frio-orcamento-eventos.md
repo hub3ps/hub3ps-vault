@@ -4,7 +4,7 @@ cliente: churrascodaelite
 nome-campanha: Leads | Frio | Orçamento eventos
 plataforma: meta
 id-campanha: "120251079375200559"
-status: rascunho no Ads Manager desde 11/12, aguardando planilha, DNS e o OK do Guilherme
+status: rascunho no Ads Manager desde 11/12, aguardando a revisão e o OK do Guilherme
 inicio:
 fim:
 verba-diaria: 10
@@ -34,9 +34,7 @@ Decisões do Guilherme (11/12): 10 € por dia, Lisboa e arredores, e o pedido c
 Aprimoramentos: só "Comentários relevantes" ligado. Sem preço e sem "renda extra" nos textos.
 
 ## Pendências antes de publicar
-1. Planilha com o Apps Script (`agencia_marketing/clients/churrascodaelite/ferramentas/orcamento.gs`) e a URL `/exec` no `config.endpoint` do site
-2. CNAME `eventos` no dominios.pt
-3. Teste de um pedido de ponta a ponta (planilha, `Lead` no Pixel, obrigado com WhatsApp)
+1. ~~Planilha, CNAME e teste de ponta a ponta~~: feitos em 12/12 (ver o [[../log|log]])
 4. Conferir no Ads Manager: miniaturas dos vídeos (saíram pequenas, 160 px), "Configuração do criativo" desligada, sem catálogo
 5. OK do Guilherme para publicar
 
