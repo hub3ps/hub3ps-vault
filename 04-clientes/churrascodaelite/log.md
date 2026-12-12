@@ -39,7 +39,8 @@ Formato:
 - **Decisões (Guilherme, 11/12):** endereço `eventos.churrascodaelite.pt`; 10 € por dia; Lisboa e arredores (80 km de Pêro Pinheiro); pedido só na planilha, sem e-mail
 - **Planilha e DNS (11 e 12/12):** o Guilherme criou o CNAME `eventos` (domínio configurado, certificado emitido) e a planilha "Churrasco da Elite · Pedidos de orçamento" na pasta do cliente no Drive (conta guitrafegopago). A implantação saiu com "Executar como: usuário com acesso" e "Conta do Google"; corrigi para "Eu" e "Qualquer pessoa" pelo Chrome, e o Guilherme autorizou. URL no `config.endpoint` e site publicado de novo
 - **Teste de ponta a ponta (12/12, 00h03):** pedido pelo formulário gravou a linha na planilha com todos os campos e as UTMs (linha "TESTE Claude (apagar)"), o `Lead` saiu no Pixel (`content_category: Casamento`) e o obrigado montou o WhatsApp com o resumo, sem UTM. Feito pelo `churrascodaelite-eventos.vercel.app`, porque o DNS do Mac do Guilherme ainda não resolvia o domínio novo (os DNS públicos já resolvem)
-- **Próximo passo:** revisão da campanha pelo Guilherme no Ads Manager e o OK para publicar
+- **Conta travada (12/12):** o Guilherme revisou a campanha, mas a CA01 está `UNSETTLED` (pagamento pendente) e os anúncios pararam, inclusive `Seguidores | Frio | Perfil`. Aviso enviado no grupo com o OK do Guilherme: "⚠️ Aviso · Conta de anúncios", pedindo o pagamento do saldo em aberto
+- **Próximo passo:** o Lucas paga; aí publicar a campanha de orçamento (já revisada) e conferir pela API orçamento, público e UTMs
 
 ### 2026-12-09 · Site novo em prévia na Vercel
 - **O que:** a pedido do Guilherme, o site único (com a bio) subiu como prévia no projeto Vercel `churrasco-da-elite` (time hub3psmarketing), pela CLI, a partir de uma cópia do build no scratchpad. Sem `--prod`: o `curso.churrascodaelite.pt` e o `churrascodaelite.vercel.app` seguem com a LP da lista, conferido depois

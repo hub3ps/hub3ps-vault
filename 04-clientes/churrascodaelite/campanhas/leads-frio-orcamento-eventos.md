@@ -4,7 +4,7 @@ cliente: churrascodaelite
 nome-campanha: Leads | Frio | Orçamento eventos
 plataforma: meta
 id-campanha: "120251079375200559"
-status: rascunho no Ads Manager desde 11/12, aguardando a revisão e o OK do Guilherme
+status: rascunho revisado pelo Guilherme em 12/12; aguardando o pagamento da CA01 (UNSETTLED) para publicar
 inicio:
 fim:
 verba-diaria: 10
