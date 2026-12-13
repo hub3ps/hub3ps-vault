@@ -90,6 +90,14 @@ Datas confirmadas pelo Guilherme em 11/12/2026. Correção de 11/12: a "Universi
 - **Descrição:** Cursado até o 7º período.
 - **Competências:** Marketing digital, Publicidade
 
+### Capa
+Decisão de 13/12/2026 (Guilherme): **frase 1, fundo escuro**. Estrutura tirada de duas referências que ele mandou (conteúdo à direita da foto, linha de cargo, frase em duas linhas, três números); frase e números são dele.
+- Cargo: "Gestor de tráfego · Performance · Growth", com o ponto verde do site.
+- Frase: "Tráfego pago medido em receita. Não em clique." (segunda linha em cinza).
+- Números: +R$ 15 milhões investidos desde 2018; −42% custo por cadastro em app fitness; 6.305 vendas em lançamentos de infoproduto.
+- Paleta do guimiguel.site: preto, branco e cinza; verde só no ponto. Opções recusadas: "Mensuração antes de verba. Escala depois." e "Decisão por CAC e margem. Não por CPC.", e o fundo claro.
+- Fonte: `clients/hub3ps/linkedin/capa/index.html` no repo `agencia_marketing`; `build.py` gera `capa-escura-1.png` (3168 x 792).
+
 ### Destaque
 Decisão de 11/12/2026: **sem o currículo** (o próprio perfil faz esse papel) e **um PDF completo com todos os cases liberados** (Guilherme). Sem mapear números novos de cliente: só o que já tem "sim" em [[../resultados|resultados]].
 - PDF de 12 páginas (1080 x 1350): capa, como eu trabalho, app fitness (5 páginas: capa, Meta, Google, mês a mês sem datas, estratégia), ecommerce com o print recortado (sem ID da conta e sem as datas do filtro), infoproduto com o print da Eduzz enviado em 11/12 (6.305 vendas e R$ 2.527.750,29 de faturamento; o print mostra o filtro de 01/12/2020 a 31/12/2021), print liberado em 12/12/2026, clínicas da Nova Zelândia (nomes liberados, sem número, sem "maior grupo"), nichos e contato.
