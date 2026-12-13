@@ -73,6 +73,7 @@ Nomes da base do LinkedIn em português (11/12): "Marketing de performance" exis
 - Apagar: Comprometimento, Relatório, Habilidades analíticas, Ads, Marketing no Facebook, Análise de tráfego, Marketing de mídias sociais, Campanhas, Contingência, Analítica, Instagram, Facebook, Vendas e marketing, Otimização para mecanismos de busca (SEO).
 
 ### Projetos (já no perfil, lidos em 11/12/2026)
+**Removidos os dois pelo Guilherme em 13/12/2026.** Motivo: o do app fitness repetia Sobre, Experiência e o PDF do Destaque; o do agente de IA puxava o perfil de volta para "IA na frente". O perfil de referência (Rafael Zanetti) não tem Projetos. A recomendação de manter, abaixo, ficou superada.
 - "Escala de aquisição em Google e Meta Ads para app de fitness": manter. Números batem com o relatório da MFIT (custo por conversão mensal de R$ 7,68 para R$ 3,92).
 - "Agente de IA para atendimento e agendamento via WhatsApp": manter. É o lugar certo para a IA aparecer, nos detalhes.
 
