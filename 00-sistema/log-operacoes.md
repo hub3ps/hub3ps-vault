@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-13 · apex · Cadastro de teste 337 apagado em produção · `08-tarefas/notas/apex - Apagar o cadastro de teste 337.md`
 - 2026-12-12 · churrascodaelite · Campanha de orçamento: público trocado para os distritos de Lisboa e Setúbal sem Advantage+ (ajuste do Guilherme) e conjunto renomeado na convenção · `04-clientes/churrascodaelite/campanhas/leads-frio-orcamento-eventos.md`
 - 2026-12-12 · churrascodaelite · Campanha Leads | Frio | Orçamento eventos publicada (10 €/dia, Lisboa 80 km, EV-03 e EV-04; casamentos ficam para conjunto próprio) · `04-clientes/churrascodaelite/campanhas/leads-frio-orcamento-eventos.md`
 - 2026-12-12 · apex · Desconexão pelo celular e mensagens editadas ou apagadas na Coexistência (ADR 0028); sequência do go-live combinada · repo `whatsapp-langchain`, merge `4e7839d`
