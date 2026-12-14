@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-14 · agencia · Abordagem da RSA Pintura Automotiva enviada pelo Guilherme no WhatsApp com o link da prévia; follow-up em 16/12 · `05-comercial/prospeccao/registro.md`
 - 2026-12-14 · agencia · Prévia da RSA com visual refeito: fundo de tinta metálica animado, cartões 3D, comparação antes e depois, serviços em bento e animações de rolagem · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · agencia · Prévia do site da RSA Pintura Automotiva publicada em hub3ps-previas.vercel.app/rsa-pintura-automotiva/, com as pendências marcadas na página · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · agencia · Projeto de prévias de site para prospecção montado: Astro em `agencia_marketing/prospeccao-sites/`, Vercel `hub3ps-previas` com noindex, esperando briefings · `05-comercial/prospeccao/sites-locais.md`
