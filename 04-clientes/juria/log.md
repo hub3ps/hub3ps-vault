@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-14 · Tela da OAB lida pessoa por pessoa desde 26/11
+- **Pedido (Guilherme, 14/12):** separar, desde 26/11, quem chegou na tela da OAB entre OAB encontrada, OAB com erro, pulou e abandonou, lendo lead por lead no painel, só leitura.
+- **O que fiz:** abri o diagnóstico de cada visita no Funil de cadastro do painel (senha digitada pelo Guilherme), sem nenhuma ação além de abrir e fechar a linha. Juntei as 51 visitas em 46 pessoas pelo e-mail. Cruzei quem pediu importação com a exportação de contatos por hash do e-mail. Resumo em `~/Documents/juria-exportacoes/2026-12-14/tela-oab-desde-2611.txt`, sem dado pessoal.
+- **O que achei:** 12 pediram importação, 17 pularam (todos sem buscar a OAB) e 17 abandonaram (16 sem buscar). Das 13 pessoas que buscaram a OAB, 12 foram encontradas; o painel não tem evento de OAB não encontrada e não houve caso visível. Dos 12 pedidos de importação, só 2 escritórios têm processos (32 e 28); 8 estão com 0, incluindo o que assinou o Solo em 10/12; 2 não aparecem na exportação de contatos. A busca da OAB funciona; o que falha é a importação chegar, ou as OABs não têm processos. Entrou na pauta interna de 22/12.
+
 ### 2026-12-14 · Proposta da OAB encontrada arquivada
 - **Pedido (Guilherme, 14/12):** tirar do hub a proposta "Cadastro aceita só OAB encontrada", discutida na última reunião e descartada por questões técnicas, e deixá-la arquivada.
 - **O que fiz:** o texto dela e o da proposta de ativar a Jú ficaram em [[04-clientes/juria/funil/propostas-arquivadas]], como estavam no `mudancas.json`. Saiu do hub, as prioridades foram renumeradas (9 propostas) e a nota do hub que mandava ler essa proposta foi ajustada. A área Comercial das propostas mostrava "Sem dado" fixo no modelo; passou a mostrar as 2 assinaturas vindas do teste. Pauta de 22/12 atualizada.
