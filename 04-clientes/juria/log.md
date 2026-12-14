@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-14 · Proposta da OAB encontrada arquivada
+- **Pedido (Guilherme, 14/12):** tirar do hub a proposta "Cadastro aceita só OAB encontrada", discutida na última reunião e descartada por questões técnicas, e deixá-la arquivada.
+- **O que fiz:** o texto dela e o da proposta de ativar a Jú ficaram em [[04-clientes/juria/funil/propostas-arquivadas]], como estavam no `mudancas.json`. Saiu do hub, as prioridades foram renumeradas (9 propostas) e a nota do hub que mandava ler essa proposta foi ajustada. A área Comercial das propostas mostrava "Sem dado" fixo no modelo; passou a mostrar as 2 assinaturas vindas do teste. Pauta de 22/12 atualizada.
+- **Publicado (OK do Guilherme, 14/12):** commits `0eeb92a` e `a23d02d` na `main`, conferidos no ar, sem erro no console.
+
 ### 2026-12-14 · Onboarding novo registrado como teste, com as telas aplicadas
 - **Pedido (Guilherme, 14/12):** atualizar no hub a proposta de telas do onboarding com o que o Saulo aplicou, a data e o teste. Prints das telas aplicadas (passos 1, 2, 3, 4 e 6 e o Meu Dia) mandados no chat; data de publicação: 26/11.
 - **O que fiz:** o m19 passou a "em teste" desde 26/11, com leitura na reunião de 22/12, com o que entrou, o que ficou diferente e o parcial até 13/12. A proposta "Onboarding mais curto, com importação acompanhada" (p03) saiu das propostas, porque virou o m19. A proposta de ativar a Jú no WhatsApp (p11) saiu: o Guilherme informou que ela foi descartada na reunião com a Mobiletec. A proposta de ajuda pelo WhatsApp (p02) foi atualizada, porque citava a da Jú e dizia que o cadastro não pede telefone. A página `/propostas/onboarding` ganhou o fluxo no ar e um quadro por tela (entrou, entrou com mudança, entrou diferente). Data do onboarding novo de 25/11 para 26/11 no `gerar-funil.py`, o que muda a comparação: importação de 14% (4 de 28, site novo, 12 a 25/11) para 4% (2 de 45, 26/11 a 13/12). Prioridades das propostas renumeradas de 1 a 11.
