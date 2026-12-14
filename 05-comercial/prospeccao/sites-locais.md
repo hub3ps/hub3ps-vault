@@ -5,7 +5,7 @@ autor: claude
 ---
 # Sites para negócio local
 
-> **Estado atual:** em 14/12/2026 o projeto de prévias foi montado (Vercel `hub3ps-previas`), esperando os briefings do Guilherme para fazer os sites. Em 04/12/2026 o Instagram de todos os leads foi conferido e 3 saíram da lista (Amanda Patrício, Clínica Biavatti e Art Physio). Ficam 17. Dos 3 primeiros, seguem Israela e Gabriela, e falta o Guilherme escolher a terceira. Ninguém foi abordado.
+> **Estado atual:** em 14/12/2026 o projeto de prévias foi montado (Vercel `hub3ps-previas`), primeira prévia no ar: RSA Pintura Automotiva. Em 04/12/2026 o Instagram de todos os leads foi conferido e 3 saíram da lista (Amanda Patrício, Clínica Biavatti e Art Physio). Ficam 17. Dos 3 primeiros, seguem Israela e Gabriela, e falta o Guilherme escolher a terceira. Ninguém foi abordado.
 
 Frente de caixa rápido escolhida pelo Guilherme em 03/12/2026. Vender site pronto, feito com IA, para negócio local sem site ou com site ruim. O site é a porta de entrada: o cliente que fecha vira candidato ao agente de WhatsApp montado sobre a base da [[04-clientes/apex/cliente|Apex]] (agenda, qualifica, vende pacote e reduz falta).
 
@@ -18,7 +18,7 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 
 | Empresa | Slug | Link da prévia | Estado | Pendências |
 |---|---|---|---|---|
-| (nenhuma ainda) | | | | |
+| RSA Pintura Automotiva (Cidade Nova, Itajaí), @rsa.pinturaautomotiva | `rsa-pintura-automotiva` | [prévia](https://hub3ps-previas.vercel.app/rsa-pintura-automotiva/) | publicada em 14/12/2026, conferida em desktop e celular, ainda não mostrada | logo original; fotos em alta (as do site são do Instagram, 640 px); se o "a partir de R$ 450" segue; se os 16 anos são da empresa ou do pintor; marcas de tinta; serviços ativos; pagamento, prazo, garantia e seguradora; avaliações reais. Sem ficha no Google: o mapa mostra a rua, sem pino. Preço da oferta (R$ 1.700 + R$ 50/mês) não aprovado |
 
 ## Critérios do perfil
 1. **Região:** Itajaí primeiro. Depois Balneário Camboriú, Navegantes e Camboriú.
