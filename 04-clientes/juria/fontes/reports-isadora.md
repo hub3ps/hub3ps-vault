@@ -2,8 +2,8 @@
 tipo: fonte
 cliente: juria
 origem: reports diários da Isadora (Mobiletec) no grupo do WhatsApp, colados pelo Guilherme no chat
-periodo: 2026-11-19 a 2026-11-30
-importado: 2026-11-30
+periodo: 2026-11-19 a 2026-12-13
+importado: 2026-11-30 e 2026-12-14
 ---
 # Reports da Isadora no grupo
 
@@ -12,12 +12,319 @@ Fonte original, não se edita: cada report está abaixo como ela mandou, o mais 
 ## Resumo por report
 | Report | Cadastros novos | Origem | Importaram | Testes encerrados | Incompletos novos | WhatsApp |
 |---|---|---|---|---|---|---|
+| Semana 07 a 13/12 | 11 completos (6 Meta, 2 site, 1 IG, 1 ChatGPT, 1 sem origem) | · | 0 | 16 | 21 (12 Meta) | 1 assinatura Solo confirmada e 1 Solo aguardando boleto, as duas pelo WhatsApp e apresentação. 19 primeiras mensagens, 6 respostas, 1 pedido de cancelamento. Desde o início, 24 leads no teste |
+| 10/12 | 2 (Meta 1, site 1), sem OAB | · | 0 | 1 | 4 (Meta) | 21 leads no teste, 20 contatados, 6 respostas; mais 2 sem perfil de advogado |
+| 09/12 | 3 (Meta 1, IG 1, ChatGPT 1) + 1 de 01/12 concluído no último dia | · | 0 | 2 | 5 (Meta) | 19 leads no teste, 18 contatados, 4 respostas. Apresentação para a lead com 32 processos, que disse que fecharia o Solo |
+| 07 e 08/12 | 1 (Meta) | · | 0 | 7 | 2 | 14 no teste, 13 contatados, 4 respostas, 2 reuniões (uma feita, uma agendada) |
+| Semana 30/11 a 06/12 | 12 concluídos (Meta 9, site 2, IG 1) | · | 2 (60 processos) | 14 | 12 | 1 assinatura (advogados do Ceará, apresentação na segunda, assinaram na quinta). 14 leads contatados, 4 sem perfil de advogado. 2 apresentações |
+| 03/12 | 0 novos; 1 lead de setembro voltou pelo anúncio e concluiu | · | 0 | 3 | 2 (Meta) | Dos 4 contatados na terça, nenhum importou em 48h |
+| 02/12 | 0 novos; 1 lead parado na OAB concluiu depois do e-mail de fim de teste | · | 0 | 1 | 3 (Meta) | Os 4 primeiros contatados não têm perfil de advogado |
+| 01/12 | 4 (Meta 13/10), todos com WhatsApp | · | 0 | 2 | 3 (Meta) | Começa o teste das mensagens no WhatsApp |
 | 27 a 30/11 | 3, todos com WhatsApp | Meta 13/10 2, ChatGPT 1 | Não citado | 8 | 8 (7 Meta, 1 ChatGPT) | 4 cadastros com WhatsApp desde a mudança. Apresentação para advogados do Ceará, vindos do ChatGPT, com interesse no Plus |
 | 27/11 | 1 | ChatGPT | 0 | 2 | 2 | 1º cadastro com WhatsApp depois da mudança no cadastro (26/11, por volta das 10h) |
 | 26/11 | 3 | Meta 13/10 2, site 1 | 1 (21 processos, site) | 3 | 1 (Meta 13/10) | Lead achou o Solo caro mesmo com o desconto da Black Friday |
 | 25/11 | 2 | Site 1, Meta 13/10 1 | 1 (25 processos, site) | 1 | 0 com e-mail | · |
 | 24/11 | 1 | Meta 13/10 | 0 | 1 | 1 (Meta 13/10) | · |
 | 19 a 23/11 | 11 | Meta 13/10 6, Meta 28/10 3, site 2 | 1 (32 processos, site) | 6 | 7 (6 Meta, 1 sem origem) | 2 contatos |
+
+## Semana 07 a 13/12
+
+📊 *Acompanhamento de leads JurIA | Resumo da semana 07 a 13/12*
+(entre parênteses, a semana anterior: 30/11 a 06/12)
+
+🎉 *1 assinatura confirmada* (1)
+Plano Solo, quinta: o advogado da apresentação de segunda, que tinha perguntado sobre espaço extra.
+
+💳 *1 assinatura aguardando pagamento*
+Plano Solo, sexta: a advogada com 32 processos importados, realizei a apresentação em 08/12. Ela escolheu pagar por boleto, que vence hoje, e o pagamento ainda não foi confirmado. Vou mandar uma mensagem lembrando do vencimento.
+
+As duas vieram do contato pelo WhatsApp.
+
+🆕 *11 cadastros completos* (14)
+
+6 pelo Meta, 2 direto pelo site, 1 pelo Instagram, 1 pelo ChatGPT e 1 sem origem identificada.
+4 informaram a OAB (6).
+
+📲 *WhatsApp*
+
+19 leads receberam a primeira mensagem (5) e 6 responderam (1).
+2 das respostas viraram apresentação e assinatura.
+1 lead pediu o cancelamento da conta.
+Desde o início do teste já são 24 leads. Por enquanto, a abordagem B tem um pouco mais de respostas que a A, mas ainda é cedo para concluir.
+
+🤝 *Apresentações: 2* (2). 
+
+📂 *Importações: nenhuma* (2, com 28 e 32 processos).
+
+⏳ *16 testes encerrados* (14). Só 1 tinha processos importados, 28, e terminou sem assinatura.
+
+📧 *Equipe JurIA: 96 enviados, 35 abertos (36%), 10 cliques*
+Semana anterior: 104 enviados, 34 abertos (33%), 4 cliques.
+
+📩 *Isadora: 171 enviados, 24 abertos (14%), 1 clique*
+Semana anterior: 143 enviados, 30 abertos (21%), 6 cliques.
+
+⭐ *Destaques*
+
+As duas assinaturas (confirmada e pendente) seguiram o mesmo caminho: WhatsApp, apresentação e assinatura.
+Os cadastros completos caíram de 14 para 11, e os incompletos quase dobraram.
+A lead quebeleza veio do ChatGPT já acessou em 4 dias diferentes. O teste dela termina na quarta.
+
+📝 *21 cadastros incompletos* (11), 12 deles pelo Meta.
+
+## 10/12
+
+📊 *Acompanhamento de leads JurIA | 10/12*
+
+🆕 *2 novos cadastros*, os dois com WhatsApp e com os primeiros passos concluídos: 1 pelo Meta (campanha 13/10) e 1 direto pelo site. Nenhum dos dois informou a OAB.
+
+📲 *WhatsApp: 21 leads no teste*
+
+Hoje vai a primeira mensagem para os 2 novos cadastros. Com eles, 20 leads foram contatados.
+Já são 6 respostas.
+Mais 2 cadastros não têm perfil de advogado: um respondeu que é cliente, e não advogado, e o outro não parece ser advogado pelo perfil e pelas respostas.
+A lead que veio pelo ChatGPT respondeu, mas ainda não marcou apresentação nem tirou dúvidas. Vou falar com ela de novo hoje.
+
+🤝 *Reuniões*
+
+O lead da apresentação de segunda ainda não respondeu sobre o espaço extra. Ele voltou à plataforma ontem, pelo 5º dia.
+
+👀 *Atividade dos usuários*
+
+Um cadastro de segunda, com OAB, voltou à plataforma ontem e hoje, pelo computador, depois de receber o WhatsApp.
+Outro cadastro do fim de semana voltou à plataforma pelo 3º dia.
+
+⏳ *1 teste encerrado*, de um cadastro que não chegou a concluir a configuração. Hoje é o último dia de uma lead com 28 processos importados.
+
+📧 *Equipe JurIA: 14 enviados, 4 abertos, 1 clique*
+
+
+📩 *Isadora: 29 enviados, 5 abertos*
+
+Nenhuma resposta por e-mail.
+
+⭐ *Destaques*
+
+Até agora, 6 dos cadastros do teste não eram advogados. O contato pelo WhatsApp está ajudando a filtrar esses casos logo nos primeiros dias.
+
+📝 *4 cadastros incompletos novos*, todos pelo Meta (campanha 13/10): 3 criaram a conta, mas pararam na OAB, e 1 não criou o escritório. Também apareceu uma conta com e-mail temporário, que parece teste ou spam.
+
+## 09/12
+
+📊 *Acompanhamento de leads JurIA | 09/12*
+
+🆕 *3 novos cadastros*, todos com WhatsApp e com os primeiros passos concluídos: 1 pelo Meta (campanha 13/10), 1 pelo Instagram e 1 pelo ChatGPT. Além deles, um cadastro de 01/12 que tinha parado na OAB concluiu ontem à noite, no último dia do teste, depois de abrir o e-mail "Hoje é o último dia".
+
+📲 *WhatsApp*: hoje vai a primeira mensagem para esses 4. Com eles, o teste chega a 19 leads, e 18 foram contatados. Seguimos com 4 respostas.
+
+🤝 *Reuniões*
+
+O lead da apresentação de segunda voltou à plataforma ontem, pelo 4º dia, e visitou a página de planos. Respondi a dúvida dele sobre espaço extra e aguardo o retorno.
+Foi feita apresentação ontem para lead com 32 processos, disse qe fecharia o plano Solo, também voltou ontem à plataforma.
+
+📂 Nenhuma importação nova.
+
+👀 *Atividade dos usuários*
+
+Uma lead que importou 28 processos clicou no e-mail "Seu teste termina em 2 dias", mas não voltou à plataforma.
+Um lead antigo, de setembro, com 15 processos importados, voltou ontem à plataforma.
+
+⏳ *2 testes encerrados* ontem, sem assinatura. Um deles é o do cadastro que foi concluído no último dia.
+
+📧 *Equipe JurIA: 4 enviados, 1 aberto*
+
+
+📩 *Isadora: 22 enviados, 4 abertos*
+
+Nenhuma resposta por e-mail.
+
+⭐ *Destaques*
+
+O ChatGPT voltou a trazer cadastro: um escritório de 2 a 5 pessoas, cadastrado pelo computador e com OAB.
+3 dos 4 cadastros concluídos informaram a OAB, que até aqui é o melhor sinal de que é advogado.
+
+📝 *5 cadastros incompletos novos*, todos pelo Meta (campanha 13/10). 2 criaram a conta sem informar o WhatsApp: um parou na OAB e o outro chegou à etapa do WhatsApp, mas não preencheu. Os outros 3 não criaram o escritório.
+
+## 07 e 08/12
+
+📊 *Acompanhamento de leads JurIA | 07 e 08/12*
+
+🆕 *1 novo cadastro*, pelo Meta (campanha 13/10), com WhatsApp e com os primeiros passos concluídos.
+
+📲 *WhatsApp: 14 leads no teste*
+
+13 foram contatados. O número de um deles não existe no WhatsApp.
+4 responderam. Dois dos cadastros de sexta a domingo viraram reunião: uma já aconteceu e outra está agendada.
+Outro lead respondeu que está começando esta semana num escritório novo e quer entender a rotina de lá antes. Volto a falar com ele na semana que vem.
+Hoje vão a primeira mensagem para o novo cadastro e os lembretes de quem ainda não respondeu.
+
+🤝 *Reuniões*
+
+Ontem fiz a apresentação para um lead que se cadastrou direto pelo site. Ele perguntou sobre a possibilidade de contratar espaço extra, e respondo hoje.
+Agendada a reunião com um lead do Meta que importou 32 processos.
+
+📂 Nenhuma importação nova.
+
+👀 *Atividade dos usuários*
+
+O lead da reunião de ontem voltou à plataforma pelo 3º dia.
+Um cadastro de domingo voltou hoje à plataforma.
+
+⏳ *7 testes encerrados*, sem assinatura. Hoje é o último dia de mais 2.
+
+📧 *Equipe JurIA: 28 enviados, 5 abertos, 1 clique*
+
+
+📩 *Isadora: 28 enviados, 2 abertos*
+
+Nenhuma resposta por e-mail.
+
+⭐ *Destaques*
+
+Em dois dias, o WhatsApp gerou 2 reuniões com advogados cuja OAB confere com o nome do cadastro.
+Os leads que informaram a OAB são os que mais respondem. Entre os que não informaram, a maioria não é advogado ou não responde.
+
+📝 *2 cadastros incompletos novos*
+
+## Semana 30/11 a 06/12
+
+📊 *Resumo semanal JurIA | 30/11 a 06/12*
+(entre parênteses, a semana anterior: 23 a 29/11)
+
+🎉 *1 assinatura* (0)
+
+
+🆕 *Cadastros concluídos: 12* (7), todos com WhatsApp
+
+Meta, campanha 13/10: 9 (3)
+Direto pelo site: 2 (2)
+Instagram: 1 (0)
+ChatGPT: 0 (2)
+Contas criadas no total: 18 (14). As outras 6 pararam na OAB, antes da etapa do WhatsApp.
+
+📂 *Importaram processos: 2* (2), com 60 processos no total (46)
+
+👀 *Voltaram à plataforma: 8* (5)
+
+2 concluíram o cadastro depois de clicar em "Seu teste termina em 2 dias".
+1 lead de setembro voltou pelo anúncio.
+
+⏳ *Testes encerrados: 14* (15). A assinatura da semana veio de um teste que tinha terminado na semana anterior.
+
+📲 *WhatsApp: 14 leads contatados*
+
+Na terça começou o teste das novas mensagens para quem conclui o cadastro.
+Os primeiros 4 não têm perfil de advogado: um se cadastrou para acompanhar o próprio processo e outro informou a OAB de outra pessoa.
+Os outros 10 receberam a primeira mensagem entre quarta e hoje, e ainda não tivemos respostas.
+
+🤝 *Apresentações: 2* (nenhuma)
+
+Segunda: os advogados do Ceará, que assinaram na quinta.
+Sexta: um advogado que ainda não testou o sistema. Ele quis conhecer a JurIA para testar durante o recesso forense. VOu retomar o contato durante o recesso. 
+
+📝 *Cadastros incompletos: 12* (10)
+A tela de cadastro foi aberta 59 vezes (61).
+
+📧 *E-mails da equipe: 104 enviados* (89)
+34 abertos, 33% (26, 29%) | 4 cliques (5)
+
+📩 *E-mails da Isadora: 143 enviados* (131)
+27 abertos, 19% (26, 20%) | 6 cliques (4)
+
+⭐ *E-mails com mais abertura*
+
+Seu teste termina em 2 dias: 8 de 20, com 3 cliques. Ele trouxe de volta 2 leads que tinham parado no cadastro.
+Que bom ter você na JurIA: 8 de 18
+Posso te perguntar uma coisa?: 7 de 16, 2 cliques
+Como está o seu teste: 7 de 17
+
+🔻 *E-mails com menos abertura*
+
+As 3 perguntas que mais recebo: 1 de 16
+Posso parar de te escrever?: 1 de 11
+O que muda na rotina do escritório: 1 de 9
+Talvez você não tenha visto isso no teste: 2 de 15
+
+💡 *Leitura*
+A primeira assinatura veio da combinação de teste, e-mails de fim de teste e apresentação, o que mostra o peso do contato direto. A semana também teve quase o dobro de cadastros concluídos, todos já com WhatsApp. O ponto de atenção continua sendo a OAB: 6 contas pararam nessa etapa e não chegaram ao WhatsApp. A abertura dos e-mails se manteve estável, e os lembretes de fim de teste foram os que mais trouxeram gente de volta.
+
+## 03/12
+
+📊 *Acompanhamento de leads JurIA | 03/12*
+
+🆕 Nenhum cadastro novo concluído. Um lead que tinha criado conta em setembro voltou ontem à noite pelo anúncio do Meta e concluiu os primeiros passos, já com WhatsApp.
+
+📲 *WhatsApp*: hoje vai a primeira mensagem para esse lead e o lembrete para o lead que concluiu o cadastro ontem. Dos 4 leads que receberam mensagem na terça, nenhum importou processos em 48h.
+
+🤝 *Apresentações*: hoje aguardo o retorno dos advogados que receberam a apresentação na segunda. A apresentação remarcada continua marcada para sexta.
+
+📂 Nenhuma importação nova.
+
+⏳ *3 testes encerrados*, sem assinatura, entre eles um com 21 processos importados. Hoje é o último dia de mais 2. Um deles é o cadastro que veio do ChatGPT e já acessou a plataforma em 5 dias.
+
+⭐ *Destaques*
+
+Um lead antigo, de setembro, voltou pelo anúncio e concluiu o cadastro com WhatsApp.
+
+📝 *2 cadastros incompletos novos*, os dois pelo Meta (campanha 13/10): 1 criou a conta, mas parou na OAB sem informar o WhatsApp, e 1 não criou o escritório.
+
+## 02/12
+
+📊 *Acompanhamento de leads JurIA | 02/12*
+
+🆕 Nenhum cadastro novo concluído desde ontem. Um lead que tinha parado na OAB em 27/11 voltou hoje, depois de clicar no e-mail "Seu teste termina em 2 dias", e concluiu o cadastro com WhatsApp.
+
+📲 *WhatsApp*: ontem 4 leads receberam a primeira mensagem do teste, e nenhum deles tem perfil de advogado. Uma pessoa cadastrou a OAB de outro advogado, e outra me respondeu que queria acompanhar o processo em que é parte. Hoje vai a primeira mensagem para o lead que concluiu o cadastro hoje.
+
+🤝 *Apresentações*
+
+O advogado que tinha apresentação marcada para hoje remarcou para sexta-feira.
+Os advogados que receberam a apresentação na segunda vão me dar um retorno amanhã.
+
+📂 Nenhuma importação nova.
+
+👀 *Atividade dos usuários*
+
+Um dos leads que receberam WhatsApp ontem voltou à plataforma e clicou no e-mail "Já importou seus processos?", mas ainda não importou.
+
+⏳ *1 teste encerrado*, sem assinatura: um lead com 25 processos importados. Hoje é o último dia de mais 3, entre eles um com 21 processos importados.
+
+📧 *Equipe JurIA: 13 enviados, 4 abertos, 1 clique*
+
+📩 *Isadora: 21 enviados, 4 abertos*
+
+⭐ *Destaques*
+
+O e-mail "Seu teste termina em 2 dias" trouxe de volta um lead que tinha parado na OAB, e ele concluiu o cadastro.
+O contato pelo WhatsApp já mostrou que os 4 cadastros de ontem não têm perfil de advogado.
+
+📝 *3 cadastros incompletos novos*, todos pelo Meta (campanha 13/10): 1 criou a conta, mas parou na OAB sem informar o WhatsApp, e 2 não criaram o escritório.
+
+## 01/12
+
+📊 *Acompanhamento de leads JurIA | 01/12*
+
+🆕 *4 novos cadastros*, todos pelo Meta (campanha 13/10), com WhatsApp e com os primeiros passos concluídos.
+
+📲 *WhatsApp*: hoje começa o teste das novas mensagens no WhatsApp para quem conclui o cadastro. Os 4 novos cadastros recebem a primeira mensagem hoje. 
+📂 Nenhuma importação nova.
+
+👀 *Atividade dos usuários*
+
+Um dos novos cadastros abriu o e-mail de boas-vindas e voltou hoje à plataforma.
+Do e-mail de cadastro pela metade enviado ontem, 2 de 11 abriram, mas ninguém concluiu o cadastro ainda.
+
+
+⏳ *2 testes encerrados*, sem assinatura. Hoje é o último dia de um lead com 25 processos importados.
+
+📧 *Equipe JurIA: 28 enviados, 5 abertos*
+Mais 5 aberturas atrasadas de e-mails anteriores, com 1 clique.
+
+📩 *Isadora: 17 enviados, 2 abertos*
+Mais 3 aberturas atrasadas, com 1 clique.
+Nenhuma resposta por e-mail.
+
+📝 *3 cadastros incompletos novos*, todos pelo Meta (campanha 13/10). 2 criaram a conta, mas pararam na OAB sem informar o WhatsApp, e 1 não criou o escritório.
 
 ## 27 a 30/11
 
