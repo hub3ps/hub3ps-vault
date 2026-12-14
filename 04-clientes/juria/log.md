@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-14 · Onboarding novo registrado como teste, com as telas aplicadas
+- **Pedido (Guilherme, 14/12):** atualizar no hub a proposta de telas do onboarding com o que o Saulo aplicou, a data e o teste. Prints das telas aplicadas (passos 1, 2, 3, 4 e 6 e o Meu Dia) mandados no chat; data de publicação: 26/11.
+- **O que fiz:** o m19 passou a "em teste" desde 26/11, com leitura na reunião de 22/12, com o que entrou, o que ficou diferente e o parcial até 13/12. A proposta "Onboarding mais curto, com importação acompanhada" (p03) saiu das propostas, porque virou o m19. A proposta da Jú (p11) segue, com a atualização de que a tela do WhatsApp entrou para o suporte, sem ativar a Jú. A página `/propostas/onboarding` ganhou o fluxo no ar e um quadro por tela (entrou, entrou com mudança, entrou diferente). Data do onboarding novo de 25/11 para 26/11 no `gerar-funil.py`, o que muda a comparação: importação de 14% (4 de 28, site novo, 12 a 25/11) para 4% (2 de 45, 26/11 a 13/12). Prioridades das propostas renumeradas de 1 a 11.
+- **O que achei:** o passo 5 (tela de importação) não veio nos prints; o painel registra o passo. Os prints não foram para a página porque mostram o nome e a OAB de uma advogada real que a busca encontrou na conta de teste.
+- **Publicado:** ainda não.
+
 ### 2026-12-14 · Proposta do evento de importação revista
 - **Pedido (Guilherme, 14/12):** revisar a proposta "Evento de importação na Meta, no GA4 e no Google Ads", que parecia inconsistente.
 - **O que achei:** no GTM publicado (versão 18), a importação já vai à Meta (`ImportStarted`, conversão "Importou processos") e ao GA4 (`onboarding_import_started`) desde 26/11. O Google Ads só tem a conversão do cadastro (`form_submit_trial`). O evento mede o pedido de importação, não a importação concluída: de 30/11 a 10/12, 6 pedidos atribuídos aos anúncios e 2 escritórios da Meta com processos.
