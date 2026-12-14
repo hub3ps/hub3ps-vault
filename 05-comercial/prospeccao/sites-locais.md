@@ -1,13 +1,24 @@
 ---
 tipo: comercial
-atualizado: 2026-12-04
+atualizado: 2026-12-14
 autor: claude
 ---
 # Sites para negócio local
 
-> **Estado atual:** em 04/12/2026 o Instagram de todos os leads foi conferido e 3 saíram da lista (Amanda Patrício, Clínica Biavatti e Art Physio). Ficam 17. Dos 3 primeiros, seguem Israela e Gabriela, e falta o Guilherme escolher a terceira. Ninguém foi abordado.
+> **Estado atual:** em 14/12/2026 o projeto de prévias foi montado (Vercel `hub3ps-previas`), esperando os briefings do Guilherme para fazer os sites. Em 04/12/2026 o Instagram de todos os leads foi conferido e 3 saíram da lista (Amanda Patrício, Clínica Biavatti e Art Physio). Ficam 17. Dos 3 primeiros, seguem Israela e Gabriela, e falta o Guilherme escolher a terceira. Ninguém foi abordado.
 
 Frente de caixa rápido escolhida pelo Guilherme em 03/12/2026. Vender site pronto, feito com IA, para negócio local sem site ou com site ruim. O site é a porta de entrada: o cliente que fecha vira candidato ao agente de WhatsApp montado sobre a base da [[04-clientes/apex/cliente|Apex]] (agenda, qualifica, vende pacote e reduz falta).
+
+## Prévias dos sites · desde 14/12/2026
+Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empresa e o Claude monta o site de demonstração.
+
+- **Onde fica:** projeto Vercel `hub3ps-previas` (time hub3psmarketing), `https://hub3ps-previas.vercel.app/<slug>/`. A raiz não lista empresa nenhuma.
+- **Código:** `agencia_marketing/prospeccao-sites/`, README com como adicionar empresa e publicar (`npm run publicar`).
+- **Regras:** fora do índice (meta, cabeçalho e robots), sem Pixel, sem formulário, contato só por WhatsApp, telefone e mapa. Nada inventado: o que falta aparece como etiqueta amarela "PENDENTE" no site.
+
+| Empresa | Slug | Link da prévia | Estado | Pendências |
+|---|---|---|---|---|
+| (nenhuma ainda) | | | | |
 
 ## Critérios do perfil
 1. **Região:** Itajaí primeiro. Depois Balneário Camboriú, Navegantes e Camboriú.

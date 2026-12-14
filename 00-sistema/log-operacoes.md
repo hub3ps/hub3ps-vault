@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-14 · agencia · Projeto de prévias de site para prospecção montado: Astro em `agencia_marketing/prospeccao-sites/`, Vercel `hub3ps-previas` com noindex, esperando briefings · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · churrascodaelite · WhatsApp diário: grupo de 11 a 13/12 registrado (16 leads na campanha de teste segundo o Guilherme, pausa até a call; call marcada pelo Lucas para 14/12 depois das 13h de Portugal); 2 tarefas atualizadas, ficha da campanha e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-14-whatsapp-grupo.md`
 - 2026-12-13 · apex · Cadastro de teste 337 apagado em produção · `08-tarefas/notas/apex - Apagar o cadastro de teste 337.md`
 - 2026-12-12 · churrascodaelite · Campanha de orçamento: público trocado para os distritos de Lisboa e Setúbal sem Advantage+ (ajuste do Guilherme) e conjunto renomeado na convenção · `04-clientes/churrascodaelite/campanhas/leads-frio-orcamento-eventos.md`
