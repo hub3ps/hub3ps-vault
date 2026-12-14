@@ -12,6 +12,14 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-14 · Grupo de 11 a 13/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 11/12, 09h21, a 13/12, 18h24, com um áudio do Lucas transcrito
+- **Resultado em:** `fontes/2026-12-14-whatsapp-grupo.md`
+- **Call:** em 11/12 o Guilherme pediu para conversar (09h21). O Lucas, em áudio (09h22): topa, mas só por chamada, porque estava na rua. O Guilherme achou que pelo celular o Lucas não veria a tela e disse que ia subir a página de captura de clientes e dar o start nas campanhas, com uma call rápida depois, no mesmo dia ou no fim de semana, para revisar tudo (09h27). Cobrou em 12/12 (09h44) e 13/12 (10h04). O Lucas, em 13/12, 17h16: "amanhã mano", "Depois das 13h, horário daqui" (Portugal), "a gente faz". O Guilherme: "Beleza!!" (18h24). Ou seja, call em 14/12 depois das 13h de Portugal (10h de Brasília)
+- **Campanha de teste:** o Guilherme disse no grupo (13/12, 10h52) que a campanha de teste de clientes já captou 16 leads e que ia pausá-la até a call, para alinhar o resto da automação do funil. Número dito pelo Guilherme, não conferido pela API. A rotina não conferiu se a campanha `Leads | Frio | Orçamento eventos` foi pausada
+- **Decisões:** pausar a campanha de orçamento até a call (Guilherme, 13/12). Call em 14/12, depois das 13h de Portugal (Lucas, 13/12)
+- **Próximo passo:** call com o Lucas em 14/12 para revisar o funil de clientes e a automação. Conferir pela API os leads e se a campanha pausou. Seguem abertos: formulário instantâneo para empresas, pasta de fotos, público aberto para mulheres nas campanhas de evento
+
 ### 2026-12-11 · Grupo de 10/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 10/12, 09h25 a 15h13. Sem áudio e sem imagem
 - **Resultado em:** `fontes/2026-12-11-whatsapp-grupo.md`

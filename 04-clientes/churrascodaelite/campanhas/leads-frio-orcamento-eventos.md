@@ -45,6 +45,8 @@ Com o OK do Guilherme. Antes, a pedido dele, saíram do rascunho os dois anúnci
 5. OK do Guilherme para publicar
 
 ## Notas
+- **13/12, no grupo:** o Guilherme disse que a campanha "já captou 16 leads" e que ia pausá-la até a call com o Lucas, para alinhar o resto da automação do funil (10h52). Número dito pelo Guilherme, não conferido pela API. A rotina WhatsApp diário de 14/12 não conferiu se pausou; o `status` acima segue o de 12/12 até a conferência. Fonte: [[../fontes/2026-12-14-whatsapp-grupo|2026-12-14-whatsapp-grupo]]
+
 - A conversão personalizada por URL (Lead só de `eventos.`) não foi criada: a API da BM deu 403. A campanha otimiza no `Lead` do Pixel, que o curso também usa; como a atribuição é por anúncio, os pedidos contados são os de quem viu ou clicou nestes anúncios. Se quiser separar, criar no Gerenciador de Eventos
 
 - Os nomes dos anúncios (`EV-03 | Churrasco no seu evento`) não seguem a convenção `ID | Formato | Descritor`, que pediria `VID-03 | Vídeo | Costela no fogo`. Ficaram como estão: renomear anúncio no ar pela API pode travar (erro 1885499, ver a memória do Claude) e a UTM já usa `ev-03` e `ev-04`

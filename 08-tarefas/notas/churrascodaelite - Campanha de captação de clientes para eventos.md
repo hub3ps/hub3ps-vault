@@ -1,6 +1,6 @@
 ---
 title: "Campanha de captação de clientes para os eventos de churrasco"
-status: a-fazer
+status: fazendo
 cliente: churrascodaelite
 tags:
   - task
@@ -17,3 +17,5 @@ Da reunião de 03/12: depois de entender a estrutura comercial, rodar campanha p
 10/12: em 09/12 o Lucas pediu uma campanha para o público empresarial, para pegar mais 1 a 3 eventos no fim do ano (áudio, 09h18). Virou tarefa própria: [[churrascodaelite - Formulário instantâneo para empresas no fim de ano]]. Sobre o público, o Lucas acha que pode ser aberto: em 2025, "90% dos contatos veio por mulheres. Esposas" (10/12, 07h55). Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-10-whatsapp-grupo|2026-12-10-whatsapp-grupo]].
 
 11/12: em 10/12, 13h24, o Guilherme disse que está com a "estrutura inicial pronta" para dar o start na campanha e que só precisa aprovar com o Lucas. O Lucas: "Bora" (13h30). Falta a aprovação na ligação. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-11-whatsapp-grupo|2026-12-11-whatsapp-grupo]].
+
+14/12: a campanha de teste `Leads | Frio | Orçamento eventos` está no ar desde 12/12 ([[04-clientes/churrascodaelite/campanhas/leads-frio-orcamento-eventos|ficha]]). Em 11/12, 09h27, o Guilherme avisou no grupo que ia subir a página de captura e dar o start sem esperar a call. Em 13/12, 10h52, disse que a campanha já captou 16 leads e que ia pausá-la até a call, para alinhar o resto da automação do funil. Número dito pelo Guilherme, não conferido pela API; pausa não conferida. Call marcada pelo Lucas para 14/12, depois das 13h de Portugal. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-14-whatsapp-grupo|2026-12-14-whatsapp-grupo]].
