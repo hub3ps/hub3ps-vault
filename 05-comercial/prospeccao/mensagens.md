@@ -52,3 +52,9 @@ Currículo: [[04-clientes/hub3ps/perfil/versoes/curriculo|versão currículo]].
 > {nome}, imagino que a semana esteja corrida. Vou deixar de insistir por aqui, mas se a pauta de anúncios voltar, é só me chamar.
 
 Depois do segundo follow-up, o contato fica como "sem resposta" no [[registro]] e não recebe mais mensagem.
+
+## 5. Site para negócio local · primeira mensagem (WhatsApp)
+Criado em 14/12/2026 para a RSA Pintura Automotiva. O Guilherme envia do próprio WhatsApp. Sem preço na primeira mensagem. O link da prévia vai sem `?revisar`.
+> Oi, tudo bem? Aqui é o Guilherme, sou de Itajaí e trabalho com marketing digital. Estou procurando algumas empresas da região que fazem um trabalho bom, mas ainda não têm uma presença forte na internet, e a {empresa} chamou minha atenção pelo {gancho}.
+>
+> Vi que vocês ainda não têm site, então montei uma prévia de como poderia ficar, com os serviços, o antes e depois, o endereço e o botão de orçamento no WhatsApp: {link}. Dá uma olhada pelo celular e me diz o que achou. Se fizer sentido, te explico como colocar no ar.

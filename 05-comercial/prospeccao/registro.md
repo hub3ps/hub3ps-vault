@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-10
+atualizado: 2026-12-14
 autor: claude
 ---
 # Registro de prospecção
@@ -12,6 +12,7 @@ Dado pessoal fica no mínimo: nome e link público do perfil ou do projeto. Tele
 
 | Data | Canal | Quem ou projeto | Link | Frente | Status | Próximo passo |
 |---|---|---|---|---|---|---|
+| 14/12/2026 | WhatsApp | RSA Pintura Automotiva (Cidade Nova, Itajaí) | https://www.instagram.com/rsa.pinturaautomotiva/ | site local | rascunho | Guilherme envia do próprio WhatsApp com o link da prévia (texto em [[mensagens]], modelo 5); preço do site ainda não definido |
 | 09/12/2026 | Wellfound | MindCloud (Tampa, EUA), vaga remota por contrato para a América do Sul; recrutadora Jacqueline Monique | https://wellfound.com | tráfego | reunião | Candidatura aceita em 09/12. Entrevista de 15 min pelo Google Meet na sexta, 11/12, às 17h (remarcada por ela, era 10/12). Em 10/12 o Guilherme perguntou por e-mail se a conversa é em inglês e pediu a tradução do Meet: esperar a resposta |
 | 09/12/2026 | 99Freelas | Marcos V., negócio digital de escalações e assinatura para o Cartola FC 2027: marca, Instagram, WhatsApp Business, Meta Ads e estratégia de venda (18 propostas) | https://www.99freelas.com.br/project/estruturacao-de-negocio-digital-e-trafego-pago-para-cartola-804046 | tráfego | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-09.md` (R$ 1.800 em 10 dias úteis, gestão mensal opcional de R$ 2.000 na temporada; preço da assinatura a perguntar) |
 | 09/12/2026 | 99Freelas | Automação diária de dados comerciais: robô coleta CRM e WhatsApp, análise com IA, Drive, envio e dashboard publicado (37 propostas) | https://www.99freelas.com.br/project/automacao-diaria-de-dados-comerciais-com-ia-e-dashboard-804049 | IA | sugerido | Guilherme aprova; rascunho em `rascunhos/2026-12-09.md` (R$ 3.500 de implantação, suporte opcional de R$ 600 por mês) |
