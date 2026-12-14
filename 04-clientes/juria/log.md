@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-14 · Proposta do evento de importação revista
+- **Pedido (Guilherme, 14/12):** revisar a proposta "Evento de importação na Meta, no GA4 e no Google Ads", que parecia inconsistente.
+- **O que achei:** no GTM publicado (versão 18), a importação já vai à Meta (`ImportStarted`, conversão "Importou processos") e ao GA4 (`onboarding_import_started`) desde 26/11. O Google Ads só tem a conversão do cadastro (`form_submit_trial`). O evento mede o pedido de importação, não a importação concluída: de 30/11 a 10/12, 6 pedidos atribuídos aos anúncios e 2 escritórios da Meta com processos.
+- **O que fiz:** p04 fechada como concluída (funcionou, data de 26/11) e criada a p14, "Importação concluída enviada pela API de Conversões", no lugar dela entre as 5 da reunião. Fechei a tarefa da proposta e somei a p14 à pauta de 22/12. Sem commit ainda.
+- **Recomendação (a confirmar com o Guilherme):** a conversão nova serve para medir; a campanha segue otimizando pela conta criada até haver volume. A conversão "Importou processos" atual não se edita (regra de conversão personalizada não muda de evento): a nova entra ao lado.
+
 ### 2026-12-14 · Métricas atualizadas e leitura das otimizações
 - **Pedido (Guilherme, 14/12):** ver quando foram os últimos reports da Isadora e a última coleta do painel de marketing, atualizar todos os números e analisar as últimas otimizações.
 - **O que achei das datas:** reports da Isadora registrados até 30/11; painel exportado em 23/11; Meta no hub até 12/12 pela rotina automática.

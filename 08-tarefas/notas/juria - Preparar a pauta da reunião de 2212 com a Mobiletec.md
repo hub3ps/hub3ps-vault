@@ -11,4 +11,4 @@ id: 131c9a28-fb7f-4fdf-bf63-5b79aef0d4d5
 ---
 Reunião sugerida pela Isadora para terça, 22/12, com mais uma semana de dados dos testes em andamento. Combinado em 14/12: nada muda no WhatsApp (m17) nem no onboarding novo (m19) até lá. Antes da pauta, atualizar o painel de marketing, os reports da Isadora e a leitura do m18 (vídeos, 16/12).
 
-Levar: resultado parcial do WhatsApp; importações pedidas sem processo (resposta da Mobiletec); boleto da advogada dos 32 processos; verba durante o recesso forense (desde 20/12); como levar o contato a mais leads e filtrar quem não é advogado (proposta "cadastro aceita só OAB encontrada").
+Levar: resultado parcial do WhatsApp; importações pedidas sem processo (resposta da Mobiletec); boleto da advogada dos 32 processos; verba durante o recesso forense (desde 20/12); como levar o contato a mais leads e filtrar quem não é advogado (proposta "cadastro aceita só OAB encontrada"). Proposta p14: a Mobiletec enviar a importação concluída pela API de Conversões, com o número de processos.
