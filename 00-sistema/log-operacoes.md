@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-14 · agencia · Prévia da RSA com visual refeito: fundo de tinta metálica animado, cartões 3D, comparação antes e depois, serviços em bento e animações de rolagem · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · agencia · Prévia do site da RSA Pintura Automotiva publicada em hub3ps-previas.vercel.app/rsa-pintura-automotiva/, com as pendências marcadas na página · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · agencia · Projeto de prévias de site para prospecção montado: Astro em `agencia_marketing/prospeccao-sites/`, Vercel `hub3ps-previas` com noindex, esperando briefings · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-14 · churrascodaelite · WhatsApp diário: grupo de 11 a 13/12 registrado (16 leads na campanha de teste segundo o Guilherme, pausa até a call; call marcada pelo Lucas para 14/12 depois das 13h de Portugal); 2 tarefas atualizadas, ficha da campanha e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-14-whatsapp-grupo.md`

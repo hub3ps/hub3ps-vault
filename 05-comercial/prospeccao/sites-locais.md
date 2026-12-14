@@ -18,7 +18,7 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 
 | Empresa | Slug | Link da prévia | Estado | Pendências |
 |---|---|---|---|---|
-| RSA Pintura Automotiva (Cidade Nova, Itajaí), @rsa.pinturaautomotiva | `rsa-pintura-automotiva` | [prévia](https://hub3ps-previas.vercel.app/rsa-pintura-automotiva/) | publicada em 14/12/2026, conferida em desktop e celular, ainda não mostrada | logo original; fotos em alta (as do site são do Instagram, 640 px); se o "a partir de R$ 450" segue; se os 16 anos são da empresa ou do pintor; marcas de tinta; serviços ativos; pagamento, prazo, garantia e seguradora; avaliações reais. Sem ficha no Google: o mapa mostra a rua, sem pino. Preço da oferta (R$ 1.700 + R$ 50/mês) não aprovado |
+| RSA Pintura Automotiva (Cidade Nova, Itajaí), @rsa.pinturaautomotiva | `rsa-pintura-automotiva` | [prévia](https://hub3ps-previas.vercel.app/rsa-pintura-automotiva/) | publicada em 14/12/2026; visual refeito no mesmo dia a pedido do Guilherme (fundo animado de tinta, antes e depois, animações); conferida em desktop e celular, ainda não mostrada | logo original; fotos em alta (as do site são do Instagram, 640 px); se o "a partir de R$ 450" segue; se os 16 anos são da empresa ou do pintor; marcas de tinta; serviços ativos; pagamento, prazo, garantia e seguradora; avaliações reais. Sem ficha no Google: o mapa mostra a rua, sem pino. Preço da oferta (R$ 1.700 + R$ 50/mês) não aprovado |
 
 ## Critérios do perfil
 1. **Região:** Itajaí primeiro. Depois Balneário Camboriú, Navegantes e Camboriú.
