@@ -53,8 +53,20 @@ Currículo: [[04-clientes/hub3ps/perfil/versoes/curriculo|versão currículo]].
 
 Depois do segundo follow-up, o contato fica como "sem resposta" no [[registro]] e não recebe mais mensagem.
 
-## 5. Site para negócio local · primeira mensagem (WhatsApp)
-Criado em 14/12/2026 para a RSA Pintura Automotiva. O Guilherme envia do próprio WhatsApp. Sem preço na primeira mensagem. O link da prévia vai sem `?revisar`.
-> Oi, tudo bem? Aqui é o Guilherme, sou de Itajaí e trabalho com marketing digital. Estou procurando algumas empresas da região que fazem um trabalho bom, mas ainda não têm uma presença forte na internet, e a {empresa} chamou minha atenção pelo {gancho}.
->
-> Vi que vocês ainda não têm site, então montei uma prévia de como poderia ficar, com os serviços, o antes e depois, o endereço e o botão de orçamento no WhatsApp: {link}. Dá uma olhada pelo celular e me diz o que achou. Se fizer sentido, te explico como colocar no ar.
+## 5. Site para negócio local · abordagem no WhatsApp
+Criado em 14/12/2026 para a RSA Pintura Automotiva, ajustado pelo Guilherme no mesmo dia: dizer "marketing", não "marketing digital", e apresentar como um projeto de ajudar empresas da região. Ele envia do próprio WhatsApp, como conversa: as 3 primeiras seguidas, em partes curtas, sem esperar resposta. Sem preço no começo. Link da prévia sem `?revisar`.
+
+**Abertura (seguidas)**
+> Oi, tudo bem? Aqui é o Guilherme, sou de Itajaí e trabalho com marketing.
+
+> Estou com um projeto de ajudar algumas empresas aqui da região a melhorarem a presença delas na internet, e a {empresa} chamou minha atenção pelo {gancho}.
+
+> Vi que vocês ainda não têm site, então montei uma prévia de como poderia ficar: {link}
+> Dá uma olhada pelo celular e me diz o que achou 🙂
+
+**Quando responder: por que ter um site bom**
+> Hoje quem {situação do cliente} procura "{serviço} em {cidade}" no Google antes de chamar alguém. Sem site, quem acha vocês é só quem já segue no Instagram.
+> Com o site, a pessoa vê os serviços, o resultado, o endereço e já chama no WhatsApp com um toque. E dá para colocar o link na bio, que hoje não tem.
+
+**Follow-up, 2 dias sem resposta**
+> Conseguiu ver o site que montei pra {empresa}?
