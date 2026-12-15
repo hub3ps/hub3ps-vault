@@ -16,8 +16,8 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **Vercel:** projeto `bio-guimiguelmkt` (time hub3psmarketing), em `www.guimiguel.site`, `guimiguel.site` (redireciona) e `bio.hub3ps.com`
 - **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
 
-## Bio nova, em prévia local (15/12/2026)
-Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. **Ainda não publicada**, com `noindex`.
+## Bio nova, em prévia (15/12/2026)
+Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. **Ainda não publicada.**
 - **Fonte:** `bio/` dentro da pasta do site (`index.html`, `bio.css`, `bio.js`). Ver no Mac: servidor `site-guimiguel` do `.claude/launch.json`, em `http://localhost:4340/bio/?teste`
 - **Visual:** os dois botões são chaves de liga/desliga, como a que ativa uma campanha. Toque ou arraste liga, e a cor da chave toma a tela com o formulário dentro. A ideia foi aprovada pelo Guilherme em 15/12; a primeira paleta (cinza, azul e laranja) foi recusada
 - **Paleta: preto e branco**, escolhida pelo Guilherme em 15/12. Cada chave tem um tom: branco (cliente), cinza claro (agente) e cinza escuro (consultoria)
@@ -28,7 +28,10 @@ Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com 
 - **Formulário de consultoria:** perfil, no que quer ajuda, investimento (só para quem já anuncia), quando quer começar e contato. Termina no WhatsApp, sem agenda. Perguntas propostas pelo Claude, a validar
 - **Código:** um `form.js` só para o site e a bio. `data-open-form="consultoria"` abre o ramo novo; sem valor, abre o de cliente, como antes. `?consultoria` no link abre direto
 - **Planilha:** sem mudar o Apps Script, o lead de consultoria cai na aba Leads com a coluna Serviço "Consultoria · perfil · ajuda". No Funil, a coluna Botão traz `bio-cliente`, `bio-agente` ou `bio-consultoria`
-- **Falta decidir:** onde a bio entra. Em 15/12 a campanha de captação estava ativa e levava para a home do site atual. Para publicar, incluir a pasta no `build.py` e tirar o `noindex`
+- **Bio na home** (decisão do Guilherme em 15/12). `guimiguel.site` abre a bio; o site de captação vai para `/servicos/` e continua aparecendo na home só para quem vem de anúncio, pela `utm_medium=paid` do link. Nenhum anúncio precisa mudar. **Anúncio novo sem `utm_medium=paid` cai na bio**
+- **Como funciona:** `rewrites` do `vercel.json`, gerado no `build.py`. Só vale porque não existe `index.html` na raiz da `dist/`
+- **Prévia:** `python3 build.py --previa` sobe na Vercel sem mexer na produção (abre com o login da Vercel). Em 15/12 os dois caminhos foram conferidos na prévia. **Ainda não publicada em produção:** falta o ok do Guilherme
+- **SEO:** a home leva os dados de pessoa e serviço; as perguntas frequentes ficam em `/servicos/`, com canônica própria e no sitemap
 - TODO: formato, preço e público da consultoria
 
 ## Formulário e destino do lead
