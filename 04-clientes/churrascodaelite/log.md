@@ -12,6 +12,14 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-15 · Grupo de 14 e 15/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 14/12, 10h40, a 15/12, 07h58. Sem áudio e sem imagem
+- **Resultado em:** `fontes/2026-12-15-whatsapp-grupo.md`
+- **Call remarcada:** o Guilherme chamou em 14/12 às 10h40 e às 15h50. O Lucas respondeu às 16h23: já em casa, depois de passar o dia devolvendo o material alugado dos eventos, sem ninguém para ajudar. O Guilherme ofereceu deixar para o dia seguinte (16h25). O Lucas: "Amanhã é top", está o dia todo no escritório, "Umas 10h horário daqui já to on" (16h27). O Guilherme: "Combinado então" (16h27). Ou seja, 15/12, 10h de Portugal (7h de Brasília)
+- **Em 15/12:** o Guilherme chamou às 07h03 e às 07h58 ("Estou no aguardo aqui"). Até a coleta das 08h08 o Lucas não tinha respondido no grupo
+- **Decisões:** call passada de 14/12 para 15/12, por volta das 10h de Portugal (Guilherme e Lucas, 14/12)
+- **Próximo passo:** fazer a call em 15/12, quando o Lucas responder, para revisar o funil de clientes e a automação. Seguem abertos: conferir pela API os 16 leads e se a campanha de orçamento pausou, formulário instantâneo para empresas, pasta de fotos e público aberto para mulheres nas campanhas de evento
+
 ### 2026-12-14 · Grupo de 11 a 13/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 11/12, 09h21, a 13/12, 18h24, com um áudio do Lucas transcrito
 - **Resultado em:** `fontes/2026-12-14-whatsapp-grupo.md`
