@@ -19,11 +19,15 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 ## Bio nova, em prévia local (15/12/2026)
 Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. **Ainda não publicada**, com `noindex`.
 - **Fonte:** `bio/` dentro da pasta do site (`index.html`, `bio.css`, `bio.js`). Ver no Mac: servidor `site-guimiguel` do `.claude/launch.json`, em `http://localhost:4340/bio/?teste`
-- **Visual:** os dois botões são chaves de liga/desliga, como a que ativa uma campanha. Toque ou arraste liga, e a cor da chave toma a tela com o formulário dentro (azul para cliente, laranja para consultoria)
+- **Visual:** os dois botões são chaves de liga/desliga, como a que ativa uma campanha. Toque ou arraste liga, e a cor da chave toma a tela com o formulário dentro. A ideia foi aprovada pelo Guilherme em 15/12; a primeira paleta (cinza, azul e laranja) foi recusada
+- **Paleta: preto e branco**, escolhida pelo Guilherme em 15/12. Cada chave tem um tom: branco (cliente), cinza claro (agente) e cinza escuro (consultoria)
+- **Topo (pedido do Guilherme em 15/12, "mais completo"):** foto, mini bio, 4 países com bandeira desenhada em SVG (emoji de bandeira não aparece no Windows), Tech Provider da Meta, +R$ 15 milhões investidos e link para o [case do app fitness](https://www.guimiguel.site/cases/app-fitness/). Só número já liberado em [[04-clientes/hub3ps/perfil/resultados|resultados]]
+- **Sem "operação inteira rodando em IA"** (Guilherme, 15/12): ele não quer passar a ideia de que a IA faz a maior parte; ela ajuda no operacional
+- **Agente de WhatsApp como produto:** terceira chave, "Quero IA no WhatsApp". Tech Provider fica no topo como credencial. Sugestão do Claude em 15/12, a validar. Abre o formulário de cliente com o serviço já escolhido (`data-open-form="agente"`)
 - **Formulário de cliente:** o mesmo do site, com as mesmas perguntas, a qualificação e a agenda
 - **Formulário de consultoria:** perfil, no que quer ajuda, investimento (só para quem já anuncia), quando quer começar e contato. Termina no WhatsApp, sem agenda. Perguntas propostas pelo Claude, a validar
 - **Código:** um `form.js` só para o site e a bio. `data-open-form="consultoria"` abre o ramo novo; sem valor, abre o de cliente, como antes. `?consultoria` no link abre direto
-- **Planilha:** sem mudar o Apps Script, o lead de consultoria cai na aba Leads com a coluna Serviço "Consultoria · perfil · ajuda". No Funil, a coluna Botão traz `bio-cliente` ou `bio-consultoria`
+- **Planilha:** sem mudar o Apps Script, o lead de consultoria cai na aba Leads com a coluna Serviço "Consultoria · perfil · ajuda". No Funil, a coluna Botão traz `bio-cliente`, `bio-agente` ou `bio-consultoria`
 - **Falta decidir:** onde a bio entra. Em 15/12 a campanha de captação estava ativa e levava para a home do site atual. Para publicar, incluir a pasta no `build.py` e tirar o `noindex`
 - TODO: formato, preço e público da consultoria
 
