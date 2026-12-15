@@ -28,6 +28,8 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 - **Hospedagem: Vercel Pro do time `hub3psmarketing`** (Guilherme, 15/12/2026). Cliente que fecha sai do `hub3ps-previas` e ganha projeto próprio, com o domínio dele. Franquia do plano, somada no time todo: 1 milhão de requisições e 1 TB por mês. Plano B se o volume crescer: Cloudflare Pages.
 - **A decidir:** se a renovação do domínio segue inclusa e o limite de ajustes.
 
+Entregas em imagem para o cliente: `agencia_marketing/prospeccao-sites/material/o-que-recebe.png`. Ela já diz uma rodada de ajustes, domínio incluso na mensalidade e pequenas atualizações por mês: confirmar com o Guilherme antes do primeiro envio.
+
 ### Para onde o projeto vai (rascunho, 15/12/2026)
 Imagem para mandar ao lead: `agencia_marketing/prospeccao-sites/material/mapa-projeto.png`. Na conversa se vende só o site, e o resto é mostrado como caminho.
 
