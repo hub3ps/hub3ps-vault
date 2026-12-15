@@ -23,7 +23,7 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 | By Juan Estética Automotiva (Nações, Balneário Camboriú), @byjuanbc, dono Juan Carlos | `by-juan` | [prévia](https://hub3ps-previas.vercel.app/by-juan/) | publicada em 14/12/2026: preto, branco e dourado, assinatura animada na abertura, polimento interativo (arrasta e a pintura do GT4 RS ganha brilho), serviços com foto que segue o cursor, projetos em trilho horizontal; capas dos reels com o play removido por script; conferida em desktop e celular; enviada em 14/12 e o Juan respondeu que achou "muito top" | foto do Juan em boa resolução (a do Instagram tem o play no rosto); fotos e vídeos originais; logo; horário; bairro (Nações ou Centro); garantias, marcas de PPF e coating, pagamento; cardápio atual; modelo da Raptor; avaliações |
 
 ## Oferta do site · definida pelo Guilherme em 15/12/2026
-- **R$ 750 + R$ 50/mês**, com domínio incluso e tudo entregue pronto. Substitui a sugestão de R$ 1.700 + R$ 50/mês, que nunca foi aprovada.
+- **R$ 550 + R$ 50/mês**, com domínio incluso e tudo entregue pronto. Substitui a sugestão de R$ 1.700 + R$ 50/mês, que nunca foi aprovada.
 - **Resumo semanal** no WhatsApp do cliente com os números do site, automatizado com IA. Ainda não construído.
 - **Hospedagem: Vercel Pro do time `hub3psmarketing`** (Guilherme, 15/12/2026). Cliente que fecha sai do `hub3ps-previas` e ganha projeto próprio, com o domínio dele. Franquia do plano, somada no time todo: 1 milhão de requisições e 1 TB por mês. Plano B se o volume crescer: Cloudflare Pages.
 - **A decidir:** se a renovação do domínio segue inclusa, o limite de ajustes e se o resumo é semanal ou mensal no começo.
