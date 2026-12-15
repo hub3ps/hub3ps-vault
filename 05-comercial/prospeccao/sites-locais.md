@@ -1,6 +1,6 @@
 ---
 tipo: comercial
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 autor: claude
 ---
 # Sites para negócio local
@@ -18,9 +18,17 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 
 | Empresa | Slug | Link da prévia | Estado | Pendências |
 |---|---|---|---|---|
-| RSA Pintura Automotiva (Cidade Nova, Itajaí), @rsa.pinturaautomotiva | `rsa-pintura-automotiva` | [prévia](https://hub3ps-previas.vercel.app/rsa-pintura-automotiva/) | publicada em 14/12/2026; visual refeito no mesmo dia a pedido do Guilherme (fundo animado de tinta, antes e depois, animações); conferida em desktop e celular; enviada ao lead em 14/12 às 17h10, sem resposta ainda | logo original; fotos em alta (as do site são do Instagram, 640 px); se o "a partir de R$ 450" segue; se os 16 anos são da empresa ou do pintor; marcas de tinta; serviços ativos; pagamento, prazo, garantia e seguradora; avaliações reais. Sem ficha no Google: o mapa mostra a rua, sem pino. Preço da oferta (R$ 1.700 + R$ 50/mês) não aprovado |
+| RSA Pintura Automotiva (Cidade Nova, Itajaí), @rsa.pinturaautomotiva | `rsa-pintura-automotiva` | [prévia](https://hub3ps-previas.vercel.app/rsa-pintura-automotiva/) | publicada em 14/12/2026; visual refeito no mesmo dia a pedido do Guilherme (fundo animado de tinta, antes e depois, animações); conferida em desktop e celular; enviada ao lead em 14/12 às 17h10, sem resposta ainda | logo original; fotos em alta (as do site são do Instagram, 640 px); se o "a partir de R$ 450" segue; se os 16 anos são da empresa ou do pintor; marcas de tinta; serviços ativos; pagamento, prazo, garantia e seguradora; avaliações reais. Sem ficha no Google: o mapa mostra a rua, sem pino. |
 | RedLine Estética Automotiva Premium (Dos Estados, Balneário Camboriú), @redline.bc, loja em obras | `redline` | [prévia](https://hub3ps-previas.vercel.app/redline/) | publicada em 14/12/2026 no estilo do modelo de referência que o Guilherme escolheu (webild, sports-car-brand), em preto e vermelho; refeita no mesmo dia com carro 3D a pedido dele (modelo "Car Concept" da Khronos, CC BY 4.0, crédito no rodapé, sem logos), câmera guiada pela rolagem; conferida em desktop e celular. **Em standby desde 14/12**: o Guilherme quer um Porsche 911 em 3D no lugar do carro conceito; falta ele baixar o modelo no Sketchfab (sugerido: "Porsche 911 with interior", CC BY, https://sketchfab.com/3d-models/877b1bc1739f4a2bb65d62fd7ffd9f75) e tirar escudo e letras da Porsche. Ainda não enviada | data de inauguração; número do WhatsApp em algarismos (o link da bio não mostra); horário; logo original; fotos reais da loja e de carros atendidos (Ferrari e Porsche podem ser arte promocional); vitrificação e proteção cerâmica são serviços diferentes?; garantia, prazos, pagamento, preços e marcas; experiência anterior (sinais de Infinitycar, Novo Hamburgo/RS, a confirmar) |
 | By Juan Estética Automotiva (Nações, Balneário Camboriú), @byjuanbc, dono Juan Carlos | `by-juan` | [prévia](https://hub3ps-previas.vercel.app/by-juan/) | publicada em 14/12/2026: preto, branco e dourado, assinatura animada na abertura, polimento interativo (arrasta e a pintura do GT4 RS ganha brilho), serviços com foto que segue o cursor, projetos em trilho horizontal; capas dos reels com o play removido por script; conferida em desktop e celular; enviada em 14/12 e o Juan respondeu que achou "muito top" | foto do Juan em boa resolução (a do Instagram tem o play no rosto); fotos e vídeos originais; logo; horário; bairro (Nações ou Centro); garantias, marcas de PPF e coating, pagamento; cardápio atual; modelo da Raptor; avaliações |
+
+## Oferta do site · definida pelo Guilherme em 15/12/2026
+- **R$ 750 + R$ 50/mês**, com domínio incluso e tudo entregue pronto. Substitui a sugestão de R$ 1.700 + R$ 50/mês, que nunca foi aprovada.
+- **Resumo semanal** no WhatsApp do cliente com os números do site, automatizado com IA. Ainda não construído.
+- **A decidir:** hospedagem (recomendação do Claude: Vercel Pro que a agência já tem, um projeto por cliente), se a renovação do domínio segue inclusa e o limite de ajustes.
+
+### Para onde o projeto vai (rascunho, 15/12/2026)
+Ideia do Guilherme: uma consultoria acessível para pequenas e médias empresas que não conseguem pagar agência. Sequência dele: 1) site; 2) Instagram, Facebook e Perfil do Google; 3) controle simples de clientes, para vender de novo; 4) auxílio no tráfego pago. Sugestão do Claude, sem decisão: levar o Perfil do Google para o passo 1.
 
 ## Critérios do perfil
 1. **Região:** Itajaí primeiro. Depois Balneário Camboriú, Navegantes e Camboriú.
