@@ -29,6 +29,8 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 - **A decidir:** se a renovação do domínio segue inclusa, o limite de ajustes e se o resumo é semanal ou mensal no começo.
 
 ### Para onde o projeto vai (rascunho, 15/12/2026)
+Imagem para mandar ao lead: `agencia_marketing/prospeccao-sites/material/mapa-projeto.png`. Na conversa se vende só o site, e o resto é mostrado como caminho.
+
 Ideia do Guilherme: uma consultoria acessível para pequenas e médias empresas que não conseguem pagar agência. Sequência dele: 1) site; 2) Instagram, Facebook e Perfil do Google; 3) controle simples de clientes, para vender de novo; 4) auxílio no tráfego pago. Sugestão do Claude, sem decisão: levar o Perfil do Google para o passo 1.
 
 ## Critérios do perfil
