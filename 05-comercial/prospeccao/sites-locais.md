@@ -24,9 +24,9 @@ Meta do Guilherme: fazer caixa nesta semana. Ele manda o briefing de cada empres
 
 ## Oferta do site · definida pelo Guilherme em 15/12/2026
 - **R$ 550 + R$ 50/mês**, com domínio incluso e tudo entregue pronto. Substitui a sugestão de R$ 1.700 + R$ 50/mês, que nunca foi aprovada.
-- **Resumo semanal** no WhatsApp do cliente com os números do site, automatizado com IA. Ainda não construído.
+- **Relatório mensal** (era semanal, mudou em 15/12) no WhatsApp do cliente com os números do site, automatizado com IA. Ainda não construído.
 - **Hospedagem: Vercel Pro do time `hub3psmarketing`** (Guilherme, 15/12/2026). Cliente que fecha sai do `hub3ps-previas` e ganha projeto próprio, com o domínio dele. Franquia do plano, somada no time todo: 1 milhão de requisições e 1 TB por mês. Plano B se o volume crescer: Cloudflare Pages.
-- **A decidir:** se a renovação do domínio segue inclusa, o limite de ajustes e se o resumo é semanal ou mensal no começo.
+- **A decidir:** se a renovação do domínio segue inclusa e o limite de ajustes.
 
 ### Para onde o projeto vai (rascunho, 15/12/2026)
 Imagem para mandar ao lead: `agencia_marketing/prospeccao-sites/material/mapa-projeto.png`. Na conversa se vende só o site, e o resto é mostrado como caminho.
