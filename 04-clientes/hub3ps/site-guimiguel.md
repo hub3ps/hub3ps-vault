@@ -1,7 +1,7 @@
 ---
 tipo: site
 cliente: hub3ps
-atualizado: 2026-12-01
+atualizado: 2026-12-15
 autor: claude
 ---
 # Site guimiguel.site
@@ -15,6 +15,17 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **Publicar:** `python3 build.py --deploy`, dentro da pasta do site, que gera a `dist/` e publica em produção. O push no repo **não** publica: a Vercel deste site não está ligada ao Git
 - **Vercel:** projeto `bio-guimiguelmkt` (time hub3psmarketing), em `www.guimiguel.site`, `guimiguel.site` (redireciona) e `bio.hub3ps.com`
 - **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
+
+## Bio nova, em prévia local (15/12/2026)
+Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. **Ainda não publicada**, com `noindex`.
+- **Fonte:** `bio/` dentro da pasta do site (`index.html`, `bio.css`, `bio.js`). Ver no Mac: servidor `site-guimiguel` do `.claude/launch.json`, em `http://localhost:4340/bio/?teste`
+- **Visual:** os dois botões são chaves de liga/desliga, como a que ativa uma campanha. Toque ou arraste liga, e a cor da chave toma a tela com o formulário dentro (azul para cliente, laranja para consultoria)
+- **Formulário de cliente:** o mesmo do site, com as mesmas perguntas, a qualificação e a agenda
+- **Formulário de consultoria:** perfil, no que quer ajuda, investimento (só para quem já anuncia), quando quer começar e contato. Termina no WhatsApp, sem agenda. Perguntas propostas pelo Claude, a validar
+- **Código:** um `form.js` só para o site e a bio. `data-open-form="consultoria"` abre o ramo novo; sem valor, abre o de cliente, como antes. `?consultoria` no link abre direto
+- **Planilha:** sem mudar o Apps Script, o lead de consultoria cai na aba Leads com a coluna Serviço "Consultoria · perfil · ajuda". No Funil, a coluna Botão traz `bio-cliente` ou `bio-consultoria`
+- **Falta decidir:** onde a bio entra. Em 15/12 a campanha de captação estava ativa e levava para a home do site atual. Para publicar, incluir a pasta no `build.py` e tirar o `noindex`
+- TODO: formato, preço e público da consultoria
 
 ## Formulário e destino do lead
 - **Perguntas por serviço (desde 01/12, aprovado pelo Guilherme):** serviço primeiro, depois um ramo próprio
