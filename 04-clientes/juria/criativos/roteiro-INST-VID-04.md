@@ -6,7 +6,9 @@ autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** v1, 16/12/2026, esperando a aprovação do Guilherme. Depois dele, vai para a Isadora. Nenhuma voz gerada ainda.
+**Status:** v1 aprovada pelo Guilherme em 16/12/2026. Voz gerada, vídeo ainda não montado. Pronto, vai para a Isadora só com o OK dele.
+
+**Onde parou (16/12):** narração da Bianca (tomada 2 de 2, 34s) em `clients/juria/creatives/_video/public/vo-anuncio-ju/`, com `locucao.mp3` nivelada, `bruto.mp3` e `locucao-palavras.json` (tempo de cada palavra). Ainda não foi ouvida por ninguém. A tomada 1 está no flow `xabp3q5TJvTyzUnsHz9a` da ElevenLabs. Falta: criar as cenas em `src/anuncio-ju/` reaproveitando `src/ju/Whatsapp.tsx`, `src/ju/Chat.tsx` e `src/movimento.ts`, registrar a composição no `Root.tsx`, conferir quadros, renderizar, nivelar para -14 LUFS e salvar em `meta-ads/institucional/`. A fonte Inter não está instalada no Mac: carregar no projeto antes de renderizar.
 
 **Referência interna, não citar em peça nenhuma:** reel de lançamento de aplicativo de um concorrente (52s), mandado pelo Guilherme. Aproveitamos só a ordem: gancho digitado na tela, pilha de avisos, pergunta, revelação, funções uma a uma, chamada. Texto, visual, cores e promessa são nossos.
 
