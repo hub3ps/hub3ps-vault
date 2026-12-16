@@ -9,7 +9,9 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 ### 2026-12-16 · Leitura do m18 e roteiro do INST-VID-04
 - **Pedido (Guilherme, 16/12):** 4 criativos novos, 1 vídeo e 3 estáticos, adaptados de exemplos que ele manda, para aprovação da Isadora. Primeiro exemplo: um reel de concorrente, de lançamento de aplicativo.
 - **Leitura do m18 (02 a 15/12, API da Meta, por anúncio):** estático INST-B-01 com R$ 477,00, 15 contas criadas (R$ 31,80), 7 WhatsApp salvos e 2 pedidos de importação. Vídeo com locução com R$ 457,67, 11 contas (R$ 41,61), 6 WhatsApp salvos e 3 pedidos. Vídeo com música: R$ 9,71, nada. O estático é mais barato por conta; o vídeo leva uma parte maior até o fim do cadastro. Amostra pequena, sem vencedor. Recomendação: manter os dois no ar. O painel não separa escritórios com processos por anúncio. Falta atualizar o hub.
-- **Roteiro:** [[04-clientes/juria/criativos/roteiro-INST-VID-04]], v1, esperando o Guilherme.
+- **Vídeo INST-VID-04:** roteiro e narração aprovados pelo Guilherme, vídeo montado (40s, 9:16, Bianca na ElevenLabs, duas tomadas). Roteiro e arquivo em [[04-clientes/juria/criativos/roteiro-INST-VID-04]]. Esperando ele assistir.
+- **Estáticos:** Guilherme mandou 4 referências de um concorrente. Textos de 3 peças em [[04-clientes/juria/criativos/estaticos-dezembro-2026]], esperando aprovação. Três promessas das referências ficaram de fora por não terem lastro no produto (áudio para a Jú, pesquisa ilimitada, anexar a peça).
+- **Nada foi commitado nem enviado à Isadora.**
 
 ### 2026-12-14 · Tela da OAB lida pessoa por pessoa desde 26/11
 - **Pedido (Guilherme, 14/12):** separar, desde 26/11, quem chegou na tela da OAB entre OAB encontrada, OAB com erro, pulou e abandonou, lendo lead por lead no painel, só leitura.

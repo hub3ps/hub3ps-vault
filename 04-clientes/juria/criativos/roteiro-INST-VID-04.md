@@ -6,9 +6,11 @@ autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** v1 aprovada pelo Guilherme em 16/12/2026. Voz gerada, vídeo ainda não montado. Pronto, vai para a Isadora só com o OK dele.
+**Status:** vídeo montado em 16/12/2026, 40 segundos, esperando o Guilherme assistir. Vai para a Isadora só com o OK dele.
 
-**Onde parou (16/12):** narração da Bianca (tomada 2 de 2, 34s) em `clients/juria/creatives/_video/public/vo-anuncio-ju/`, com `locucao.mp3` nivelada, `bruto.mp3` e `locucao-palavras.json` (tempo de cada palavra). Ainda não foi ouvida por ninguém. A tomada 1 está no flow `xabp3q5TJvTyzUnsHz9a` da ElevenLabs. Falta: criar as cenas em `src/anuncio-ju/` reaproveitando `src/ju/Whatsapp.tsx`, `src/ju/Chat.tsx` e `src/movimento.ts`, registrar a composição no `Root.tsx`, conferir quadros, renderizar, nivelar para -14 LUFS e salvar em `meta-ads/institucional/`. A fonte Inter não está instalada no Mac: carregar no projeto antes de renderizar.
+**Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v1.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
+
+**O que entrou além do roteiro:** respiro entre as frases, sem mexer na voz; na conversa, "Prazos: 1 vence amanhã", para responder à pergunta do começo; segundo alerta, de prazo, na tela bloqueada; "A Jú já vem incluída" embaixo do botão (tela de ativação do produto e site); trilha baixa e efeitos.
 
 **Referência interna, não citar em peça nenhuma:** reel de lançamento de aplicativo de um concorrente (52s), mandado pelo Guilherme. Aproveitamos só a ordem: gancho digitado na tela, pilha de avisos, pergunta, revelação, funções uma a uma, chamada. Texto, visual, cores e promessa são nossos.
 
