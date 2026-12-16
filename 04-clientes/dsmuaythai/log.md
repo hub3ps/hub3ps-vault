@@ -6,11 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
-### 2026-12-16 · Teste do Gymdesk: plano isolado, nada criado ainda
+### 2026-12-16 · Teste do Gymdesk: etapa sem pagamento passou
 - **O que fiz:** li na ajuda do Gymdesk como cobrar só de não aluno e mostrar a reserva só no widget, e refiz o teste para não tocar em nada que o David montou: agenda nova, uma aula de US$ 1, apagada no fim.
 - **Resultado em:** [[04-clientes/dsmuaythai/entregas/2026-11-30-proposta-trial-no-gymdesk|proposta de levar o trial para o Gymdesk]]
-- **O que achei:** o login do Gustavo no Gymdesk expirou, então a conta não foi reaberta hoje.
-- **Próximo passo:** Guilherme entra de novo no Gymdesk e confirma o OK do David. Nada mudou no Gymdesk, no Calendly nem na campanha.
+- **Etapa A feita, com o OK do Guilherme:** criei a agenda `TEST Hub3Ps` e a aula `TEST, do not book` (20/12, 7h, US$ 1). O widget numa página local chega ao formulário de cartão para não aluno. Nada do David foi editado.
+- **O que achei:** existe a aba "Manual Payment", que sugere reservar sem pagar no ato, e não achei onde desligar.
+- **Próximo passo:** o Guilherme paga US$ 1 na página de teste; depois eu confiro o aviso de conversão e **apago a aula e a agenda de teste**. Nada mudou no Calendly nem na campanha.
 
 ### 2026-11-30 · Pesquisa do Gymdesk, o sistema novo do David
 - **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).

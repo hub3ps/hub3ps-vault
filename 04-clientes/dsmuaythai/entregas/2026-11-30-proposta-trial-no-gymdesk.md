@@ -45,6 +45,14 @@ Nada do que o David montou é editado: só se cria coisa nova, e no fim ela é a
 
 **O que sobra ou aparece para o David:** um e-mail de nova reserva (a conta avisa instrutor e academia), o registro do pagamento de US$ 1 e, talvez, do estorno. O login do Gustavo não abre as páginas de cobrança, então o estorno pode depender do David.
 
+## Resultado da etapa A, sem pagar (16/12)
+**Criado no Gymdesk, para apagar no fim:** agenda `TEST Hub3Ps` (id 39272, só site / widget, avisos desligados) e a aula `TEST, do not book` (domingo 20/12, 7h, 1 vaga, US$ 1 só para não aluno). Nada do David foi editado: grade de 13 a 19/12 igual à de antes, nenhuma reserva e nenhum lead criados.
+- **Passou:** o widget embutido numa página nossa mostra a aula e o preço, pede nome, e-mail e telefone e chega ao formulário de cartão para um visitante.
+- **Passou no código, falta ver numa reserva real:** ao concluir, o widget manda para a página de fora a mensagem `gymdesk-conversion` (`kind: booking`). O evento `gymdesk:conversion` da ajuda dispara dentro do quadro do Gymdesk; o `widgets.js` público não o repassa. Na LP, basta escutar a mensagem e conferir a origem.
+- **Problema:** ao lado do cartão há a aba **Manual Payment** ("Please provide payment before you show up"), que sugere reservar sem pagar no ato. Não há opção para desligar nas configurações de reserva nem no formulário. Pode estar em Settings > Billing, que o login do Gustavo não abre. Confirmar com o David ou com o suporte do Gymdesk antes de migrar.
+- **Detalhe:** o visual padrão do widget é escuro e pouco legível. `attr-theme="light"` no código não mudou nada (testado). As cores parecem vir de Website > Settings, configuração do David: só com o OK dele.
+- **Detalhe:** numa das tentativas o widget voltou ao passo 1 ao escolher o horário; na segunda foi normal. Testar no celular.
+
 ## Migração, se o teste passar
 1. **Gymdesk:** abrir para reserva só as aulas de iniciante que o Calendly oferece hoje, com limite de vagas de trial por aula. Ligar lembrete por e-mail e e-mail de falta. Configurar o número de SMS, que hoje não existe (o lembrete por SMS está ligado mas não sai). Criar 2 automações: quem foi recebe a oferta de matrícula; quem faltou recebe convite para remarcar.
 2. **LP:** trocar o popup do Calendly pelo widget e disparar `Schedule` no pixel.
