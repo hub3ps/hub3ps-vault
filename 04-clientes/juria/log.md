@@ -14,7 +14,10 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **Conferência dos estáticos (pedido do Guilherme):** textos checados frase por frase no site, nos planos e na revisão da Mobiletec. Três ajustes na peça de jurisprudência e a hora do alerta no vídeo (08:00). Em aberto para a Isadora: se o resumo da publicação por IA gasta créditos.
 - **Ajustes e artes (Guilherme):** no vídeo, símbolo do WhatsApp e computador carregando desde o começo da fala. Textos dos estáticos aprovados com a condição de estarem 100% iguais ao site; cruzei com o site no ar e troquei a conversa da Jú, os dois apoios e o botão pelas frases de lá. Nove artes prontas (3 peças em 4:5, 9:16 e 1.91:1). 
 - **Aprovação (Guilherme, 16/12):** os 4 criativos aprovados. Textos dos anúncios e mensagem para a Isadora em [[04-clientes/juria/criativos/textos-anuncios-dezembro-2026]], esperando o OK dele. Corrigido nas diretrizes de copy: teste de 7 dias, não 14.
-- **Nada foi commitado nem enviado à Isadora.**
+- **Hub (pedido do Guilherme):** os 4 anúncios no ar em juria.hub3ps.com/anuncios, grupo "para aprovação", com todos os formatos e as 5 opções de cada campo (commit `addc61a`). A mensagem com o link ainda não foi enviada à Isadora.
+- **Conferência dos ativos:** os 3 anúncios no ar (VID-02, VID-03 e B-01) batem com a Meta em imagem, vídeo, textos, botão e conjunto. Corrigida a nota da campanha, que é a única no ar desde 23/11, não 19/10, e a página passou a mostrar as 5 opções de texto de cada um. O B-01 segue na Meta com "Mobiletec, desde 2000" e "A partir de R$ 69" entre as descrições; em 02/12 a decisão foi não mexer.
+- **Verba, lida no histórico da Meta:** em 07/12 os estáticos foram de R$ 42 para R$ 37 e os vídeos de R$ 27 para R$ 37; em 10/12 os estáticos foram para R$ 27. Total hoje: R$ 64 por dia. Isso pesa na leitura do m18, porque a verba dos dois lados mudou no meio do teste.
+- **Sem commit:** os arquivos de origem (projeto do vídeo, gerador das artes, MP4 e JPGs em `creatives/`). No ar está só a cópia do hub.
 
 ### 2026-12-14 · Tela da OAB lida pessoa por pessoa desde 26/11
 - **Pedido (Guilherme, 14/12):** separar, desde 26/11, quem chegou na tela da OAB entre OAB encontrada, OAB com erro, pulou e abandonou, lendo lead por lead no painel, só leitura.

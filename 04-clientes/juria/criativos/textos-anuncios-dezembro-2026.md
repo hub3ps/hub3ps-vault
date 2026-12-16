@@ -6,7 +6,7 @@ autor: claude
 ---
 # Textos de anúncio · criativos de dezembro de 2026
 
-**Status:** v1, 16/12/2026, esperando o OK do Guilherme para ir à Isadora. Criativos já aprovados por ele. Campanha, conjunto e UTM ainda não definidos; nada foi criado na Meta.
+**Status:** v1, 16/12/2026, no hub para a aprovação da Mobiletec, em https://juria.hub3ps.com/anuncios (pedido do Guilherme, em vez de mandar a pasta). Criativos já aprovados por ele. Campanha, conjunto e UTM ainda não definidos; nada foi criado na Meta.
 
 Promessas conferidas no site no ar em 16/12. Sem preço, pela regra dos anúncios. Títulos e descrições iguais nos quatro.
 
@@ -60,7 +60,7 @@ Promessas conferidas no site no ar em 16/12. Sem preço, pela regra dos anúncio
 
 ## Mensagem para a Isadora (quem envia é o Guilherme)
 
-Oi, Isadora, tudo bem? Montamos 4 criativos novos para os anúncios do JurIA: um vídeo da Jú no WhatsApp e três estáticos, sobre os prazos com a Jú, a pesquisa de jurisprudência e o prazo sugerido na publicação. Os textos partiram do site novo. Estão todos na pasta, junto com os textos dos anúncios. Pode dar uma olhada e me dizer se está tudo certo ou se quer ajustar alguma coisa?
+Oi, Isadora, tudo bem? Colocamos no hub 4 anúncios novos do JurIA para você aprovar: um vídeo da Jú no WhatsApp e três artes, sobre os prazos com a Jú, a pesquisa de jurisprudência e o prazo sugerido na publicação. Está tudo em juria.hub3ps.com/anuncios, com as artes e os textos de cada um. Pode dar uma olhada e me dizer se está tudo certo ou se quer ajustar alguma coisa?
 
 E me tira três dúvidas? O resumo da publicação feito pela IA gasta créditos ou entra no limite mensal de gerações? A Jú entende mensagem de áudio? E quem vier pelo vídeo ainda ativa a Jú em Configurações > Integrações, certo?
 
