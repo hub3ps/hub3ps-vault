@@ -12,6 +12,8 @@ autor: claude
 
 **O que entrou além do roteiro:** respiro entre as frases, sem mexer na voz; na conversa, "Prazos: 1 vence amanhã", para responder à pergunta do começo; segundo alerta, de prazo, na tela bloqueada; "A Jú já vem incluída" embaixo do botão (tela de ativação do produto e site); trilha baixa e efeitos.
 
+**Correção de 16/12:** a tela bloqueada passou de 17:30 para 08:00. Pela revisão da Mobiletec de 21/10, o alerta de prazos da Jú sai no início do dia.
+
 **Referência interna, não citar em peça nenhuma:** reel de lançamento de aplicativo de um concorrente (52s), mandado pelo Guilherme. Aproveitamos só a ordem: gancho digitado na tela, pilha de avisos, pergunta, revelação, funções uma a uma, chamada. Texto, visual, cores e promessa são nossos.
 
 **O que muda da referência:** eles vendem um aplicativo para baixar. Não há registro de aplicativo do JurIA em `comercial/funcionalidades.md`. O argumento vira o contrário: a Jú atende no WhatsApp que o advogado já usa.
