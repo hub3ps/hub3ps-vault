@@ -46,7 +46,7 @@ Nada do que o David montou é editado: só se cria coisa nova, e no fim ela é a
 **O que sobra ou aparece para o David:** um e-mail de nova reserva (a conta avisa instrutor e academia), o registro do pagamento de US$ 1 e, talvez, do estorno. O login do Gustavo não abre as páginas de cobrança, então o estorno pode depender do David.
 
 ## Resultado da etapa A, sem pagar (16/12)
-**Criado no Gymdesk, para apagar no fim:** agenda `TEST Hub3Ps` (id 39272, só site / widget, avisos desligados) e a aula `TEST, do not book` (domingo 20/12, 7h, 1 vaga, US$ 1 só para não aluno). Nada do David foi editado: grade de 13 a 19/12 igual à de antes, nenhuma reserva e nenhum lead criados.
+**Criado no Gymdesk e já apagado:** agenda `TEST Hub3Ps` (id 39272, só site / widget, avisos desligados) e a aula `TEST, do not book` (domingo 20/12, 7h, 1 vaga, US$ 1 só para não aluno). Nada do David foi editado: grade de 13 a 19/12 igual à de antes, nenhuma reserva e nenhum lead criados.
 - **Passou:** o widget embutido numa página nossa mostra a aula e o preço, pede nome, e-mail e telefone e chega ao formulário de cartão para um visitante.
 - **Passou no código, falta ver numa reserva real:** ao concluir, o widget manda para a página de fora a mensagem `gymdesk-conversion` (`kind: booking`). O evento `gymdesk:conversion` da ajuda dispara dentro do quadro do Gymdesk; o `widgets.js` público não o repassa. Na LP, basta escutar a mensagem e conferir a origem.
 - **Problema:** ao lado do cartão há a aba **Manual Payment** ("Please provide payment before you show up"), que sugere reservar sem pagar no ato. Não há opção para desligar nas configurações de reserva nem no formulário. Pode estar em Settings > Billing, que o login do Gustavo não abre. Confirmar com o David ou com o suporte do Gymdesk antes de migrar.
@@ -61,6 +61,9 @@ O Guilherme concluiu a reserva de US$ 1 na página de teste e informou que pagou
 - **Não conferido:** o pagamento no Gymdesk. O login do Gustavo não mostra cobrança; quem confirma é a fatura do cartão ou o David.
 - **Estorno:** o cancelamento da reserva oferece "Refund booking fees" também neste login.
 - **Problema, fuso horário:** a conta está em `America/Chicago`, e a academia fica em Boston (`America/New_York`). O texto do e-mail diz 7h, mas o convite de agenda sai às 8h de Boston. Com a conta assim, o aluno que usa o convite chega 1 hora atrasado. É configuração geral do David (Settings > Gym): mudar só com o OK dele, conferindo antes se a grade mantém os horários.
+
+## Limpeza (16/12)
+Reserva cancelada com "Refund booking fees" marcado; lead, aula e agenda de teste apagados. Conferido depois: grade de 13 a 26/12 igual à de antes, nenhuma reserva, nenhum lead, nada de teste na página pública. O Gymdesk não mostrou confirmação do estorno: o Guilherme confere no cartão e, se não voltar, o David vê na parte de cobrança.
 
 ## Antes de migrar, resolver
 1. Desligar o "Manual Payment", ou aceitar reserva sem pagamento no ato.

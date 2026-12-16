@@ -13,7 +13,8 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **O que achei:** existe a aba "Manual Payment", que sugere reservar sem pagar no ato, e não achei onde desligar.
 - **Etapa B feita:** o Guilherme reservou pagando US$ 1. O aviso de conversão chegou à página, a reserva e o lead entraram, e o e-mail de confirmação chegou.
 - **Problema novo:** a conta do Gymdesk está no fuso de Chicago; o convite de agenda do aluno sai 1 hora atrasado em Boston.
-- **Próximo passo:** com o OK do Guilherme, estornar o US$ 1 e **apagar a reserva, o lead, a aula e a agenda de teste**. Depois, levar ao David o pagamento manual, o fuso e o PayPal. Nada mudou no Calendly nem na campanha.
+- **Limpeza feita:** reserva cancelada com pedido de estorno; lead, aula e agenda de teste apagados. A grade do David está igual.
+- **Próximo passo:** o Guilherme confere o estorno de US$ 1 no cartão e leva ao David o pagamento manual, o fuso e o PayPal. Nada mudou no Calendly nem na campanha.
 
 ### 2026-11-30 · Pesquisa do Gymdesk, o sistema novo do David
 - **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).
