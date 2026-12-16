@@ -6,12 +6,14 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
-### 2026-12-16 · Teste do Gymdesk: etapa sem pagamento passou
+### 2026-12-16 · Teste do Gymdesk: reserva paga e aviso de conversão funcionaram
 - **O que fiz:** li na ajuda do Gymdesk como cobrar só de não aluno e mostrar a reserva só no widget, e refiz o teste para não tocar em nada que o David montou: agenda nova, uma aula de US$ 1, apagada no fim.
 - **Resultado em:** [[04-clientes/dsmuaythai/entregas/2026-11-30-proposta-trial-no-gymdesk|proposta de levar o trial para o Gymdesk]]
 - **Etapa A feita, com o OK do Guilherme:** criei a agenda `TEST Hub3Ps` e a aula `TEST, do not book` (20/12, 7h, US$ 1). O widget numa página local chega ao formulário de cartão para não aluno. Nada do David foi editado.
 - **O que achei:** existe a aba "Manual Payment", que sugere reservar sem pagar no ato, e não achei onde desligar.
-- **Próximo passo:** o Guilherme paga US$ 1 na página de teste; depois eu confiro o aviso de conversão e **apago a aula e a agenda de teste**. Nada mudou no Calendly nem na campanha.
+- **Etapa B feita:** o Guilherme reservou pagando US$ 1. O aviso de conversão chegou à página, a reserva e o lead entraram, e o e-mail de confirmação chegou.
+- **Problema novo:** a conta do Gymdesk está no fuso de Chicago; o convite de agenda do aluno sai 1 hora atrasado em Boston.
+- **Próximo passo:** com o OK do Guilherme, estornar o US$ 1 e **apagar a reserva, o lead, a aula e a agenda de teste**. Depois, levar ao David o pagamento manual, o fuso e o PayPal. Nada mudou no Calendly nem na campanha.
 
 ### 2026-11-30 · Pesquisa do Gymdesk, o sistema novo do David
 - **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).

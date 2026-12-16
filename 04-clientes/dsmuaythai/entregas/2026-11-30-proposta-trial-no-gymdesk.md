@@ -3,7 +3,7 @@ tipo: entrega
 cliente: dsmuaythai
 atualizado: 2026-12-16
 autor: claude
-status: rascunho, falta o teste e o OK do David
+status: teste passou em 16/12, com 3 pontos a resolver antes de migrar
 ---
 # Proposta: levar a aula experimental do Calendly para o Gymdesk
 
@@ -52,6 +52,20 @@ Nada do que o David montou é editado: só se cria coisa nova, e no fim ela é a
 - **Problema:** ao lado do cartão há a aba **Manual Payment** ("Please provide payment before you show up"), que sugere reservar sem pagar no ato. Não há opção para desligar nas configurações de reserva nem no formulário. Pode estar em Settings > Billing, que o login do Gustavo não abre. Confirmar com o David ou com o suporte do Gymdesk antes de migrar.
 - **Detalhe:** o visual padrão do widget é escuro e pouco legível. `attr-theme="light"` no código não mudou nada (testado). As cores parecem vir de Website > Settings, configuração do David: só com o OK dele.
 - **Detalhe:** numa das tentativas o widget voltou ao passo 1 ao escolher o horário; na segunda foi normal. Testar no celular.
+
+## Resultado da etapa B, com reserva real (16/12, 10h31 de Brasília)
+O Guilherme concluiu a reserva de US$ 1 na página de teste e informou que pagou.
+- **Passou, aviso de conversão:** a página recebeu a mensagem `gymdesk-conversion` na hora. O evento `gymdesk:conversion`, que a ajuda manda escutar, não chegou. Na LP, escutar a mensagem (`postMessage`) com origem `https://app.gymdesk.com`.
+- **Passou, reserva e lead:** entrou em Bookings, e o contato virou lead com status "Booked" e origem "Booking, Main booking form".
+- **Passou, e-mail:** a confirmação chegou no mesmo minuto, com convite de agenda. O e-mail não traz valor nem recibo.
+- **Não conferido:** o pagamento no Gymdesk. O login do Gustavo não mostra cobrança; quem confirma é a fatura do cartão ou o David.
+- **Estorno:** o cancelamento da reserva oferece "Refund booking fees" também neste login.
+- **Problema, fuso horário:** a conta está em `America/Chicago`, e a academia fica em Boston (`America/New_York`). O texto do e-mail diz 7h, mas o convite de agenda sai às 8h de Boston. Com a conta assim, o aluno que usa o convite chega 1 hora atrasado. É configuração geral do David (Settings > Gym): mudar só com o OK dele, conferindo antes se a grade mantém os horários.
+
+## Antes de migrar, resolver
+1. Desligar o "Manual Payment", ou aceitar reserva sem pagamento no ato.
+2. Corrigir o fuso da conta.
+3. Decidir se a falta do PayPal é aceitável.
 
 ## Migração, se o teste passar
 1. **Gymdesk:** abrir para reserva só as aulas de iniciante que o Calendly oferece hoje, com limite de vagas de trial por aula. Ligar lembrete por e-mail e e-mail de falta. Configurar o número de SMS, que hoje não existe (o lembrete por SMS está ligado mas não sai). Criar 2 automações: quem foi recebe a oferta de matrícula; quem faltou recebe convite para remarcar.
