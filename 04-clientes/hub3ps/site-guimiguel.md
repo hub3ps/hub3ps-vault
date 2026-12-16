@@ -1,12 +1,12 @@
 ---
 tipo: site
 cliente: hub3ps
-atualizado: 2026-12-15
+atualizado: 2026-12-16
 autor: claude
 ---
 # Site guimiguel.site
 
-> **Estado atual:** no ar desde 29/10/2026 e revisado para captação em 30/11. Todo lead vai para a planilha, com UTM, e o Pixel dispara `Lead` e `Contact`. Desde 30/11 o formulário também registra o funil (quem abriu, onde parou) nas abas Funil, Visitas (uma linha por pessoa) e Resumo. Testado em produção em 30/11.
+> **Estado atual:** desde 16/12/2026 a home é a bio, com três botões (cliente, agente de WhatsApp e consultoria); o site de captação fica em `/servicos/` e na home só para quem vem de anúncio. No ar desde 29/10/2026 e revisado para captação em 30/11. Todo lead vai para a planilha, com UTM, e o Pixel dispara `Lead` e `Contact`. Desde 30/11 o formulário também registra o funil (quem abriu, onde parou) nas abas Funil, Visitas (uma linha por pessoa) e Resumo. Testado em produção em 30/11.
 
 Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captação de clientes** (decisão do Guilherme em 27/11/2026). O `hub3ps.com` é outro site, fora da Vercel, com fonte em `hub3ps-site`.
 
@@ -16,8 +16,8 @@ Site pessoal do Guilherme e link da bio do @guimiguelmkt. É **o site de captaç
 - **Vercel:** projeto `bio-guimiguelmkt` (time hub3psmarketing), em `www.guimiguel.site`, `guimiguel.site` (redireciona) e `bio.hub3ps.com`
 - **Link de anúncio:** `https://www.guimiguel.site/?aplicar&utm_...` abre o formulário direto
 
-## Bio nova, em prévia (15/12/2026)
-Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. **Ainda não publicada.**
+## Bio, a home do site (no ar desde 16/12/2026)
+Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com botões bonitos e diferentes, com formulário para clientes e formulário para consultoria. Publicada em 16/12.
 - **Fonte:** `bio/` dentro da pasta do site (`index.html`, `bio.css`, `bio.js`). Ver no Mac: servidor `site-guimiguel` do `.claude/launch.json`, em `http://localhost:4340/bio/?teste`
 - **Visual:** os dois botões são chaves de liga/desliga, como a que ativa uma campanha. Toque ou arraste liga, e a cor da chave toma a tela com o formulário dentro. A ideia foi aprovada pelo Guilherme em 15/12; a primeira paleta (cinza, azul e laranja) foi recusada
 - **Paleta: preto e branco**, escolhida pelo Guilherme em 15/12. Cada chave tem um tom: branco (cliente), cinza claro (agente) e cinza escuro (consultoria)
@@ -30,7 +30,7 @@ Pedido do Guilherme em 15/12: deixar o site atual "arquivado" e ter uma bio com 
 - **Planilha:** sem mudar o Apps Script, o lead de consultoria cai na aba Leads com a coluna Serviço "Consultoria · perfil · ajuda". No Funil, a coluna Botão traz `bio-cliente`, `bio-agente` ou `bio-consultoria`
 - **Bio na home** (decisão do Guilherme em 15/12). `guimiguel.site` abre a bio; o site de captação vai para `/servicos/` e continua aparecendo na home só para quem vem de anúncio, pela `utm_medium=paid` do link. Nenhum anúncio precisa mudar. **Anúncio novo sem `utm_medium=paid` cai na bio**
 - **Como funciona:** `rewrites` do `vercel.json`, gerado no `build.py`. Só vale porque não existe `index.html` na raiz da `dist/`
-- **Prévia:** `python3 build.py --previa` sobe na Vercel sem mexer na produção (abre com o login da Vercel). Em 15/12 os dois caminhos foram conferidos na prévia. **Ainda não publicada em produção:** falta o ok do Guilherme
+- **Prévia:** `python3 build.py --previa` sobe na Vercel sem mexer na produção (abre com o login da Vercel).
 - **SEO:** a home leva os dados de pessoa e serviço; as perguntas frequentes ficam em `/servicos/`, com canônica própria e no sitemap
 - TODO: formato, preço e público da consultoria
 
@@ -110,6 +110,7 @@ Até 27/11 o Pixel nunca tinha recebido um `Lead`. O primeiro foi o teste de 30/
 - Depoimentos: TODO, só reais e com autorização
 
 ## Histórico
+- 2026-12-16 · bio publicada na home e site de captação em `/servicos/`; conferidos no ar a home, o link dos anúncios, case, currículo e os três formulários (com o envio simulado). Versão anterior, para voltar atrás: deploy `bio-guimiguelmkt-9xbha8jvo` na Vercel
 - 2026-12-03 · currículo em `/curriculo/`, com PDF de 2 páginas gerado pelo Chrome no `build.py` (lista `PDFS`); o layout de celular vale só na tela (`@media screen`), senão o PDF sai com 4 páginas; publicado e conferido no ar
 - 2026-12-02 · case sem o nome do cliente: endereço novo `/cases/app-fitness/`, redirecionamento do antigo, publicado e conferido (commit `f78e162`)
 - 2026-12-02 · contato só com nome e WhatsApp obrigatórios; e-mail pedido na agenda quando falta (commit `bd2f74d`)
