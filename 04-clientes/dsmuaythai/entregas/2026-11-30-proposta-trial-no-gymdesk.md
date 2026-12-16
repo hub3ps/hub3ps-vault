@@ -1,7 +1,7 @@
 ---
 tipo: entrega
 cliente: dsmuaythai
-atualizado: 2026-11-30
+atualizado: 2026-12-16
 autor: claude
 status: rascunho, falta o teste e o OK do David
 ---
@@ -22,16 +22,28 @@ Base: [[04-clientes/dsmuaythai/fontes/2026-11-30-gymdesk|2026-11-30-gymdesk]], c
 5. **Reserva vira lead com status "Booked"**, confirmação por e-mail para todos, prazo de 12 h antes da aula.
 6. **Google Agenda** pode receber as reservas.
 
-## O que só um teste confirma (e por que não deu para ver)
-1. **Cobrar $29,99 na reserva de quem não é aluno.** A ajuda descreve "Charge Everyone" com taxa por sessão, mas essas opções só aparecem depois de marcar a aula como reservável, o que seria alteração. Há ainda um aviso no botão de preço extra ("To add additional pricing options, please update your branded app"), que pode limitar as opções.
-2. **O evento chegar ao pixel** numa reserva real.
-3. **PayPal não existe** no Gymdesk. Quem paga por PayPal no Calendly hoje perde a opção.
+## O que a ajuda do Gymdesk confirma (lido em 16/12)
+A opção de reserva de uma aula tem os campos que o trial precisa ([booking](https://docs.gymdesk.com/en/help/docs/booking)). O exemplo da própria ajuda é uma aula experimental no widget do site.
+- **Fee:** Free Booking, Charge Everyone, **Non-Members** (cobra só quem não é aluno) ou Website Booking. O preço é por opção de reserva.
+- **Others can book for free:** aluno reserva sem pagar, não aluno paga.
+- **Visibility:** **Website only** mostra a opção só no widget do site.
+- **Capacity:** limite de vagas por aula.
+- **Save booking as a lead:** a primeira reserva entra como lead.
 
-## Teste proposto (precisa do OK do David, porque altera o Gymdesk)
-1. Criar uma aula de teste escondida ("site / widget only"), com taxa de $29,99.
-2. Embutir o widget numa página de teste nossa sob `dsmuaythaisquad.com`, com o pixel e o código de conversão.
-3. Reservar com cartão real e estornar ("Refund paid bookings" existe no cancelamento).
-4. Conferir: cobrança, lead "Booked", e-mail de confirmação e o evento no Gerenciador de Eventos.
+## O que só um teste confirma
+1. **O pagamento na prática**, na conta do David: se o cartão é cobrado no ato. A ajuda fala em fatura enviada na confirmação para quem sai da lista de espera.
+2. **O aviso ao pixel.** A ajuda diz que a página recebe o evento `gymdesk:conversion` a cada reserva. Esse nome não aparece no `widgets.js` público, conferido em 30/11 e 16/12; o arquivo só roda um código que vem do formulário de reserva. Falta ver chegar.
+3. **PayPal não aparece** na lista de pagamentos do Gymdesk. Os 5 agendamentos de dezembro (até 14/12) passaram pelo PayPal do Calendly.
+
+## Teste proposto, isolado (revisto em 16/12, precisa do OK do David)
+Nada do que o David montou é editado: só se cria coisa nova, e no fim ela é apagada.
+1. **Agenda nova**, separada, `TEST Hub3Ps`, visível só no site / widget e sem marcar como padrão. Nenhum site da DS usa o Gymdesk hoje (conferido em 16/12). A aula pode aparecer na página `ds-muay-thai-squad.gymdesk.com/book`, que abre por link direto.
+2. **Uma aula só nessa agenda**, sem repetição, `TEST, do not book`, 1 vaga, fora da grade pública, sem controle de presença, cobrança de não aluno a **US$ 1**.
+3. **Etapa A, sem pagar:** abrir o widget numa página local, escolher a aula como visitante e parar na tela do cartão. Confirma preço, campos e formas de pagamento.
+4. **Etapa B, pagando US$ 1:** o Guilherme digita o próprio cartão e reserva. A página local mostra se o evento chega. Sem pixel real, para não sujar a conta de anúncios.
+5. **Limpeza:** cancelar a reserva, apagar o lead de teste, a aula e a agenda. Conferir que a grade está igual à de antes.
+
+**O que sobra ou aparece para o David:** um e-mail de nova reserva (a conta avisa instrutor e academia), o registro do pagamento de US$ 1 e, talvez, do estorno. O login do Gustavo não abre as páginas de cobrança, então o estorno pode depender do David.
 
 ## Migração, se o teste passar
 1. **Gymdesk:** abrir para reserva só as aulas de iniciante que o Calendly oferece hoje, com limite de vagas de trial por aula. Ligar lembrete por e-mail e e-mail de falta. Configurar o número de SMS, que hoje não existe (o lembrete por SMS está ligado mas não sai). Criar 2 automações: quem foi recebe a oferta de matrícula; quem faltou recebe convite para remarcar.
