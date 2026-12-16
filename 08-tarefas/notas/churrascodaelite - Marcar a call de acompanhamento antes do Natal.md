@@ -1,6 +1,7 @@
 ---
 title: "Marcar com o Lucas a call de acompanhamento, antes do Natal"
-status: a-fazer
+status: feito
+completedDate: 2026-12-15
 cliente: churrascodaelite
 due: 2026-12-15
 tags:
@@ -22,3 +23,5 @@ Na reunião de 03/12 o Guilherme propôs nova call "no final da semana que vem" 
 14/12: o Guilherme cobrou em 11, 12 e 13/12. Em 11/12 o Lucas topou, mas só por chamada (áudio, 09h22). Em 13/12, 17h16, o Lucas marcou: "amanhã mano", "Depois das 13h, horário daqui", "a gente faz". O Guilherme: "Beleza!!" (18h24). Call em 14/12, depois das 13h de Portugal (10h de Brasília), para revisar o funil de clientes e a automação. Ainda não se sabe se entra a obra. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-14-whatsapp-grupo|2026-12-14-whatsapp-grupo]].
 
 15/12: a call não saiu em 14/12. O Lucas passou o dia devolvendo o material alugado dos eventos (16h24), o Guilherme ofereceu o dia seguinte (16h25) e o Lucas marcou "Umas 10h horário daqui", com o dia todo no escritório (16h27). Ou seja, 15/12, 10h de Portugal (7h de Brasília). O Guilherme chamou às 07h03 e às 07h58 de 15/12, e até a coleta das 08h08 o Lucas não tinha respondido. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-15-whatsapp-grupo|2026-12-15-whatsapp-grupo]].
+
+16/12: a call saiu em 15/12 à tarde. O Lucas chamou às 15h31 ("Bora") e o Guilherme mandou o link do Meet às 15h32. Concluída pela sequência das mensagens: ninguém escreveu no grupo que a call terminou. O que foi decidido está em aberto em [[churrascodaelite - Registrar as decisões da call de 15-12 com o Lucas]]. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-16-whatsapp-grupo|2026-12-16-whatsapp-grupo]].

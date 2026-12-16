@@ -12,6 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-16 · Grupo de 15/12 à tarde, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 15/12, 14h11 a 16h51. Sem áudio e sem imagem. O link de pagamento da Wise foi omitido
+- **Resultado em:** `fontes/2026-12-16-whatsapp-grupo.md`
+- **Call:** não saiu de manhã. O Guilherme perguntou às 14h11 se dava para conversar, o Lucas pediu 15 minutos (15h07) e chamou às 15h31 ("Bora"). O Guilherme mandou o link do Meet às 15h32. Pela sequência das mensagens, a call aconteceu entre 15h34 e cerca de 16h50, mas ninguém escreveu isso no grupo. O que foi conversado não está no grupo
+- **Site:** o Guilherme mandou ao Lucas o site de eventos (15h53), chamado por ele de "Site principal" (16h40), a página de orçamento e a da bio (16h40 e 16h41). Sem resposta escrita do Lucas sobre as páginas
+- **Fotos e vídeos:** o Guilherme mandou o e-mail guitrafegopago@gmail.com (16h42) e o Lucas respondeu com a pasta do Drive (16h48): "VOU ADICIONAR OS DE 2026 PRINCIPAL AQUI, FOTO E VIDEO". A rotina não abriu a pasta
+- **Pagamento:** o Guilherme mandou o link da Wise "do pagamento desse mês" e pediu aviso se precisar ajustar algo (16h50 e 16h51). Valor não dito no grupo. Sem confirmação do Lucas até o fim da coleta
+- **Decisões:** nenhuma escrita no grupo
+- **Próximo passo:** o Guilherme registrar o que ficou decidido na call. Esperar o Lucas completar a pasta com o material de 2026 e pagar dezembro. Seguem abertos: conferir pela API os 16 leads e se a campanha de orçamento pausou, formulário instantâneo para empresas e público aberto para mulheres nas campanhas de evento
+
 ### 2026-12-15 · Grupo de 14 e 15/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 14/12, 10h40, a 15/12, 07h58. Sem áudio e sem imagem
 - **Resultado em:** `fontes/2026-12-15-whatsapp-grupo.md`

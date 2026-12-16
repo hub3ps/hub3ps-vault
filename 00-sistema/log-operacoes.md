@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-16 · churrascodaelite · WhatsApp diário: grupo de 15/12 à tarde registrado (call pelo Meet às 15h32, sem decisões escritas no grupo; páginas do site enviadas ao Lucas; pasta de fotos e vídeos recebida; link da Wise de dezembro enviado, omitido da fonte); 4 tarefas atualizadas, 2 novas e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-16-whatsapp-grupo.md`
 - 2026-12-15 · hub3ps · Bio nova do guimiguel.site em prévia local, com duas chaves (cliente e consultoria) e formulário de consultoria; nada publicado · `04-clientes/hub3ps/site-guimiguel.md`
 - 2026-12-15 · agencia · Preço do site para negócio local baixou de R$ 750 para R$ 550, com R$ 50/mês mantidos (decisão do Guilherme) · `05-comercial/prospeccao/sites-locais.md`
 - 2026-12-15 · agencia · Oferta de site para negócio local definida (R$ 750 + R$ 50/mês, domínio incluso, resumo semanal) e limites de hospedagem comparados · `05-comercial/prospeccao/sites-locais.md`
