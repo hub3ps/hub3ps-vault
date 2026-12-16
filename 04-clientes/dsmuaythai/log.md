@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-16 · Prévia da LP com reserva pelo Gymdesk, para a reunião com o David
+- **O que fiz:** montei uma cópia da LP com calendário próprio, que lê os horários ao vivo do Gymdesk, e criei lá a agenda separada `Trial Classes (preview)`, com 4 turmas a partir de 04/01. Nada do David foi editado, e a LP no ar segue com o Calendly.
+- **Resultado em:** [[04-clientes/dsmuaythai/entregas/2026-11-30-proposta-trial-no-gymdesk|proposta de levar o trial para o Gymdesk]], seção "Prévia para a reunião"
+- **O que achei:** a página pode disparar os mesmos eventos que o Calendly mandava, o que evita mexer na campanha. O formulário do cartão é do Gymdesk e só muda de cor nas configurações dele.
+- **Próximo passo:** mostrar na reunião e decidir os pontos da pauta. Depois, manter ou apagar a agenda da prévia.
+
 ### 2026-12-16 · Teste do Gymdesk: reserva paga e aviso de conversão funcionaram
 - **O que fiz:** li na ajuda do Gymdesk como cobrar só de não aluno e mostrar a reserva só no widget, e refiz o teste para não tocar em nada que o David montou: agenda nova, uma aula de US$ 1, apagada no fim.
 - **Resultado em:** [[04-clientes/dsmuaythai/entregas/2026-11-30-proposta-trial-no-gymdesk|proposta de levar o trial para o Gymdesk]]

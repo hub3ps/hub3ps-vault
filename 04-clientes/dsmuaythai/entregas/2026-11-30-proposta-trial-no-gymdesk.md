@@ -70,10 +70,21 @@ Reserva cancelada com "Refund booking fees" marcado; lead, aula e agenda de test
 2. Corrigir o fuso da conta.
 3. Decidir se a falta do PayPal é aceitável.
 
+## Prévia para a reunião (16/12)
+**Página:** `clients/dsmuaythai/lps/trial-lp/index-gymdesk.html` no repo `agencia_marketing`, cópia da LP com a reserva pelo Gymdesk. Não publicada e não commitada: o `publicar-lp.py` só lê o `index.html`. Abre com duplo clique, no Chrome.
+- **Calendário nosso**, com a cara da LP: Adults, Teens e Kids, mês, dia e horário. Lê os horários e as vagas ao vivo do Gymdesk. O Gymdesk só aparece no passo de dados e cartão, já na aula escolhida (parâmetros `s` e `date`).
+- **Pixel:** a página dispara `invitee_event_type_page`, `invitee_select_day`, `invitee_select_time` e `invitee_meeting_scheduled`, os mesmos nomes do Calendly. Se a Meta aceitar esses eventos nas conversões atuais, a campanha não precisa trocar de otimização. Testado com pixel falso; falta conferir no Gerenciador de Eventos na migração.
+- **Limite do visual:** o formulário de dados e cartão é do Gymdesk e não aceita CSS nosso. Na prévia ele fica em cinza. Para ficar âmbar, trocar as cores em Website > Settings, com o OK do David.
+
+**Criado no Gymdesk para a prévia, ainda lá:** agenda `Trial Classes (preview)` (id 39273, só site / widget, avisos desligados), com 4 turmas de 10 aulas, a partir de 04/01/2027, 5 vagas, US$ 29,99 só para não aluno: Adults seg e qua às 9h e às 18h, Kids ter e qui às 17h, Teens ter e qui às 18h.
+- **Reserva real:** quem concluir o cartão paga US$ 29,99 de verdade. Na reunião, parar antes de "Confirm booking".
+- **O David vê** essas turmas na agenda dele em janeiro, na visão "All Schedules". Os alunos não.
+- **Ficou de fora** a terça às 19h, que o Calendly oferece hoje: na grade ela é Strength & Conditioning. Decidir com o David.
+
 ## Migração, se o teste passar
 1. **Gymdesk:** abrir para reserva só as aulas de iniciante que o Calendly oferece hoje, com limite de vagas de trial por aula. Ligar lembrete por e-mail e e-mail de falta. Configurar o número de SMS, que hoje não existe (o lembrete por SMS está ligado mas não sai). Criar 2 automações: quem foi recebe a oferta de matrícula; quem faltou recebe convite para remarcar.
 2. **LP:** trocar o popup do Calendly pelo widget e disparar `Schedule` no pixel.
-3. **Campanha:** trocar o evento de otimização de `invitee_meeting_scheduled` para o novo evento, no mesmo dia da troca da LP. O aprendizado recomeça. Só com o OK do Guilherme.
+3. **Campanha:** a LP nova dispara os mesmos nomes de evento do Calendly, então a ideia é não mexer na otimização. Conferir no Gerenciador de Eventos no dia da troca.
 4. **Hub:** `ferramentas/montar-hub.py` conta agendamento pelo Calendly. Passa a contar pelo Gymdesk ou pelo pixel.
 5. **Calendly:** manter umas 2 semanas para quem já agendou, depois cancelar.
 
