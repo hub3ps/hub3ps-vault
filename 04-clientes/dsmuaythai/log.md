@@ -14,7 +14,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **Etapa B feita:** o Guilherme reservou pagando US$ 1. O aviso de conversão chegou à página, a reserva e o lead entraram, e o e-mail de confirmação chegou.
 - **Problema novo:** a conta do Gymdesk está no fuso de Chicago; o convite de agenda do aluno sai 1 hora atrasado em Boston.
 - **Limpeza feita:** reserva cancelada com pedido de estorno; lead, aula e agenda de teste apagados. A grade do David está igual.
-- **Próximo passo:** o Guilherme confere o estorno de US$ 1 no cartão e leva ao David o pagamento manual, o fuso e o PayPal. Nada mudou no Calendly nem na campanha.
+- **Próximo passo:** o Guilherme leva os pontos pendentes à próxima reunião com o David, em vez de mandar por mensagem. Pauta em [[08-tarefas/notas/dsmuaythai - Reunião com o David Gymdesk no lugar do Calendly|tarefa da reunião]]. Nada mudou no Calendly nem na campanha.
 
 ### 2026-11-30 · Pesquisa do Gymdesk, o sistema novo do David
 - **O que fiz:** pesquisei se o Gymdesk substitui o Calendly no trial pago e o que ele acrescenta no controle (lembretes, faltas, funil até virar aluno, tracking no Meta).
