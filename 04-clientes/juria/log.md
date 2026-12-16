@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-16 · Leitura do m18 e roteiro do INST-VID-04
+- **Pedido (Guilherme, 16/12):** 4 criativos novos, 1 vídeo e 3 estáticos, adaptados de exemplos que ele manda, para aprovação da Isadora. Primeiro exemplo: um reel de concorrente, de lançamento de aplicativo.
+- **Leitura do m18 (02 a 15/12, API da Meta, por anúncio):** estático INST-B-01 com R$ 477,00, 15 contas criadas (R$ 31,80), 7 WhatsApp salvos e 2 pedidos de importação. Vídeo com locução com R$ 457,67, 11 contas (R$ 41,61), 6 WhatsApp salvos e 3 pedidos. Vídeo com música: R$ 9,71, nada. O estático é mais barato por conta; o vídeo leva uma parte maior até o fim do cadastro. Amostra pequena, sem vencedor. Recomendação: manter os dois no ar. O painel não separa escritórios com processos por anúncio. Falta atualizar o hub.
+- **Roteiro:** [[04-clientes/juria/criativos/roteiro-INST-VID-04]], v1, esperando o Guilherme.
+
 ### 2026-12-14 · Tela da OAB lida pessoa por pessoa desde 26/11
 - **Pedido (Guilherme, 14/12):** separar, desde 26/11, quem chegou na tela da OAB entre OAB encontrada, OAB com erro, pulou e abandonou, lendo lead por lead no painel, só leitura.
 - **O que fiz:** abri o diagnóstico de cada visita no Funil de cadastro do painel (senha digitada pelo Guilherme), sem nenhuma ação além de abrir e fechar a linha. Juntei as 51 visitas em 46 pessoas pelo e-mail. Cruzei quem pediu importação com a exportação de contatos por hash do e-mail. Resumo em `~/Documents/juria-exportacoes/2026-12-14/tela-oab-desde-2611.txt`, sem dado pessoal.
