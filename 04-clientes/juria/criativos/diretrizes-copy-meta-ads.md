@@ -37,7 +37,7 @@ principal.
 
 Dois eixos, alternando entre as 5 variações:
 
-- **Trial** — 14 dias grátis, sem cartão, todos os módulos liberados.
+- **Teste:** 7 dias grátis, sem cartão, todas as funcionalidades disponíveis (14 dias era a oferta antiga, até setembro de 2026).
 - **Autoridade** — Mobiletec, software house desde 1999, LGPD nativa.
 
 ## Formatos: sempre os três cortes

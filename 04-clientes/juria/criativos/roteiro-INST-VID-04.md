@@ -6,7 +6,7 @@ autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** vídeo montado em 16/12/2026, 40 segundos, esperando o Guilherme assistir. Vai para a Isadora só com o OK dele.
+**Status:** vídeo montado e aprovado pelo Guilherme em 16/12/2026, 40 segundos. Próximo passo: aprovação da Isadora.
 
 **Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v1.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
 

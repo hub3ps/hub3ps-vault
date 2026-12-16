@@ -6,7 +6,7 @@ autor: claude
 ---
 # Estáticos de dezembro de 2026
 
-**Status:** textos aprovados pelo Guilherme em 16/12/2026, com a condição de estarem 100% alinhados com o site novo. Artes feitas no mesmo dia, em três cortes, esperando ele olhar. Vai para a Isadora só com o OK dele.
+**Status:** textos aprovados pelo Guilherme em 16/12/2026, com a condição de estarem 100% alinhados com o site novo. Artes feitas e aprovadas por ele no mesmo dia, em três cortes. Próximo passo: aprovação da Isadora.
 
 **Arquivos:** `clients/juria/creatives/meta-ads/institucional/`, `INST-E-01_inst_ju_v1`, `INST-F-01_inst_jurisprudencia_v1` e `INST-G-01_inst_publicacao_v1`, cada um com `_4x5`, `_9x16` e `_191x1`. Gerador em `_fonte/dezembro-2026/gerar.py`.
 
