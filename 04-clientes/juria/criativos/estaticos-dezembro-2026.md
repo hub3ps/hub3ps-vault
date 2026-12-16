@@ -4,32 +4,33 @@ cliente: juria
 atualizado: 2026-12-16
 autor: claude
 ---
-# Estáticos de dezembro de 2026 · textos para aprovação
+# Estáticos de dezembro de 2026
 
-**Status:** v2, 16/12/2026, conferida frase por frase no produto a pedido do Guilherme, esperando ele aprovar o texto. Nenhuma arte feita. Depois dele, vai para a Isadora.
+**Status:** textos aprovados pelo Guilherme em 16/12/2026, com a condição de estarem 100% alinhados com o site novo. Artes feitas no mesmo dia, em três cortes, esperando ele olhar. Vai para a Isadora só com o OK dele.
+
+**Arquivos:** `clients/juria/creatives/meta-ads/institucional/`, `INST-E-01_inst_ju_v1`, `INST-F-01_inst_jurisprudencia_v1` e `INST-G-01_inst_publicacao_v1`, cada um com `_4x5`, `_9x16` e `_191x1`. Gerador em `_fonte/dezembro-2026/gerar.py`.
 
 **Referência interna, não citar em peça nenhuma:** quatro estáticos de um concorrente, mandados pelo Guilherme. Aproveitamos só a estrutura: título em duas partes com a segunda em cor, uma linha de apoio, uma função acontecendo num cartão, botão.
 
 ## INST-E-01 · A Jú responde (`inst_ju_v1`), fundo navy
-- **Título:** Advogado, qual prazo vence amanhã? **Pergunte para a Jú.**
-- **Apoio:** A secretária da sua equipe no WhatsApp responde sobre prazos, agenda e processos.
-- **Cartão (conversa):** "Jú, qual prazo vence amanhã?" / "Amanhã vence 1 prazo: contestação no processo de Carlos Mendes. Já está na sua agenda."
-- **Botão:** Começar agora. Ao lado: 7 dias grátis, sem cartão de crédito
-- **Rodapé:** A Jú vem incluída em todos os planos.
+- **Título:** Advogado, quais são seus prazos de hoje? **Pergunte para a Jú.**
+- **Apoio:** A secretária da equipe no WhatsApp: agenda do dia, prazos, processos e novos compromissos pelo seu celular.
+- **Cartão (conversa do site, palavra por palavra):** "Quais meus prazos de hoje?" / "Bom dia! Você tem 2 prazos hoje: Contestação, Silva x Banco Exemplo (responsável: Marcos); Recurso inominado, Souza x Construtora Exemplo (responsável: você)."
+- **Rodapé:** Em todos os planos, a Jú vem incluída. Conversa ilustrativa, com dados de exemplo.
 
-## INST-F-01 · Decisão com a origem (`inst_jurisprudencia_v1`), fundo claro
+## INST-F-01 · Decisão conferida (`inst_jurisprudencia_v1`), fundo claro
 - **Título:** Advogado, confira a decisão **antes de citar.**
-- **Apoio:** Pesquise jurisprudência por tribunal e assunto. Cada decisão vem com a indicação da origem, para você conferir.
-- **Cartão (busca):** "negativação indevida", TJSC, Buscar. Resultado: "Negativação indevida, TJSC", "Conferir na origem", "Vinculada ao processo"
-- **Botão:** Começar agora. Ao lado: 7 dias grátis, sem cartão de crédito
-- **Rodapé:** Pesquisa de jurisprudência em todos os planos.
+- **Apoio:** Pesquisa de jurisprudência por tribunal e assunto, com o resultado vinculado ao processo.
+- **Cartão (busca):** "Negativação indevida", TJSC, Buscar. "Decisão encontrada", "Página da decisão, para você conferir", "Resultado vinculado ao processo"
+- **Rodapé:** Pesquisa de jurisprudência nos quatro planos. Imagem ilustrativa, com dados de exemplo.
 
 ## INST-G-01 · Publicação com prazo sugerido (`inst_publicacao_v1`), fundo navy
 - **Título:** Chegou publicação? **O prazo já vem sugerido.**
-- **Apoio:** A IA resume o que a publicação pede e sugere o prazo. Você confere em vez de ler do zero.
-- **Cartão:** "Publicação recebida, 2ª Vara Cível de Blumenau", seta, "O que ela pede: apresentar contestação", "Prazo sugerido: 15 dias úteis", botão "Conferir"
-- **Botão:** Começar agora. Ao lado: 7 dias grátis, sem cartão de crédito
-- **Rodapé:** Sugestão da IA, para revisão do advogado.
+- **Apoio:** A IA diz o que ela pede e sugere o prazo correspondente. Você confere em vez de ler do zero.
+- **Cartão:** "Publicação recebida, 2ª Vara Cível de Blumenau", "O que ela pede: apresentar contestação", "Prazo sugerido: 15 dias úteis", "Conferir"
+- **Rodapé:** Conteúdo gerado por IA é sugestão e deve ser revisado por profissional habilitado. Imagem ilustrativa.
+
+**Botão das três:** "Começar teste grátis", o mesmo do site. Ao lado: "7 dias" e "Sem cartão de crédito".
 
 ## O que as referências prometem e o JurIA não pode prometer
 - **Mandar áudio para a Jú:** não há registro em `comercial/funcionalidades.md`. Perguntar à Isadora; se ela confirmar, vira uma versão do E-01.
@@ -37,22 +38,27 @@ autor: claude
 - **Anexar a peça e receber a jurisprudência:** não há registro. No lugar entrou a publicação com prazo sugerido, com a mesma estrutura de documento que vira resposta.
 - **Preço na arte:** fora, pela regra dos anúncios.
 
-## Conferência no produto (16/12)
+## Conferência com o site no ar (www.juria.app.br, 16/12)
 
-| Frase | Lastro |
+| Na arte | No site |
 |---|---|
-| A Jú responde prazos, agenda e processos, para a equipe | Site, página de WhatsApp, e revisão da Mobiletec de 21/10 |
-| "Jú, qual prazo vence amanhã?" e "Já está na sua agenda" | Mesmo diálogo do IG-VID-01 v7, que passou pela revisão da Isadora em 26/10 |
-| Jú em todos os planos | Site. São 80 mensagens por mês no Solo |
-| Pesquisa por tribunal e assunto, indicação da origem, vínculo ao processo | Texto da Mobiletec na revisão de 21/10 |
-| Jurisprudência em todos os planos | Site. No Solo, 100 buscas por mês; a Mobiletec pediu o limite fora dos cartões |
-| A IA diz o que a publicação pede e sugere o prazo, você confere | Site, com o verbo "sugere" pedido pela Mobiletec |
-| Sugestão de prazo em todos os planos | Tabela de planos |
-| 7 dias grátis, sem cartão | Site |
+| Conversa da Jú | Home, bloco de WhatsApp, texto da Mobiletec |
+| "secretária da equipe" | Home: "A Jú, secretária da equipe" |
+| "agenda do dia, prazos, processos e novos compromissos pelo seu celular" | Página de WhatsApp, cartão da Jú |
+| "Em todos os planos, a Jú vem incluída" | Home, rodapé do bloco |
+| "por tribunal e assunto, com o resultado vinculado ao processo" | Home e página de pesquisa |
+| "Página da decisão, para você conferir", "antes de citar" | Página de pesquisa: "indica a página de cada decisão, para você conferir antes de citar" |
+| "nos quatro planos" | Página de jurimetria, pergunta sobre jurisprudência |
+| "diz o que ela pede e sugere o prazo correspondente. Você confere em vez de ler do zero." | Home, bloco de IA |
+| "15 dias úteis" | Página de processos: sugere o prazo em dias úteis. O número é exemplo |
+| Aviso de IA | Versão curta do aviso que fecha o bloco de IA |
+| "Começar teste grátis", 7 dias, sem cartão | Botão e linha de apoio da home |
+
+Os títulos e o exemplo de busca são nossos, escritos em cima dessas frases.
 
 **Confirmar com a Isadora:** se o resumo da publicação por IA gasta créditos. O catálogo tem "Resumo curto (IA)" a 3 créditos e "Resumo completo (IA)" a 8, cobrados sempre, e está em aberto desde 14/10 se é esse resumo. A arte não diz que é grátis nem incluso.
 
-**Telas:** os cartões são ilustrativos, porque não temos print da tela de busca nem da de publicação. As artes levam "Imagem ilustrativa".
+**Telas:** os cartões são ilustrativos, porque não temos print da tela de busca nem da de publicação. As artes levam "ilustrativa" no rodapé.
 
 ## Produção
 Três cortes por peça: 4:5, 9:16 e 1.91:1. Inter, navy e ciano. Sem os arcos nos cantos, que o concorrente também usa.

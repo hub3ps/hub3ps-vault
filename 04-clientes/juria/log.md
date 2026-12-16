@@ -12,6 +12,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **Vídeo INST-VID-04:** roteiro e narração aprovados pelo Guilherme, vídeo montado (40s, 9:16, Bianca na ElevenLabs, duas tomadas). Roteiro e arquivo em [[04-clientes/juria/criativos/roteiro-INST-VID-04]]. Esperando ele assistir.
 - **Estáticos:** Guilherme mandou 4 referências de um concorrente. Textos de 3 peças em [[04-clientes/juria/criativos/estaticos-dezembro-2026]], esperando aprovação. Três promessas das referências ficaram de fora por não terem lastro no produto (áudio para a Jú, pesquisa ilimitada, anexar a peça).
 - **Conferência dos estáticos (pedido do Guilherme):** textos checados frase por frase no site, nos planos e na revisão da Mobiletec. Três ajustes na peça de jurisprudência e a hora do alerta no vídeo (08:00). Em aberto para a Isadora: se o resumo da publicação por IA gasta créditos.
+- **Ajustes e artes (Guilherme):** no vídeo, símbolo do WhatsApp e computador carregando desde o começo da fala. Textos dos estáticos aprovados com a condição de estarem 100% iguais ao site; cruzei com o site no ar e troquei a conversa da Jú, os dois apoios e o botão pelas frases de lá. Nove artes prontas (3 peças em 4:5, 9:16 e 1.91:1). Faltam o OK dele no visual, os textos do anúncio e o envio para a Isadora.
 - **Nada foi commitado nem enviado à Isadora.**
 
 ### 2026-12-14 · Tela da OAB lida pessoa por pessoa desde 26/11
