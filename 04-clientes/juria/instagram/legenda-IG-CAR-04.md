@@ -21,7 +21,7 @@ quando a função foi lançada. Pedido antigo dele (05/10, `funcionalidades.md`
 em navy, o inverso do IG-CAR-03, para os três posts novos não ficarem todos
 escuros no feed.
 
-**Status:** carrossel aprovado pelo Guilherme em 17/12/2026. Legenda em rascunho, vai para aprovação junto com as outras.
+**Status:** carrossel aprovado pelo Guilherme em 17/12/2026. Legenda aprovada pelo Guilherme no mesmo dia.
 
 ## Textos dos slides e de onde vêm (site no ar)
 

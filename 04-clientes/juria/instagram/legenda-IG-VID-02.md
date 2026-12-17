@@ -11,7 +11,7 @@ da publicação até o aviso; a legenda explica como o prazo é sugerido, deixa 
 ressalva de que a decisão é do advogado e puxa comentário. Fatos do site no ar,
 página Processos e prazos.
 
-**Status:** rascunho, falta a aprovação do Guilherme.
+**Status:** aprovada pelo Guilherme em 17/12/2026, junto com o vídeo.
 
 ---
 
