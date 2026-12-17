@@ -12,6 +12,15 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-17 · Grupo de 16/12 à noite, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 16/12, 17h52 a 21h34. Sem áudio e sem imagem. Nada omitido
+- **Resultado em:** `fontes/2026-12-17-whatsapp-grupo.md`
+- **Referência:** o Lucas mandou o post https://www.instagram.com/p/Dg7iykpMlJ6/ com "Anúncio do netao / Bom beef rodando aqui em PT" (17h52 e 17h53). A rotina não abriu o post
+- **"Feito ✅":** o Lucas escreveu só isso às 17h53, sem dizer a que se refere. Pode ser o pagamento de dezembro (link da Wise de 15/12, 16h50), a pasta de fotos ou outra coisa. Não conferido
+- **Texto do site:** o Lucas sugeriu trocar o começo da frase de abertura por algo como "o churrasco brasileiro que seus convidados não esquecem!!", porque a atual passa a impressão de ser só fogo de chão (18h02). Hoje o título da home de `eventos.churrascodaelite.pt` é "O fogo de chão que os seus convidados não esquecem." Ele listou os tipos de evento (eventos, casamentos, aniversários, empresarial e despedida de solteiro, este com "talvez") e os parceiros, num bloco "conte com nossos parceiros": bar móvel, wedding planner, transporte, montagem e desmontagem, aluguer de materiais, limpeza do local, staff para evento, aluguer de carros antigos e decoração. Disse que vai pôr a foto da parrilla na pasta do Drive
+- **Decisões:** o Guilherme aceitou os ajustes ("Perfeito, vou ajustar isso") e vai avisar o Lucas para ele conferir uma última vez (16/12, 21h34)
+- **Próximo passo:** ajustar o site com o texto do Lucas e mandar para a conferência final. Esperar a foto da parrilla. Confirmar o que foi o "Feito" e se dezembro está pago. Seguem abertos: registrar as decisões da call de 15/12, conferir pela API os 16 leads e se a campanha de orçamento pausou, formulário instantâneo para empresas e público aberto para mulheres nas campanhas de evento
+
 ### 2026-12-16 · Grupo de 15/12 à tarde, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 15/12, 14h11 a 16h51. Sem áudio e sem imagem. O link de pagamento da Wise foi omitido
 - **Resultado em:** `fontes/2026-12-16-whatsapp-grupo.md`
