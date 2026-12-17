@@ -6,6 +6,11 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-17 · Três posts do Instagram a partir da Jusfy, começando pelo vídeo do GPS
+- **Pedido (Guilherme, 17/12):** três posts para o Instagram, a partir de três posts da Jusfy: um vídeo e dois carrosséis ("Quer começar 2027 com o pé direito?" e um de novidade). O perfil tem pouco conteúdo, então os posts devem falar das funções do produto. O visual deve variar, porque os 4 posts do feed estão todos no papel bege, sem sair da identidade.
+- **IG-VID-02, o GPS:** roteiro aprovado ("advogar com tudo espalhado é tipo dirigir sem GPS"), tomada A da narração escolhida (Bianca, 655 créditos as duas tomadas). Vídeo montado: 45 s, fundo navy com grade de mapa, cartões no papel, rota ciano e legenda gravada. Frases do produto conferidas no site no ar. Roteiro em [[04-clientes/juria/instagram/roteiro-IG-VID-02]]. Legenda em rascunho em [[04-clientes/juria/instagram/legenda-IG-VID-02]]. Esperando o Guilherme assistir.
+- **Sem commit:** projeto do vídeo (`_video/src/ig-gps/`, `public/vo-ig-gps/`, trilha estendida) e o MP4 em `creatives/instagram/`.
+
 ### 2026-12-16 · Leitura do m18 e roteiro do INST-VID-04
 - **Pedido (Guilherme, 16/12):** 4 criativos novos, 1 vídeo e 3 estáticos, adaptados de exemplos que ele manda, para aprovação da Isadora. Primeiro exemplo: um reel de concorrente, de lançamento de aplicativo.
 - **Leitura do m18 (02 a 15/12, API da Meta, por anúncio):** estático INST-B-01 com R$ 477,00, 15 contas criadas (R$ 31,80), 7 WhatsApp salvos e 2 pedidos de importação. Vídeo com locução com R$ 457,67, 11 contas (R$ 41,61), 6 WhatsApp salvos e 3 pedidos. Vídeo com música: R$ 9,71, nada. O estático é mais barato por conta; o vídeo leva uma parte maior até o fim do cadastro. Amostra pequena, sem vencedor. Recomendação: manter os dois no ar. O painel não separa escritórios com processos por anúncio. Falta atualizar o hub.
