@@ -16,7 +16,7 @@ com uma tela cada e o slide de fechamento. Texto e visual são nossos.
 mapa, cartões no papel, e uma estrada ciano na altura do pé que continua de um
 slide para o outro, com uma parada numerada por função e o pino no fim.
 
-**Status:** carrossel e legenda em rascunho, falta a aprovação do Guilherme.
+**Status:** carrossel aprovado pelo Guilherme em 17/12/2026. Legenda em rascunho, vai para aprovação junto com as outras.
 Melhor publicar entre o fim de dezembro e o começo de janeiro.
 
 ## Textos dos slides e de onde vêm (site no ar)
