@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-17 · Ajustes do Lucas no site de eventos
+- **O que:** apliquei e publiquei em `eventos.churrascodaelite.pt` os ajustes pedidos no grupo em 16/12, 18h02. Título da home: "O churrasco brasileiro que os seus convidados não esquecem." O texto acima do título passou de "Churrasco brasileiro · Portugal" para "Eventos em todo o Portugal", para não repetir. Os tipos de evento (topo da home e do orçamento, faixa de fotos, "Para cada ocasião" e descrições) ficaram: casamentos, aniversários, eventos de empresa, despedidas de solteiro e outros eventos. O bloco "E ainda" virou "E ainda, conte com os nossos parceiros", com os 9 serviços da lista dele. A mesa de entradas, que é deles, foi para o texto de "Menu à sua medida"
+- **Resultado em:** `clients/churrascodaelite/site/` (`src/pages/index.astro`, `src/pages/orcamento.astro`, `src/data/site.ts`, `secoes/Servicos.astro`, `secoes/Filme.astro`, `schema.ts`, `llms.txt.ts`, `global.css`). Conferido no desktop e a 375 px. Sem commit
+- **Decisões:** batizados saíram do texto das páginas e seguem só como opção no formulário. Parceiros ficam fora do schema, porque não são oferta própria. O formulário continua com bar móvel, mesa de entradas e decoração
+- **Próximo passo:** trocar a foto da parrilla quando o Lucas subir na pasta do Drive. A pasta ainda aparecia vazia pelo conector em 17/12. Mandar o site para o Lucas conferir uma última vez
+
 ### 2026-12-17 · Grupo de 16/12 à noite, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 16/12, 17h52 a 21h34. Sem áudio e sem imagem. Nada omitido
 - **Resultado em:** `fontes/2026-12-17-whatsapp-grupo.md`
