@@ -8,7 +8,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 
 ### 2026-12-17 · Três posts do Instagram a partir da Jusfy, começando pelo vídeo do GPS
 - **Pedido (Guilherme, 17/12):** três posts para o Instagram, a partir de três posts da Jusfy: um vídeo e dois carrosséis ("Quer começar 2027 com o pé direito?" e um de novidade). O perfil tem pouco conteúdo, então os posts devem falar das funções do produto. O visual deve variar, porque os 4 posts do feed estão todos no papel bege, sem sair da identidade.
-- **IG-VID-02, o GPS:** roteiro aprovado ("advogar com tudo espalhado é tipo dirigir sem GPS"), tomada A da narração escolhida (Bianca, 655 créditos as duas tomadas). Vídeo montado: 45 s, fundo navy com grade de mapa, cartões no papel, rota ciano e legenda gravada. Frases do produto conferidas no site no ar. Roteiro em [[04-clientes/juria/instagram/roteiro-IG-VID-02]]. Legenda em rascunho em [[04-clientes/juria/instagram/legenda-IG-VID-02]]. Esperando o Guilherme assistir.
+- **IG-VID-02, o GPS:** roteiro aprovado ("advogar com tudo espalhado é tipo dirigir sem GPS"), tomada A da narração escolhida (Bianca, 655 créditos as duas tomadas). Vídeo montado: 45 s, fundo navy com grade de mapa, cartões no papel, rota ciano e legenda gravada. Frases do produto conferidas no site no ar. Roteiro em [[04-clientes/juria/instagram/roteiro-IG-VID-02]]. Legenda em rascunho em [[04-clientes/juria/instagram/legenda-IG-VID-02]]. **Vídeo aprovado pelo Guilherme (17/12).** A legenda vai para aprovação junto com os carrosséis.
 - **Sem commit:** projeto do vídeo (`_video/src/ig-gps/`, `public/vo-ig-gps/`, trilha estendida) e o MP4 em `creatives/instagram/`.
 
 ### 2026-12-16 · Leitura do m18 e roteiro do INST-VID-04

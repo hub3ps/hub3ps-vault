@@ -6,7 +6,7 @@ autor: claude
 ---
 # Roteiro · IG-VID-02, o GPS (prazos e publicações)
 
-**Aprovado pelo Guilherme em 17/12/2026.** Primeiro dos três posts de
+**Roteiro, narração (tomada A) e vídeo v1 aprovados pelo Guilherme em 17/12/2026.** Primeiro dos três posts de
 dezembro, feitos a partir de três posts da Jusfy para diversificar o feed. Os
 outros dois são carrosséis: "Quer começar 2027 com o pé direito?" e um de
 novidade.
