@@ -19,3 +19,5 @@ O site único (protótipo em `agencia_marketing/clients/churrascodaelite/site/`)
 17/12: em 16/12, 18h02, o Lucas disse que vai adicionar a foto da parrilla na pasta do Drive, para o site. Segue em aguardando. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-17-whatsapp-grupo|2026-12-17-whatsapp-grupo]].
 
 18/12: em 17/12, 19h15, o Guilherme pediu ao Lucas as fotos mais recentes na pasta. O Lucas respondeu às 20h36: "Carreguei mais foto e vídeo lá". Passa a a-fazer: abrir a pasta, ver se a foto da parrilla veio, conferir a resolução e trocar em `src/assets/fotos/` e `src/data/fotos.ts`. A rotina não abriu a pasta. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-18-whatsapp-grupo|2026-12-18-whatsapp-grupo]].
+
+18/12, sessão do Claude: pasta aberta, com 70 fotos e 5 vídeos, em resolução alta. A parrilla foi trocada pela IMG_3091 e está no ar. Falta escolher e trocar as restantes: a abertura da home continua com a foto antiga. Candidatas no log do cliente.

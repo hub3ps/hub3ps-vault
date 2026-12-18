@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-18 · Foto da parrilla, loja fora e texto em português de Portugal
+- **O que:** publiquei em `eventos.churrascodaelite.pt` os três pedidos do áudio do Lucas de 18/12, 10h04, com o OK do Guilherme. (1) A foto da parrilla com ananás deu lugar à IMG_3091 da pasta do Drive (`12hX_K8whGbVKbcLnmEfwBWB0djSDhpw2`, partilhada em 18/12), recortada. (2) A loja saiu do menu, do rodapé, da home, da bio e do `llms.txt`, e `/loja` redireciona para a home (temporário). (3) Textos revistos: "dobram o faturamento" passou a "duplicam a faturação", "junto com" a "em conjunto com", "na lenha" a "a lenha", entre outros
+- **Resultado em:** `clients/churrascodaelite/site/` (`src/assets/fotos/parrilla.jpg`, `src/data/`, `src/pages/`, `secoes/Mais.astro`, `global.css`, `vercel.json`, README). Conferido no desktop, a 375 px e no ar. Sem commit
+- **Decisões:** o Lucas não disse o ficheiro da foto; a IMG_3091 foi escolha do Claude, aprovada pelo Guilherme. O bloco "Mais do Churrasco da Elite" da home ficou só com a formação. Para a loja voltar, a página está no commit `8604d0f`. O nome do curso, "Faturando com Churrasco", e as opiniões do Google não foram alterados
+- **Próximo passo:** o Guilherme avisar o Lucas para a conferência final. A pasta tem outras fotos para o site (buffet IMG_3837, equipa IMG_7895, entradas IMG_3080 a 3087); fotos com noivos ou convidados precisam de autorização
+
 ### 2026-12-18 · Grupo de 17/12 à noite, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 17/12, 19h15 a 20h36. Sem áudio e sem imagem. Nada omitido
 - **Resultado em:** `fontes/2026-12-18-whatsapp-grupo.md`
