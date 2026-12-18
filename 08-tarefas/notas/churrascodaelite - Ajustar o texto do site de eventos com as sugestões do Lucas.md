@@ -1,6 +1,7 @@
 ---
 title: "Ajustar o texto do site de eventos com as sugestões do Lucas e mandar para a conferência final"
-status: a-fazer
+status: feito
+completedDate: 2026-12-17
 cliente: churrascodaelite
 tags:
   - task
@@ -17,3 +18,5 @@ Em 16/12, 18h02, o Lucas pediu no grupo, para o site `eventos.churrascodaelite.p
 - **Foto da parrilla:** o Lucas vai pôr na pasta do Drive ([[churrascodaelite - Fotos em alta resolução para o site]])
 
 O Guilherme respondeu "Perfeito, vou ajustar isso e te aviso quando estiver ok", "Pra você conferir uma última vez" (21h34). A edição do código pode ser do Claude; a revisão e o aviso ao Lucas são do Guilherme. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-17-whatsapp-grupo|2026-12-17-whatsapp-grupo]].
+
+18/12: os ajustes foram aplicados e publicados em 17/12 (ver o log do cliente). Às 19h15 o Guilherme avisou o Lucas no grupo que o site "já está com os ajustes" e que só falta ele subir as fotos mais recentes na pasta do Drive. O Lucas não comentou o texto até a coleta de 18/12. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-18-whatsapp-grupo|2026-12-18-whatsapp-grupo]].

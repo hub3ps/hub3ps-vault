@@ -12,6 +12,15 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-18 · Grupo de 17/12 à noite, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 17/12, 19h15 a 20h36. Sem áudio e sem imagem. Nada omitido
+- **Resultado em:** `fontes/2026-12-18-whatsapp-grupo.md`
+- **Site:** o Guilherme avisou o Lucas que o site de eventos "já está com os ajustes" e que só falta ele subir as fotos mais recentes na pasta do Drive (19h15). O Lucas: "Carreguei mais foto e vídeo lá" (20h36). Ele não comentou o texto
+- **Cartão:** o Guilherme avisou que "O cartão dos anúncios está sem saldo também" (19h36). Sem resposta do Lucas sobre isso. Não conferido pela API se a CA01 parou de entregar
+- **Promessa:** o Guilherme disse que em 18/12 passa um resumo de quanto se gasta por dia e dos resultados da semana (19h36)
+- **Decisões:** nenhuma nova
+- **Próximo passo:** puxar da API o gasto diário e os resultados da semana e rascunhar o resumo de 18/12. Abrir a pasta do Drive, ver se a foto da parrilla veio e trocar as fotos do site. Esperar o Lucas pôr saldo no cartão. Seguem abertos: confirmar se dezembro está pago, registrar as decisões da call de 15/12, conferir pela API os 16 leads e se a campanha de orçamento pausou
+
 ### 2026-12-17 · Ajustes do Lucas no site de eventos
 - **O que:** apliquei e publiquei em `eventos.churrascodaelite.pt` os ajustes pedidos no grupo em 16/12, 18h02. Título da home: "O churrasco brasileiro que os seus convidados não esquecem." O texto acima do título passou de "Churrasco brasileiro · Portugal" para "Eventos em todo o Portugal", para não repetir. Os tipos de evento (topo da home e do orçamento, faixa de fotos, "Para cada ocasião" e descrições) ficaram: casamentos, aniversários, eventos de empresa, despedidas de solteiro e outros eventos. O bloco "E ainda" virou "E ainda, conte com os nossos parceiros", com os 9 serviços da lista dele. A mesa de entradas, que é deles, foi para o texto de "Menu à sua medida"
 - **Resultado em:** `clients/churrascodaelite/site/` (`src/pages/index.astro`, `src/pages/orcamento.astro`, `src/data/site.ts`, `secoes/Servicos.astro`, `secoes/Filme.astro`, `schema.ts`, `llms.txt.ts`, `global.css`). Conferido no desktop e a 375 px. Sem commit

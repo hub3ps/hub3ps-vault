@@ -1,0 +1,13 @@
+---
+title: "Mandar ao Lucas o resumo do gasto por dia e dos resultados da semana"
+status: a-fazer
+cliente: churrascodaelite
+due: 2026-12-18
+tags:
+  - task
+  - trafego-pago
+dateCreated: 2026-12-18T08:15:00.000-03:00
+autor: claude
+---
+
+Em 17/12, 19h36, o Guilherme prometeu no grupo: "Amanhã vou passar um resumo de quanto estamos gastando por dia e com os resultados dessa semana". Ou seja, 18/12. O Claude puxa os números da CA01 `1295259920836612` pela API (gasto diário, leads da `Leads | Frio | Orçamento eventos`, seguidores da `Seguidores | Frio | Perfil`) e rascunha a mensagem; o Guilherme revisa e envia. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-18-whatsapp-grupo|2026-12-18-whatsapp-grupo]].

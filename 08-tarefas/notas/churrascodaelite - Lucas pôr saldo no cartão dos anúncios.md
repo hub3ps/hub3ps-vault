@@ -1,0 +1,12 @@
+---
+title: "Lucas pôr saldo no cartão da conta de anúncios"
+status: aguardando-cliente
+cliente: churrascodaelite
+tags:
+  - task
+  - trafego-pago
+dateCreated: 2026-12-18T08:15:00.000-03:00
+autor: claude
+---
+
+Em 17/12, 19h36, o Guilherme avisou no grupo: "O cartão dos anúncios está sem saldo também." Até a coleta de 18/12 o Lucas não respondeu sobre o cartão. Não conferido pela API se a CA01 `1295259920836612` está com pagamento pendente ou com entrega parada. Histórico: a CA01 já travou por pagamento em 21 e 22/11, em 30/11 e antes de 12/12. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-18-whatsapp-grupo|2026-12-18-whatsapp-grupo]].
