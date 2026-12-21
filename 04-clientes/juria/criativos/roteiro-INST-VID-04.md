@@ -6,9 +6,9 @@ autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** v2 em produção desde 21/12/2026, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]). Telas prontas, esperando a locução nova. A v1, de 40 segundos, foi aprovada pelo Guilherme em 16/12.
+**Status:** v2 montada em 21/12/2026, 42 segundos, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]) e locução nova (tomada 1 de duas, 573 créditos). Esperando o Guilherme assistir. A v1, de 40 segundos, foi aprovada pelo Guilherme em 16/12.
 
-**Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v1.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
+**Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v2.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
 
 **O que entrou além do roteiro:** respiro entre as frases, sem mexer na voz; na conversa, "Prazos: 1 vence amanhã", para responder à pergunta do começo; segundo alerta, de prazo, na tela bloqueada; "A Jú já vem incluída" embaixo do botão (tela de ativação do produto e site); trilha baixa e efeitos.
 
