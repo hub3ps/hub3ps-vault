@@ -1,21 +1,21 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-12-16
+atualizado: 2026-12-21
 autor: claude
 ---
 # Textos de anúncio · criativos de dezembro de 2026
 
-**Status:** v1, 16/12/2026, no hub para a aprovação da Mobiletec, em https://juria.hub3ps.com/anuncios (pedido do Guilherme, em vez de mandar a pasta). Criativos já aprovados por ele. Campanha, conjunto e UTM ainda não definidos; nada foi criado na Meta.
+**Status:** v2, 21/12/2026, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]): mudam os textos 2 e 4 do VID-04 e os textos 1 e 2 do F-01. O E-01 foi aprovado sem ajustes. As 5 opções de título e de descrição continuam (Guilherme). A v1, de 16/12, foi ao hub para a aprovação da Mobiletec, em https://juria.hub3ps.com/anuncios (pedido do Guilherme, em vez de mandar a pasta). Criativos já aprovados por ele. Campanha, conjunto e UTM ainda não definidos; nada foi criado na Meta.
 
 Promessas conferidas no site no ar em 16/12. Sem preço, pela regra dos anúncios. Títulos e descrições iguais nos quatro.
 
 ## INST-VID-04 · Vídeo: a Jú no WhatsApp
 
 1. A Jú é a secretária da equipe: agenda do dia, prazos, processos e novos compromissos, direto no seu WhatsApp. *(109)*
-2. Entre uma audiência e outra, pergunte "como está meu dia?" e receba a pauta pelo celular. *(89)*
+2. Entre uma audiência e outra, pergunte "como está meu dia?" e receba seus prazos e compromissos pelo celular. *(108)*
 3. Leva 1 minuto para conectar, e só o número vinculado tem acesso. A Jú vem incluída em todos os planos do JurIA. *(111)*
-4. O alerta de prazos chega no início do dia, sem você precisar abrir o computador. *(80)*
+4. Programe a Jú e receba o alerta de prazos no início do dia, sem precisar abrir o computador. *(92)*
 5. A Jú responde com os dados do seu escritório. Teste o JurIA por 7 dias, sem cartão de crédito. *(94)*
 
 ## INST-E-01 · Estático: prazos de hoje com a Jú
@@ -28,8 +28,8 @@ Promessas conferidas no site no ar em 16/12. Sem preço, pela regra dos anúncio
 
 ## INST-F-01 · Estático: pesquisa de jurisprudência
 
-1. A pesquisa do JurIA indica a página de cada decisão, para você conferir antes de levar para a peça. *(99)*
-2. A decisão que você encontrou fica vinculada ao processo, e não perdida em outra aba. *(84)*
+1. A pesquisa do JurIA traz a fonte oficial de cada julgado, para você conferir antes de levar para a peça. *(104)*
+2. O julgado que você encontrou fica salvo no sistema, e não perdido em outra aba. *(79)*
 3. Jurisprudência e precedentes qualificados no mesmo sistema em que estão os seus processos. *(90)*
 4. Busque por tribunal e assunto sem sair do sistema em que você acompanha processos e prazos. *(91)*
 5. A pesquisa de jurisprudência está nos quatro planos do JurIA. Teste por 7 dias, sem cartão de crédito. *(102)*

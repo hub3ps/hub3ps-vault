@@ -103,7 +103,13 @@ Os dois partem do que já trouxe assinatura.
 - A verba está em R$ 46 por dia desde 17/12. Antes eram R$ 64. **Nossa sugestão:** manter durante o recesso e subir depois da importação corrigida.
 - Quatro anúncios novos: `juria.hub3ps.com/anuncios`
 - Três posts do Instagram: `juria.hub3ps.com/instagram`
-- **Três dúvidas para a Isadora:** o resumo da publicação por IA gasta créditos? A Jú entende áudio? Ela ainda se ativa em Configurações > Integrações?
+- **Já ajustados com a revisão da Isadora de 21/12.** O anúncio dos prazos com a Jú foi aprovado sem ajustes.
+- **Confirmar com a Isadora, porque o site diz o contrário da revisão dela:**
+  1. O alerta de prazos da Jú é automático ou só chega se o advogado programar? O site diz que é automático.
+  2. A Jú manda ou responde sobre publicações e intimações? O site diz "agenda do dia, prazos e intimações".
+  3. O resultado da pesquisa de jurisprudência fica vinculado ao processo ou só salvo na aba Julgados salvos? O site diz que fica vinculado ao caso.
+  - Se ela confirmar, corrigimos o site e o vídeo do GPS, que mostra o aviso da Jú chegando sozinho.
+- **Outras dúvidas:** o resumo da publicação por IA gasta créditos? A Jú entende áudio? Ela ainda se ativa em Configurações > Integrações?
 
 ### 6. Fechamento (5 min)
 - Repassar responsável e data de cada item.
@@ -128,6 +134,7 @@ Preencher com a gravação, na mesma ordem da pauta.
 | 4. Teste 2, WhatsApp antes da OAB | | | | |
 | 5. Verba no recesso | | | | |
 | 5. Anúncios e posts | | | | |
+| 5. Dúvidas do produto (Jú e jurisprudência) | | | | |
 
 **Ficou de fora ou para a próxima:**
 

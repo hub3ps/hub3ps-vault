@@ -1,14 +1,14 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-12-16
+atualizado: 2026-12-21
 autor: claude
 ---
 # Estáticos de dezembro de 2026
 
-**Status:** textos aprovados pelo Guilherme em 16/12/2026, com a condição de estarem 100% alinhados com o site novo. Artes feitas e aprovadas por ele no mesmo dia, em três cortes. Próximo passo: aprovação da Isadora.
+**Status:** textos aprovados pelo Guilherme em 16/12/2026, com a condição de estarem 100% alinhados com o site novo. Artes feitas e aprovadas por ele no mesmo dia, em três cortes. **Revisão da Isadora em 21/12** ([[2026-12-21-revisao-isadora-anuncios]]): E-01 aprovado na v1; F-01 e G-01 refeitos na v2.
 
-**Arquivos:** `clients/juria/creatives/meta-ads/institucional/`, `INST-E-01_inst_ju_v1`, `INST-F-01_inst_jurisprudencia_v1` e `INST-G-01_inst_publicacao_v1`, cada um com `_4x5`, `_9x16` e `_191x1`. Gerador em `_fonte/dezembro-2026/gerar.py`.
+**Arquivos:** `clients/juria/creatives/meta-ads/institucional/`, `INST-E-01_inst_ju_v1`, `INST-F-01_inst_jurisprudencia_v2` e `INST-G-01_inst_publicacao_v2`, cada um com `_4x5`, `_9x16` e `_191x1`. Gerador em `_fonte/dezembro-2026/gerar.py`.
 
 **Referência interna, não citar em peça nenhuma:** quatro estáticos de um concorrente, mandados pelo Guilherme. Aproveitamos só a estrutura: título em duas partes com a segunda em cor, uma linha de apoio, uma função acontecendo num cartão, botão.
 
@@ -18,16 +18,16 @@ autor: claude
 - **Cartão (conversa do site, palavra por palavra):** "Quais meus prazos de hoje?" / "Bom dia! Você tem 2 prazos hoje: Contestação, Silva x Banco Exemplo (responsável: Marcos); Recurso inominado, Souza x Construtora Exemplo (responsável: você)."
 - **Rodapé:** Em todos os planos, a Jú vem incluída. Conversa ilustrativa, com dados de exemplo.
 
-## INST-F-01 · Decisão conferida (`inst_jurisprudencia_v1`), fundo claro
+## INST-F-01 · Decisão conferida (`inst_jurisprudencia_v2`), fundo claro
 - **Título:** Advogado, confira a decisão **antes de citar.**
-- **Apoio:** Pesquisa de jurisprudência por tribunal e assunto, com o resultado vinculado ao processo.
-- **Cartão (busca):** "Negativação indevida", TJSC, Buscar. "Decisão encontrada", "Página da decisão, para você conferir", "Resultado vinculado ao processo"
+- **Apoio:** Pesquisa de jurisprudência por tribunal, com a ementa e a fonte oficial de cada julgado.
+- **Cartão (busca, com os nomes da tela real):** "Negativação indevida", TJSC, Pesquisar. "TJSC · 10 julgado(s)", "Apelação Cível", "Fonte oficial", "Ementa · Salvar"
 - **Rodapé:** Pesquisa de jurisprudência nos quatro planos. Imagem ilustrativa, com dados de exemplo.
 
-## INST-G-01 · Publicação com prazo sugerido (`inst_publicacao_v1`), fundo navy
+## INST-G-01 · Publicação com prazo sugerido (`inst_publicacao_v2`), fundo navy
 - **Título:** Chegou publicação? **O prazo já vem sugerido.**
 - **Apoio:** A IA diz o que ela pede e sugere o prazo correspondente. Você confere em vez de ler do zero.
-- **Cartão:** "Publicação recebida, 2ª Vara Cível de Blumenau", "O que ela pede: apresentar contestação", "Prazo sugerido: 15 dias úteis", "Conferir"
+- **Cartão:** "Publicação recebida, 2ª Vara Cível de Blumenau", "O que ela pede: apresentar contestação", "Prazo sugerido: 15 dias", "Conferir"
 - **Rodapé:** Conteúdo gerado por IA é sugestão e deve ser revisado por profissional habilitado. Imagem ilustrativa.
 
 **Botão das três:** "Começar teste grátis", o mesmo do site. Ao lado: "7 dias" e "Sem cartão de crédito".
@@ -38,7 +38,7 @@ autor: claude
 - **Anexar a peça e receber a jurisprudência:** não há registro. No lugar entrou a publicação com prazo sugerido, com a mesma estrutura de documento que vira resposta.
 - **Preço na arte:** fora, pela regra dos anúncios.
 
-## Conferência com o site no ar (www.juria.app.br, 16/12)
+## Conferência com o site no ar (www.juria.app.br, 16/12), da v1
 
 | Na arte | No site |
 |---|---|

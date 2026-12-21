@@ -1,12 +1,12 @@
 ---
 tipo: cliente-doc
 cliente: juria
-atualizado: 2026-12-16
+atualizado: 2026-12-21
 autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** vídeo montado e aprovado pelo Guilherme em 16/12/2026, 40 segundos. Próximo passo: aprovação da Isadora.
+**Status:** v2 em produção desde 21/12/2026, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]). Telas prontas, esperando a locução nova. A v1, de 40 segundos, foi aprovada pelo Guilherme em 16/12.
 
 **Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v1.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
 
@@ -26,13 +26,13 @@ autor: claude
 |---|---|---|
 | 1 | Advogado, quantas vezes você já abriu o WhatsApp hoje? | A frase é digitada na tela, fundo claro |
 | 2 | Cliente, grupo do escritório, áudio de três minutos. | Três avisos de WhatsApp caem e empilham |
-| 3 | Mas pra saber o prazo de amanhã, ainda precisa ligar o computador? | Os avisos somem e fica só a pergunta |
-| 4 | Com a Jú, não. Ela é a secretária da sua equipe no JurIA, e atende no WhatsApp. | Retrato da Jú entra e vira o topo da conversa no celular |
-| 5 | Pergunte como está o seu dia, e ela responde com a pauta, os prazos e as publicações. | Mensagem digitada, Jú responde com o resumo do dia |
+| 3 | Mas, pra saber o prazo de amanhã, ainda precisa ligar o computador? | Os avisos somem e fica só a pergunta |
+| 4 | Com a Jú, não. Ela é a secretária da sua equipe no JurIA, direto no seu WhatsApp. | Retrato da Jú entra e vira o topo da conversa no celular |
+| 5 | Pergunte como está o seu dia, e ela responde com seus prazos, audiências e compromissos. | Mensagem digitada, Jú responde com prazos, audiências e compromissos |
 | 6 | Peça uma reunião, e ela marca na agenda. | Pedido na conversa e o compromisso aparece marcado |
-| 7 | Tem audiência ou prazo? O alerta chega sozinho. | Tela bloqueada, alerta da Jú chega |
+| 7 | Programe uma vez, e todo dia ela te manda os prazos. | O alerta diário é ligado uma vez; na tela bloqueada, os dias passam e a mensagem da Jú chega às 08:00 |
 | 8 | Sem baixar mais um aplicativo. | Três palavras: Pergunte. Agende. Consulte. |
-| 9 | Teste o JurIA grátis por sete dias, sem cartão de crédito. | Botão com clique e cartão final: logo e www.juria.app.br |
+| 9 | Teste o JurIA grátis por sete dias, sem cartão de crédito. | Botão com clique, "Jú incluída em todos os planos*" com o rodapé do limite de mensagens, e cartão final: logo e www.juria.app.br |
 
 ## Produção
 - 9:16, 1080×1920, Remotion, com legenda na tela (boa parte assiste sem som).
