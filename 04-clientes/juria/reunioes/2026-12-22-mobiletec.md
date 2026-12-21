@@ -4,59 +4,64 @@ cliente: juria
 data: 2026-12-22
 hora: "10:30 às 11:30"
 participantes: [Guilherme, Mobiletec]
-status: pauta em revisão
+status: pauta em revisão, v2
 autor: claude
 ---
 # Reunião 2026-12-22 · Mobiletec
 
-Documento interno, não vai para o hub. Dados até 20/12: Meta, painel de marketing e histórico de e-mails lidos em 21/12. Os gráficos estão em `juria.hub3ps.com`.
+Documento interno, não vai para o hub. Dados até 20/12: Meta, painel de marketing, histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
 
 ## Objetivo
-Sair da reunião com quatro definições:
-1. Como resolver a importação acima de 50 processos, com data.
-2. Se o onboarding novo fica como está.
+Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repetir isso em escala. Sair com:
+1. Data para corrigir a importação acima de 50 processos.
+2. Dois testes para ampliar o que deu certo, com responsável.
 3. A verba dos anúncios durante o recesso.
-4. O que entra em teste até a próxima reunião, com responsável.
 
 ## Pauta
 
 | Hora | Assunto | O que precisa sair |
 |---|---|---|
-| 10:30 | 1. O que combinamos em 24/11 | Só confirmar |
-| 10:35 | 2. Resultado do período | Todos com o mesmo retrato |
-| 10:40 | 3. Importação de processos | Causa, correção e data |
-| 11:00 | 4. WhatsApp e assinaturas | O que manter no contato da Isadora |
-| 11:10 | 5. Anúncios no recesso | Verba até a volta |
-| 11:15 | 6. Aprovações | Sim ou ajuste em cada peça |
-| 11:20 | 7. Próximos testes e fechamento | Dois testes, responsáveis, datas e próxima reunião |
+| 10:30 | 1. Resultado do período | Todos com o mesmo retrato |
+| 10:35 | 2. O que deu certo em dezembro | Concordar no que vamos repetir |
+| 10:45 | 3. O que precisa ser feito | Responsável e data de cada item |
+| 11:05 | 4. Próximos testes | Aprovar ou ajustar os dois |
+| 11:15 | 5. Anúncios no recesso e aprovações | Verba, 4 anúncios e 3 posts |
+| 11:25 | 6. Fechamento | Prazos e próxima reunião |
 
-### 1. O que combinamos em 24/11 (5 min)
-- Onboarding novo, com o WhatsApp no fim: no ar desde 26/11.
-- Contato da Isadora pelo WhatsApp: em teste desde 01/12.
-- Importação como evento na Meta e no GA4: no ar, mas mede o pedido, não o resultado.
-- **Perguntar:** como está a gravação com o profissional?
-
-### 2. Resultado do período (5 min)
-- **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três usam o sistema e têm processos: 174, 70 e 32.
-- **Cadastro:** desde o onboarding novo, 64% de quem chega à tela da OAB passa dela. Antes eram 44%.
+### 1. Resultado do período (5 min)
+- **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três têm processos no sistema e voltaram a usar na semana passada.
+- **Cadastro:** com o onboarding novo, 64% de quem chega à tela da OAB passa dela. Antes eram 44%.
 - **Anúncios:** 155 contas criadas a R$ 51,45 desde o início, dentro da meta de R$ 100. A última semana foi fraca: 8 contas a R$ 50,36, contra 16 a R$ 30,58.
 
-### 3. Importação de processos (20 min) · o assunto principal
-**O que vimos**
-- Desde 26/11, **12 de 54 escritórios importaram** e receberam o e-mail "Seus N processos já estão no JurIA". Só 5 têm processos no painel.
-- A diferença está no tamanho. Com até 50 processos, a carteira aparece. Com mais de 50, ficou zerada.
-- Contando um de 25/11, foram 11 importações acima de 50. Três carteiras apareceram entre 14 e 21/12, com 202, 139 e 70 processos. **Oito seguem com zero.**
-- O teste grátis tem limite de 50 processos. Nossa hipótese é que a importação maior não entra. Falta confirmar.
+### 2. O que deu certo em dezembro (10 min)
 
-**Por que importa:** quem tem mais processos é o melhor cliente para o JurIA, e é quem encontra o sistema vazio.
+| O que fizemos | O que mostrou |
+|---|---|
+| **Apresentação da Isadora** | 4 desde 30/11, e 3 viraram assinatura |
+| **WhatsApp depois do cadastro** | Dos 24 primeiros leads, 7 responderam, 2 foram para a apresentação e os 2 assinaram |
+| **Onboarding novo** | Todo cadastro completo deixa o WhatsApp: 32 desde 26/11, contra 1 antes |
 
-**Perguntas**
-1. O limite de 50 do teste barra a importação inteira?
-2. O que mudou entre 14 e 21/12, quando três carteiras apareceram?
-3. Dá para liberar os oito e reabrir o teste deles?
-4. Por que o e-mail "já importou seus processos?" vai para quem já importou? Foram 12 de 13.
+**Quem é o lead bom: o que informa a OAB.** Dos 32 que deixaram o WhatsApp desde 26/11:
 
-**Nossa sugestão:** no teste, a carteira entra inteira, e o limite vale na hora de assinar. Depois da liberação, a Isadora chama os oito pelo WhatsApp.
+| | Importaram | Voltaram em 3 dias ou mais | Assinaram |
+|---|---|---|---|
+| 13 com OAB | 12 | 6 | 2 |
+| 19 sem OAB | 0 | 1 | 0 |
+
+- **O caminho que vende:** OAB, WhatsApp, apresentação, assinatura.
+- **Onde ele estreita:** só 2 dos 13 com OAB tiveram apresentação, e os 2 assinaram.
+- **Perguntar à Isadora:** o que levou as três pessoas a assinar? O que trava os que respondem e não marcam?
+
+### 3. O que precisa ser feito (20 min)
+Não são testes. São correções no caminho que já funciona.
+
+**3.1 Importação acima de 50 processos · o assunto principal**
+- Desde 26/11, 12 escritórios importaram e receberam o e-mail "Seus N processos já estão no JurIA". Só 5 aparecem com processos.
+- Com até 50 processos, a carteira aparece. Com mais de 50, ficou zerada. Contando um de 25/11, foram 11 casos: três carteiras surgiram entre 14 e 21/12, com 202, 139 e 70 processos, e **oito seguem com zero**.
+- O teste tem limite de 50 processos. Nossa hipótese é que a importação maior não entra. Falta confirmar.
+- **Efeito na venda:** quem tem mais processos entra, encontra o sistema vazio e recebe um "já importou seus processos?".
+- **Perguntas:** o limite barra a importação inteira? O que mudou entre 14 e 21/12? Dá para liberar os oito e reabrir o teste deles?
+- **Nossa sugestão:** no teste, a carteira entra inteira, e o limite vale na hora de assinar.
 
 | Cadastro | Processos no aviso | No painel em 21/12 |
 |---|---|---|
@@ -69,39 +74,44 @@ Sair da reunião com quatro definições:
 | 06/12 | 100 | 0 |
 | 08/12 | 78 | 0 |
 
-**Decisão sobre o onboarding:** sugerimos manter. Ele levou mais gente até o fim, e a queda na importação que vínhamos lendo era, em boa parte, a carteira que não aparecia.
+**3.2 E-mail "já importou seus processos?"**
+- Foi para 12 dos 13 que já tinham importado. Tirar da régua quem já importou.
 
-### 4. WhatsApp e assinaturas (10 min)
-- Até 13/12: 24 leads contatados, 7 respostas, 2 apresentações. As duas viraram assinatura.
-- **A completar com os reports da Isadora de 14 a 20/12.**
-- **Perguntar à Isadora:** o que as três pessoas que assinaram tinham em comum? O que mais trava a conversa?
-- A leitura final do teste é em 30/12.
+**3.3 Importação concluída enviada à Meta, pela API de Conversões**
+- O pedido de importação já chega à Meta e bate com as importações. Falta o número de processos, que mostra qual anúncio traz escritório com carteira.
+- Mobiletec envia pelo servidor, Hub3Ps cria a conversão.
 
-### 5. Anúncios no recesso (5 min)
-- A verba está em R$ 46 por dia desde 17/12. Antes eram R$ 64.
-- De 17 a 20/12, 1 conta com R$ 188,40. São só quatro dias, na véspera do recesso.
-- **Nossa sugestão:** manter R$ 46 durante o recesso e só voltar a subir depois da importação corrigida. Hoje, parte de quem os anúncios trazem importa e não vê os processos.
+### 4. Próximos testes (10 min)
+Os dois partem do que já trouxe assinatura.
 
-### 6. Aprovações (5 min)
+**Teste 1 · Oferecer a apresentação já na primeira mensagem, para quem informou a OAB**
+- **O que muda:** a primeira mensagem da Isadora traz dois horários para uma apresentação de 15 minutos com os processos da pessoa na tela.
+- **O que esperamos:** mais gente na apresentação, que é onde a venda acontece.
+- **Como medir:** apresentações por lead com OAB. Hoje, 2 de 13.
+- **Por onde começar:** 11 escritórios que importaram e ainda não tiveram apresentação, os zerados depois da correção. E o advogado que pediu para testar no recesso.
+- **Quem:** Isadora. A Hub3Ps escreve as mensagens.
+
+**Teste 2 · Pedir o WhatsApp antes da tela da OAB**
+- **O que muda:** o WhatsApp sai da última tela e vai para antes da OAB.
+- **O que esperamos:** contato com quem hoje some. Desde 26/11, 21 escritórios pararam na OAB sem deixar número, para 32 que deixaram.
+- **Como medir:** escritórios com WhatsApp sobre escritórios criados, hoje 32 de 55. E conferir se a passagem da tela não cai.
+- **Quem:** Mobiletec.
+
+**Na fila, para depois do recesso:** campanha de pesquisa no Google. O ChatGPT trouxe só 11 visitas, e por ele vieram a primeira assinatura e 3 das 12 importações. Quem procura uma solução chega mais pronto.
+
+### 5. Anúncios no recesso e aprovações (10 min)
+- A verba está em R$ 46 por dia desde 17/12. Antes eram R$ 64. **Nossa sugestão:** manter durante o recesso e subir depois da importação corrigida.
 - Quatro anúncios novos: `juria.hub3ps.com/anuncios`
 - Três posts do Instagram: `juria.hub3ps.com/instagram`
 - **Três dúvidas para a Isadora:** o resumo da publicação por IA gasta créditos? A Jú entende áudio? Ela ainda se ativa em Configurações > Integrações?
 
-### 7. Próximos testes e fechamento (10 min)
-A correção da importação vem antes de qualquer teste. Depois dela, sugerimos dois até a próxima reunião:
-
-| Teste | Quem faz | Por que agora |
-|---|---|---|
-| Convite para continuar no computador | Mobiletec | Desde 26/11, importaram 4 de 5 pelo computador e 8 de 48 pelo celular |
-| Importação concluída enviada para a Meta, com o número de processos | Mobiletec e Hub3Ps | Mostra qual anúncio traz escritório com carteira, e não só conta criada |
-
-**Para preparar e subir na volta do recesso:** campanha de pesquisa no Google.
-
-**Fechar com:** responsável e data de cada item, e o dia da próxima reunião.
+### 6. Fechamento (5 min)
+- Repassar responsável e data de cada item.
+- Marcar a próxima reunião.
 
 ### Se sobrar tempo
+- Como está a gravação com o profissional.
 - Erro na tela do escritório separado por motivo, pedido desde outubro.
-- Resultado da busca da OAB por cadastro: iniciou, encontrou, não encontrou ou pulou.
 - Limite de 100 clientes do Plus.
 
 ## Ata
@@ -109,13 +119,15 @@ Preencher com a gravação, na mesma ordem da pauta.
 
 | Assunto | O que foi discutido | O que ficou acordado | Responsável | Prazo |
 |---|---|---|---|---|
-| 1. Combinado em 24/11 | | | | |
-| 2. Resultado do período | | | | |
-| 3. Importação | | | | |
-| 4. WhatsApp e assinaturas | | | | |
-| 5. Anúncios no recesso | | | | |
-| 6. Aprovações | | | | |
-| 7. Próximos testes | | | | |
+| 1. Resultado do período | | | | |
+| 2. O que deu certo | | | | |
+| 3.1 Importação acima de 50 | | | | |
+| 3.2 E-mail "já importou?" | | | | |
+| 3.3 Importação na API de Conversões | | | | |
+| 4. Teste 1, apresentação na 1ª mensagem | | | | |
+| 4. Teste 2, WhatsApp antes da OAB | | | | |
+| 5. Verba no recesso | | | | |
+| 5. Anúncios e posts | | | | |
 
 **Ficou de fora ou para a próxima:**
 

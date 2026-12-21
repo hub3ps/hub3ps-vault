@@ -8,7 +8,9 @@ autor: claude
 ---
 # Report dos anúncios para o grupo · DS Muay Thai
 
-**Toda segunda, às 11h de Brasília (9h em Boston), a rotina agendada `report-dsmuaythai` envia sozinha no grupo os números da semana passada, de segunda a domingo.** O Guilherme dispensou a aprovação em 21/12/2026, só para este report, neste modelo e neste grupo. Qualquer outra mensagem ao grupo continua pedindo o OK dele.
+**Toda segunda, às 9h30 de Brasília (7h30 em Boston no inverno), a rotina agendada `report-dsmuaythai` envia sozinha no grupo os números da semana passada, de segunda a domingo.** O Guilherme dispensou a aprovação em 21/12/2026, só para este report, neste modelo e neste grupo. Qualquer outra mensagem ao grupo continua pedindo o OK dele.
+
+**Primeiro envio automático: 28/12/2026, com a semana de 21 a 27/12.** Se a rotina rodar antes dessa data, não envia nada: o report de 01 a 21/12 já cobriu o período.
 
 **Grupo:** "DS Muay Thai - Marketing" (`120363414031061151@g.us`).
 

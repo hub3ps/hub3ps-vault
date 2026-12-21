@@ -30,7 +30,7 @@ Um runbook por rotina, começando pelo comando. Os runbooks de `docs/processos/`
 | Rotina | Quando | Runbook |
 |---|---|---|
 | Publicar LP e bio | Mudança na LP de anúncio ou na bio | [[publicar-lp-dsmuaythai]] |
-| Report dos anúncios para o grupo | Segunda às 11h, agendado, e quando o Guilherme pedir | [[report-dsmuaythai]] |
+| Report dos anúncios para o grupo | Segunda às 9h30, agendado, e quando o Guilherme pedir | [[report-dsmuaythai]] |
 | Atualizar o hub | Ciclo de reporte | ainda em `agencia_marketing/docs/processos/atualizar-hub-dsmuaythai.md` |
 
 O `novo-cliente.md` do repo antigo foi substituído por [[novo-cliente]] e não foi migrado: ele criava a pasta do cliente no `agencia_marketing`, modelo que o vault aposentou.

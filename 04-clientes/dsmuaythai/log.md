@@ -12,7 +12,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
 - **O que achei:** seguidores a US$ 0,65 (US$ 35,64, 55 seguidores) e aula agendada a US$ 26,24 (US$ 157,44, 6 aulas). A campanha de seguidores não teve gasto de 01 a 15/12.
 - **Decisão do Guilherme:** toda aula agendada conta como resultado do tráfego, venha de onde vier, por enquanto.
 - **Enviado:** no grupo "DS Muay Thai - Marketing", em 21/12, pelo número da agência, com o OK do Guilherme. No grupo, em 16/12, ele avisou o David que os números iriam toda semana e propôs a reunião do Gymdesk, sem data marcada até a última mensagem.
-- **Rotina:** o Guilherme pediu o envio automático toda segunda, com a semana anterior, sem aprovação. Agendada como `report-dsmuaythai`, às 11h de Brasília; o primeiro envio é em 28/12, com 21 a 27/12.
+- **Rotina:** o Guilherme pediu o envio automático toda segunda, com a semana anterior, sem aprovação. Agendada como `report-dsmuaythai`, às 9h30 de Brasília; o primeiro envio é em 28/12, com 21 a 27/12.
 
 ### 2026-12-16 · Aviso do recesso de fim de ano nas páginas
 - **O que fiz:** incluí na LP de trial e na página da bio o aviso do recesso, com as datas do David de 24/11: última aula em 23/12, fechado de 24/12 a 03/01, volta em 04/01. Some sozinho em 04/01, hora de Boston. Gerei a versão de publicação, testei em computador e celular e simulei a data de sumir.

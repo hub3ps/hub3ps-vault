@@ -2,8 +2,8 @@
 tipo: fonte
 cliente: juria
 origem: reports diários da Isadora (Mobiletec) no grupo do WhatsApp, colados pelo Guilherme no chat
-periodo: 2026-11-19 a 2026-12-13
-importado: 2026-11-30 e 2026-12-14
+periodo: 2026-11-19 a 2026-12-17
+importado: 2026-11-30, 2026-12-14 e 2026-12-21
 ---
 # Reports da Isadora no grupo
 
@@ -12,6 +12,9 @@ Fonte original, não se edita: cada report está abaixo como ela mandou, o mais 
 ## Resumo por report
 | Report | Cadastros novos | Origem | Importaram | Testes encerrados | Incompletos novos | WhatsApp |
 |---|---|---|---|---|---|---|
+| 17/12 | 0 concluídos | · | Não citado | 5 | 2 (Meta) | 28 leads no teste. Lembrete de 24h para 1 lead |
+| 16/12 | 2 (Meta), sem OAB | · | Não citado | 4 | 5 (Meta) | 28 leads no teste. O escritório do Ceará configurou o financeiro. Os dois assinantes do Solo voltaram. Um lead de agosto voltou pelo anúncio e viu os planos |
+| 15/12 | 1 (Meta), sem OAB | · | Não citado | 3 | 5 (Meta) | 26 leads no teste. Boleto do Solo compensado em 14/12: 3 assinaturas desde o início de dezembro |
 | Semana 07 a 13/12 | 11 completos (6 Meta, 2 site, 1 IG, 1 ChatGPT, 1 sem origem) | · | 0 | 16 | 21 (12 Meta) | 1 assinatura Solo confirmada e 1 Solo aguardando boleto, as duas pelo WhatsApp e apresentação. 19 primeiras mensagens, 6 respostas, 1 pedido de cancelamento. Desde o início, 24 leads no teste |
 | 10/12 | 2 (Meta 1, site 1), sem OAB | · | 0 | 1 | 4 (Meta) | 21 leads no teste, 20 contatados, 6 respostas; mais 2 sem perfil de advogado |
 | 09/12 | 3 (Meta 1, IG 1, ChatGPT 1) + 1 de 01/12 concluído no último dia | · | 0 | 2 | 5 (Meta) | 19 leads no teste, 18 contatados, 4 respostas. Apresentação para a lead com 32 processos, que disse que fecharia o Solo |
@@ -26,6 +29,76 @@ Fonte original, não se edita: cada report está abaixo como ela mandou, o mais 
 | 25/11 | 2 | Site 1, Meta 13/10 1 | 1 (25 processos, site) | 1 | 0 com e-mail | · |
 | 24/11 | 1 | Meta 13/10 | 0 | 1 | 1 (Meta 13/10) | · |
 | 19 a 23/11 | 11 | Meta 13/10 6, Meta 28/10 3, site 2 | 1 (32 processos, site) | 6 | 7 (6 Meta, 1 sem origem) | 2 contatos |
+
+## 17/12
+
+📊 *Acompanhamento de leads JurIA | 17/12*
+
+🆕 *Nenhum cadastro novo concluído* desde ontem.
+
+📲 *WhatsApp: 28 leads no teste*
+Hoje vai o lembrete de 24h para 1 lead.
+
+⏳ *5 testes encerrados* ontem, nenhum com assinatura. Outros 2 terminam hoje.
+
+📧 *Equipe JurIA: 16 enviados, 3 abertos, nenhum clique*
+
+📩 *Isadora: 28 enviados, 1 aberto, nenhum clique*
+
+📝 *2 cadastros incompletos novos*, os dois pelo Meta: 1 não criou o escritório e 1 não confirmou o código.
+
+## 16/12
+
+📊 *Acompanhamento de leads JurIA | 16/12*
+
+🆕 *2 novos cadastros*, os dois vindos do anúncio do Meta, com WhatsApp e sem OAB.
+
+📲 *WhatsApp: 28 leads no teste*
+Hoje foi a primeira mensagem para os 2 novos cadastros.
+
+👀 *Atividade*
+
+O escritório do Ceará, que assinou no dia 03/12, voltou hoje à plataforma e configurou o financeiro.
+Os dois assinantes do Solo voltaram à plataforma ontem.
+Um advogado com conta de agosto voltou hoje pelo anúncio do Meta, informou a OAB e viu os planos.
+
+⏳ *4 testes encerrados* ontem, nenhum com assinatura. O teste da lead que veio pelo ChatGPT termina hoje.
+
+📧 *Equipe JurIA: 12 enviados, 3 abertos, 2 cliques*
+
+
+📩 *Isadora: 18 enviados, 2 abertos, 1 clique*
+
+
+⭐ *Destaques*
+
+O primeiro escritório assinante começou a usar o financeiro.
+Um lead antigo voltou sozinho pelo anúncio e foi direto ver os planos.
+
+📝 *5 cadastros incompletos novos*, todos pelo Meta: 2 pararam na OAB, 2 não criaram o escritório e 1 não confirmou o código.
+
+## 15/12
+
+Bom dia! 📊 *Acompanhamento de leads JurIA | 15/12*
+
+🎉 *Assinatura confirmada*: o boleto da assinatura Solo de sexta foi compensado ontem à noite. Com isso, já são 3 assinaturas desde o início de dezembro.
+
+🆕 *1 novo cadastro*, vindo do anúncio do Meta, com WhatsApp e sem OAB.
+
+📲 *WhatsApp: 26 leads no teste*
+Hoje vai a primeira mensagem para o novo cadastro.
+
+👀 *Atividade*: o advogado que assinou o Solo na quinta voltou à plataforma ontem. Já são 8 dias de acesso.
+
+⏳ *3 testes encerrados* ontem, nenhum com processos importados.
+
+📧 *Equipe JurIA: 15 enviados, 1 aberto, 2 cliques*
+
+
+📩 *Isadora: 25 enviados, 1 aberto*
+Mais 4 aberturas atrasadas.
+
+📝 *5 cadastros incompletos novos*, todos pelo Meta: 2 pararam na OAB, 2 não criaram o escritório e 1 não confirmou o código.
 
 ## Semana 07 a 13/12
 
