@@ -6,7 +6,7 @@ autor: claude
 ---
 # Roteiro · INST-VID-04, a Jú no WhatsApp (anúncio)
 
-**Status:** v2 montada em 21/12/2026, 42 segundos, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]) e locução nova (tomada 1 de duas, 573 créditos). Esperando o Guilherme assistir. A v1, de 40 segundos, foi aprovada pelo Guilherme em 16/12.
+**Status:** v2 montada em 21/12/2026, 42 segundos, com a revisão da Isadora ([[2026-12-21-revisao-isadora-anuncios]]) e locução nova (tomada 1 de duas, 573 créditos). Aprovada pelo Guilherme e publicada no hub no mesmo dia. Falta o OK final da Isadora. A v1, de 40 segundos, foi aprovada pelo Guilherme em 16/12.
 
 **Arquivo:** `clients/juria/creatives/meta-ads/institucional/INST-VID-04_inst_video_ju_whatsapp_v2.mp4`. Fonte em `_video/src/anuncio-ju/`, composição `AnuncioJu9x16`. Narração aprovada pelo Guilherme em 16/12.
 
