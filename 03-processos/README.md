@@ -23,12 +23,14 @@ Um runbook por rotina, começando pelo comando. Os runbooks de `docs/processos/`
 | Agrupar canais no GA4 | Canal novo na mídia, convenção de UTM mudou | [[canais-ga4-juria]] |
 | Publicar o site | Mudança em página do site | [[publicar-site-juria]] |
 | Publicar LP (histórico) | LPs antigas, antes de 12/11/2026 | [[publicar-lp-juria]] |
+| Reunião com a Mobiletec | Véspera e depois de cada reunião | [[reuniao-mobiletec]] |
 | Atualizar o hub | Ciclo de reporte | ainda em `agencia_marketing/docs/processos/atualizar-hub-juria.md` |
 
 **Só do DS Muay Thai**
 | Rotina | Quando | Runbook |
 |---|---|---|
 | Publicar LP e bio | Mudança na LP de anúncio ou na bio | [[publicar-lp-dsmuaythai]] |
+| Report dos anúncios para o grupo | O Guilherme pede o report ou a atualização | [[report-dsmuaythai]] |
 | Atualizar o hub | Ciclo de reporte | ainda em `agencia_marketing/docs/processos/atualizar-hub-dsmuaythai.md` |
 
 O `novo-cliente.md` do repo antigo foi substituído por [[novo-cliente]] e não foi migrado: ele criava a pasta do cliente no `agencia_marketing`, modelo que o vault aposentou.

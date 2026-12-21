@@ -20,7 +20,7 @@ autor: claude
 ---
 # DS Muay Thai Squad
 
-> **Estado atual:** só a campanha de seguidores roda, a US$ 7/dia (API, 04/11/2026). A de agendamento da aula experimental foi pausada pelo Gustavo em 27/10, sem motivo registrado. A LP de trial e a página da bio estão no ar em `dsmuaythaisquad.com`. Os stories dos destaques esperam a conferência do David.
+> **Estado atual:** rodam duas campanhas (MCP, 21/12/2026): agendamento da aula experimental, a US$ 10/dia, e seguidores, a US$ 8/dia, que ficou sem gasto de 01 a 15/12 e voltou em 16/12. O report para o grupo segue o [[report-dsmuaythai|modelo]]. A LP de trial e a página da bio estão no ar em `dsmuaythaisquad.com`. Os stories dos destaques esperam a conferência do David.
 
 ## Quem é
 - **Negócio:** academia de Muay Thai em Saugus, Massachusetts, na North Shore de Boston. O head coach, David Silva, é brasileiro, ex-bombeiro e ex-atleta profissional. Tem mais de 140 alunos ativos e cerca de 4 anos em Saugus (David, 16/09/2026).
@@ -34,7 +34,7 @@ Funil completo, definido em 01/09/2026: o destino vem antes da mídia.
 
 - [[lp-e-site]]: LP de trial (`trial.dsmuaythaisquad.com`) e página da bio (`bio.dsmuaythaisquad.com`). O site institucional continua no WordPress, com o designer da academia
 - [[tracking]]: Pixel, as conversões personalizadas do Calendly e o hub com Performance, Instagram e Plano
-- [[trafego-pago]]: Meta Ads. O Google Ads (`104-170-9245`) nunca foi lido
+- [[trafego-pago]]: Meta Ads, com report para o grupo no [[report-dsmuaythai|modelo fixo]]. O Google Ads (`104-170-9245`) nunca foi lido
 - [[social]]: reposicionamento do Instagram (bio, destaques, fixados e stories)
 
 TODO: meta numérica de matrículas, verba mensal acordada e prazo do contrato. Nada disso está registrado.

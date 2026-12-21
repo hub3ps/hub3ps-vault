@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-21 · Report dos anúncios de dezembro e modelo fixo
+- **O que fiz:** montei o report de 01 a 21/12 para o grupo e salvei o modelo, para repetir sempre igual.
+- **Resultado em:** [[report-dsmuaythai]]
+- **O que achei:** seguidores a US$ 0,65 (US$ 35,64, 55 seguidores) e aula agendada a US$ 26,24 (US$ 157,44, 6 aulas). A campanha de seguidores não teve gasto de 01 a 15/12.
+- **Decisão do Guilherme:** toda aula agendada conta como resultado do tráfego, venha de onde vier, por enquanto.
+
 ### 2026-12-16 · Aviso do recesso de fim de ano nas páginas
 - **O que fiz:** incluí na LP de trial e na página da bio o aviso do recesso, com as datas do David de 24/11: última aula em 23/12, fechado de 24/12 a 03/01, volta em 04/01. Some sozinho em 04/01, hora de Boston. Gerei a versão de publicação, testei em computador e celular e simulei a data de sumir.
 - **O que achei:** o site principal (`dsmuaythaisquad.com`) é WordPress, com o designer da academia, e não temos acesso registrado. Deixei o código pronto em [[08-tarefas/notas/dsmuaythai - Aviso do recesso no site principal, com o designer|tarefa do site principal]].
