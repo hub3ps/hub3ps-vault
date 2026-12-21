@@ -12,6 +12,18 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-21 · Grupo de 18 a 20/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 18/12, 09h21, a 20/12, 10h07. Um áudio do Lucas, transcrito. Nada omitido
+- **Resultado em:** `fontes/2026-12-21-whatsapp-grupo.md`
+- **Site:** no áudio de 18/12, 10h04, o Lucas pediu a foto da parrilla cheia de carne, a loja fora do site por enquanto (uma venda demorou a chegar, o cliente reclamou e pediu reembolso) e atenção ao português de Portugal, porque diz que cerca de 70% do público é português. No resto, "acho que tá bacana". Os três pedidos já foram publicados em 18/12 (entrada abaixo). O aviso ao Lucas de que estão no ar não aparece no grupo
+- **Fotos:** o Guilherme perguntou qual era a pasta e pediu acesso (18/12, 14h29 e 14h31). O Lucas confirmou a pasta em 19/12, 18h26
+- **Cartão:** o Guilherme avisou que "os anúncios ainda estão pausados" e pediu para o Lucas ver o cartão (18/12, 09h22). O Lucas não disse se pôs saldo. Não conferido pela API
+- **Kapso:** o Lucas viu que, quando o pagamento da Meta falha, o fluxo do Kapso também trava (18/12, 10h13). O Guilherme disse que vai verificar (10h14)
+- **Bio:** o Lucas ia trocar o link da bio pelo novo e avisou que o formulário novo não é acessível à IA do WhatsApp dele, que ficaria sem responder nem acompanhar o lead (19/12, 18h34). O Guilherme pediu para não trocar ainda
+- **Ideia do Lucas:** mandar um vídeo institucional, com o trabalho por trás do evento, antes do menu, para mostrar valor e o cliente não achar caro (20/12, 10h07). Sem resposta no grupo
+- **Decisões:** o link da bio só muda quando estiver "tudo 100%" (Guilherme, 19/12, 18h36). O Guilherme disse que acredita terminar tudo "essa semana" e revisar com o Lucas antes de alterar, sem dia marcado
+- **Próximo passo:** responder ao Lucas sobre o vídeo e avisar que os ajustes do site estão no ar. Definir como o pedido do formulário novo chega ao atendimento do WhatsApp. Verificar o travamento do Kapso. O resumo de gasto e resultados prometido para 18/12 não aparece no grupo até 20/12. Seguem abertos: saldo do cartão, pagamento de dezembro e decisões da call de 15/12
+
 ### 2026-12-18 · Foto da parrilla, loja fora e texto em português de Portugal
 - **O que:** publiquei em `eventos.churrascodaelite.pt` os três pedidos do áudio do Lucas de 18/12, 10h04, com o OK do Guilherme. (1) A foto da parrilla com ananás deu lugar à IMG_3091 da pasta do Drive (`12hX_K8whGbVKbcLnmEfwBWB0djSDhpw2`, partilhada em 18/12), recortada. (2) A loja saiu do menu, do rodapé, da home, da bio e do `llms.txt`, e `/loja` redireciona para a home (temporário). (3) Textos revistos: "dobram o faturamento" passou a "duplicam a faturação", "junto com" a "em conjunto com", "na lenha" a "a lenha", entre outros
 - **Resultado em:** `clients/churrascodaelite/site/` (`src/assets/fotos/parrilla.jpg`, `src/data/`, `src/pages/`, `secoes/Mais.astro`, `global.css`, `vercel.json`, README). Conferido no desktop, a 375 px e no ar. Sem commit

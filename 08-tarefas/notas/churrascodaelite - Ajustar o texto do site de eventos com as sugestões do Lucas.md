@@ -20,3 +20,5 @@ Em 16/12, 18h02, o Lucas pediu no grupo, para o site `eventos.churrascodaelite.p
 O Guilherme respondeu "Perfeito, vou ajustar isso e te aviso quando estiver ok", "Pra você conferir uma última vez" (21h34). A edição do código pode ser do Claude; a revisão e o aviso ao Lucas são do Guilherme. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-17-whatsapp-grupo|2026-12-17-whatsapp-grupo]].
 
 18/12: os ajustes foram aplicados e publicados em 17/12 (ver o log do cliente). Às 19h15 o Guilherme avisou o Lucas no grupo que o site "já está com os ajustes" e que só falta ele subir as fotos mais recentes na pasta do Drive. O Lucas não comentou o texto até a coleta de 18/12. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-18-whatsapp-grupo|2026-12-18-whatsapp-grupo]].
+
+21/12: no áudio de 18/12, 10h04, o Lucas pediu a foto da parrilla cheia de carne, a loja fora do site e português de Portugal, e no resto disse "acho que tá bacana". Os três foram publicados em 18/12 (log do cliente). Falta avisar o Lucas: o aviso não aparece no grupo. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-21-whatsapp-grupo|2026-12-21-whatsapp-grupo]].
