@@ -1,13 +1,13 @@
 ---
 tipo: reuniao
 cliente: juria
-data: 2026-12-22
+data: 2026-12-23
 hora: "10:30 às 11:30"
 participantes: [Guilherme, Mobiletec]
 status: pauta em revisão, v2
 autor: claude
 ---
-# Reunião 2026-12-22 · Mobiletec
+# Reunião 2026-12-23 · Mobiletec
 
 Documento interno, não vai para o hub. Dados até 20/12: Meta, painel de marketing, histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
 
