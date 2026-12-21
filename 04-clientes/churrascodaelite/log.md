@@ -17,8 +17,8 @@ Formato:
 - **Fora do report, a pedido do Guilherme:** lista de espera do curso e Black Week (19,89 € em 01 e 02/12, por isso a conta mostra 288,69 €)
 - **Leitura:** o seguidor encareceu, de cerca de 0,28 € (21 a 30/11: 67,12 €, 237 seguidores) para 0,78 € em dezembro. A planilha tem 59 pedidos contra 46 leads na Meta; um deles, em nome de "Lucas Oliveira" (19/12), parece teste
 - **Conta:** a CA01 estava com erro no pagamento em 21/12 (`account_status` 3). Sem gasto em 18/12 e 20/12
-- **Conector Meta Ads:** sem ligação na conta do Claude em 21/12. Os números vieram da Marketing API e, os seguidores, do Gerenciador
-- **Próximo passo:** o Guilherme religar o conector. Rever por que o custo por seguidor subiu. O Guilherme disse no grupo que vai baixar a verba para no máximo 15 € por dia no fim do ano (21/12, 08h47)
+- **Conector Meta Ads:** sem ligação na conta do Claude em 21/12. Os números vieram da Marketing API e, os seguidores, do Gerenciador. Religado pelo Guilherme no mesmo dia; a leitura pelo MCP deu os mesmos números
+- **Próximo passo:** rever por que o custo por seguidor subiu. O Guilherme disse no grupo que vai baixar a verba para no máximo 15 € por dia no fim do ano (21/12, 08h47)
 
 ### 2026-12-21 · Grupo de 18 a 20/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 18/12, 09h21, a 20/12, 10h07. Um áudio do Lucas, transcrito. Nada omitido
