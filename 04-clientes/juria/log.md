@@ -6,6 +6,12 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-21 · Hub atualizado para a reunião de 22/12
+- **Pedido (Guilherme, 21/12):** hub com as métricas até 20/12, painel de marketing, reports novos da Isadora (o último registrado é o da semana de 07 a 13/12) e, no fim, revisar juntos a pauta de 22/12.
+- **Meta, publicado:** série até 20/12 e leitura do gestor (commit `f6f17fb`). Semana de 14 a 20/12: R$ 402,90 e 8 contas, a R$ 50,36, contra 16 contas a R$ 30,58 na anterior. De 14 a 16/12, 7 contas; de 17 a 20/12, 1 conta com R$ 188,40. Nenhum pedido de importação na semana.
+- **Verba:** na noite de 16/12 os dois conjuntos foram para R$ 23 por dia (vinham de R$ 27 nos estáticos e R$ 37 nos vídeos), pelo usuário Gustavo Silva Campos. Total de R$ 64 para R$ 46 por dia.
+- **Falta:** painel de marketing (esperando o login no portal) e reports da Isadora a partir de 14/12.
+
 ### 2026-12-17 · Três posts do Instagram a partir da Jusfy, começando pelo vídeo do GPS
 - **Pedido (Guilherme, 17/12):** três posts para o Instagram, a partir de três posts da Jusfy: um vídeo e dois carrosséis ("Quer começar 2027 com o pé direito?" e um de novidade). O perfil tem pouco conteúdo, então os posts devem falar das funções do produto. O visual deve variar, porque os 4 posts do feed estão todos no papel bege, sem sair da identidade.
 - **IG-VID-02, o GPS:** roteiro aprovado ("advogar com tudo espalhado é tipo dirigir sem GPS"), tomada A da narração escolhida (Bianca, 655 créditos as duas tomadas). Vídeo montado: 45 s, fundo navy com grade de mapa, cartões no papel, rota ciano e legenda gravada. Frases do produto conferidas no site no ar. Roteiro em [[04-clientes/juria/instagram/roteiro-IG-VID-02]]. Legenda em rascunho em [[04-clientes/juria/instagram/legenda-IG-VID-02]]. **Vídeo aprovado pelo Guilherme (17/12).** A legenda vai para aprovação junto com os carrosséis.

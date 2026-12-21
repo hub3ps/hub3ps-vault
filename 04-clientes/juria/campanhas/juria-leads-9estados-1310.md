@@ -6,10 +6,10 @@ plataforma: meta
 id-campanha: "120249475110530208"
 status: ativa
 inicio: 2026-10-13
-verba-diaria: 64
+verba-diaria: 46
 evento-otimizacao: LEAD
 lp: https://www.juria.app.br
-atualizado: 2026-12-16
+atualizado: 2026-12-21
 autor: claude
 origem: agencia_marketing, clients/juria/campanhas/9estados-lead-1310.md (anexado em 27/11/2026)
 ---
@@ -21,8 +21,8 @@ Nome no Meta: **JurIA - Leads - 9 Estados - Institucional - Lead**. A ficha comp
 Conferida na API em 04/11/2026.
 
 - **Objetivo:** Leads, otimizando conversão no site com o evento `LEAD` (conta criada, `form_submit_trial`, antes do onboarding) do Pixel `1009120801605718`
-- **Conjunto:** `120249475110560208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos - Lead, ativo, R$ 27/dia desde 10/12 (ABO)
-- **Conjunto:** `120250198540690208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Vídeos - Lead, criado em 02/12/2026 e ativado no mesmo dia com o OK do Guilherme, R$ 37/dia desde 07/12 (ABO). Cópia do conjunto de estáticos, sem os anúncios. Verba da campanha somada: R$ 64/dia, conferida na API em 16/12
+- **Conjunto:** `120249475110560208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos - Lead, ativo, R$ 23/dia desde 17/12 (ABO)
+- **Conjunto:** `120250198540690208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Vídeos - Lead, criado em 02/12/2026 e ativado no mesmo dia com o OK do Guilherme, R$ 23/dia desde 17/12 (ABO). Cópia do conjunto de estáticos, sem os anúncios. Verba da campanha somada: R$ 46/dia, conferida na API em 21/12
 - **Público:** de 28 a 60 anos, aberto, sem Advantage+ Audience, em BA, DF, GO, MG, PR, RJ, RS, SC e SP
 - **Posicionamento:** manual, só Facebook e Instagram, só no celular
 
@@ -45,6 +45,7 @@ Conferida na API em 04/11/2026.
 - 2026-12-07 · estáticos de R$ 42 para R$ 37 e vídeos de R$ 27 para R$ 37 por dia · lido no histórico da conta, motivo não registrado
 - 2026-12-10 · estáticos de R$ 37 para R$ 27 por dia · idem
 - 2026-12-16 · leitura do m18 (02 a 15/12): estático R$ 31,80 por conta criada, vídeo com locução R$ 41,61, vídeo com música sem entrega. Sem vencedor. Detalhe no log
+- 2026-12-16 · à noite, estáticos de R$ 27 para R$ 23 e vídeos de R$ 37 para R$ 23 por dia (total de R$ 64 para R$ 46) · lido no histórico da conta, usuário Gustavo Silva Campos, motivo não registrado
 
 ## Ficha completa
 
