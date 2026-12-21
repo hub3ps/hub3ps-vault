@@ -14,6 +14,8 @@ Decisão do Guilherme em 21/12/2026: usar a Vercel no plano gratuito por enquant
 
 **Consumo de 20/11 a 19/12:** 3,6 GB de tráfego (limite do gratuito 100 GB), 124 mil requisições (1 milhão), 3,7 GB de armazenamento de publicações (10 GB). O risco no gratuito é o armazenamento: média de uns 7 GB entre outubro e novembro, puxada pelo hub do JurIA. Acima de 10 GB pode bloquear publicação nova.
 
+**No gratuito, a Vercel só publica commit assinado pelo dono da conta.** Commit com autor "Claude" (sessões e rotinas na nuvem) é barrado. Em 21/12 a rotina "Rotina 1 · Hub interno" passou a assinar como o Guilherme e a publicar o hub do DS pelo `create_deployment`, porque o projeto `dsmuaythai` não é ligado ao GitHub (o hub tinha ficado parado em 06/12). Falta confirmar na rodada de 23/12. A branch da Mobiletec segue com commits do Claude: a prévia dela só atualiza com commit do Guilherme.
+
 **Antes de migrar, confirmar:** a regra de uso comercial do Cloudflare Pages gratuito; quais projetos usam função de servidor; quem controla o DNS de cada domínio.
 
 **Ordem, um por vez, do menor risco para o maior:**
