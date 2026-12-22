@@ -12,9 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Menu por link, com o PDF a pedido
+- **O que:** página do menu de 2027 e de 2028 no site, com botão para descarregar o PDF; o mesmo botão na página de obrigado, depois do formulário. A IA manda o link primeiro e envia o PDF pelo WhatsApp a quem pedir. O PDF de cada ano troca-se no painel, em Funil › Preços. Os dois PDFs estão no Drive e no banco do Supabase
+- **Resultado em:** [pasta no Drive](https://drive.google.com/drive/folders/1jyrbQ0THDQhNwvuvGxlNcvKvGWfMEVAd); site em `clients/churrascodaelite/site/` e IA em `~/Desktop/whatsapp-langchain-churrasco`. Nada publicado, sem commit
+- **Decisões:** menu por link, e não PDF na primeira mensagem (Guilherme, 22/12). O PDF do site vai sem a página 16, que tem os dados bancários; o do WhatsApp vai inteiro
+- **Confirmar com o Lucas:** se os preços e os PDFs são os atuais, antes de publicar a página
+- **Próximo passo:** publicar a página; ligar o número dele à API oficial, aprovar a mensagem na Meta e ligar o envio, que está desligado
+
 ### 2026-12-22 · Menus de 2027 e 2028 na IA
 - **O que:** baixei os dois PDFs, com o OK do Guilherme. Os menus 1, 2 e 3 têm as mesmas carnes nos dois anos; só mudam os preços, que batem com a tabela do painel. O conteúdo entrou nas instruções da IA nova. Kapso só lida, nada alterado
-- **Resultado em:** `~/Downloads/menus-churrasco-da-elite/` no Mac do Guilherme (falta pôr no Drive); os links dos PDFs estão nas instruções da IA na Kapso, seção "Envio do menu em PDF"
+- **Resultado em:** `~/Downloads/menus-churrasco-da-elite/` no Mac do Guilherme e no Drive; os links dos PDFs estão nas instruções da IA na Kapso, seção "Envio do menu em PDF"
 - **Decisões:** testes da IA com modelo barato e só o necessário (Guilherme, 22/12)
 - **Confirmar com o Lucas:** se os PDFs são os atuais; se a taxa de mão de obra vale até 20 ou até 19 pessoas, porque o PDF diz as duas coisas
 - **Atenção:** a Kapso avisava 0,90 US$ de crédito restante em 22/12. A zero, a IA atual dele para de responder
