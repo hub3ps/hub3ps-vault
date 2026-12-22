@@ -562,3 +562,6 @@ Conversa da IA mapeada mensagem a mensagem e comparada com o formulário do Goog
 - **Só a IA pergunta:** hora de servir, idade das crianças, vegetarianos, menu e acompanhamentos
 - **Direção do Guilherme para o fluxo novo:** recolher o máximo no formulário do site e a IA chamar no WhatsApp já com o menu
 - **Falta confirmar com o Lucas:** qual ferramenta lê o formulário do Google e por onde envia o menu
+
+## 22/12 · Perguntas do site, do Google e da IA comparadas
+Em [[entregas/2026-12-22-perguntas-formularios-e-ia|nota]]. Google e site novo batem; faltam no site hora de servir, crianças por idade, vegetarianos e se já tem espaço. Menu e acompanhamentos ficam no WhatsApp, depois do PDF. Proposta de formulário em 3 passos aguarda o ok do Guilherme. Nada alterado no site.
