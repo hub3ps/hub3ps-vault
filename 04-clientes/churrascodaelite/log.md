@@ -12,6 +12,13 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Menu de cada cliente, calculado pelo formulário
+- **O que:** as páginas fixas de 2027 e 2028 saíram. Cada cliente tem o seu link, com o nome dele, o evento e os três menus com o total calculado pela data, local, adultos e crianças. Se o pedido muda, a página acompanha. A IA manda esse link e envia o PDF a quem pedir. Porto e norte, e preço por confirmar, aparecem como "Valor a confirmar"
+- **Resultado em:** `clients/churrascodaelite/site/src/pages/menu.astro` e `~/Desktop/whatsapp-langchain-churrasco`. Testado no computador com clientes fictícios. Nada publicado, sem commit
+- **Decisões:** uma página modelo, preenchida para cada cliente, e não uma por ano (Guilherme, 22/12)
+- **Confirmar com o Lucas:** os preços, porque sem isso a página não mostra valores; quais concelhos contam como Porto e norte
+- **Próximo passo:** pôr o sistema no ar, ligar o formulário do site a ele (hoje só grava na planilha) e publicar a página
+
 ### 2026-12-22 · Menu por link, com o PDF a pedido
 - **O que:** página do menu de 2027 e de 2028 no site, com botão para descarregar o PDF; o mesmo botão na página de obrigado, depois do formulário. A IA manda o link primeiro e envia o PDF pelo WhatsApp a quem pedir. O PDF de cada ano troca-se no painel, em Funil › Preços. Os dois PDFs estão no Drive e no banco do Supabase
 - **Resultado em:** [pasta no Drive](https://drive.google.com/drive/folders/1jyrbQ0THDQhNwvuvGxlNcvKvGWfMEVAd); site em `clients/churrascodaelite/site/` e IA em `~/Desktop/whatsapp-langchain-churrasco`. Nada publicado, sem commit
