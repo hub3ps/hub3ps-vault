@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Sistema preparado para o EasyPanel
+- **O que:** código no GitHub (`hub3ps/agente-whatsapp-hub3ps`, ramificação `churrasco/crm-de-eventos`; a `main` da Apex não mudou). As três imagens foram montadas e testadas em modo de produção no computador, com o Supabase
+- **Decisões:** Guilherme mandou subir em 22/12. A lista de preços e pendências ele trata com o Lucas em reunião, sem mensagem antes
+- **Falta:** criar o projeto no EasyPanel, colar as variáveis e apontar os domínios. Passos em `docs/SUPABASE.md` do repositório
+- **Envio de WhatsApp:** simulado até ligar o número dele
+
 ### 2026-12-22 · Logo do Churrasco da Elite no painel
 - **O que:** a logo dele substitui a da Hub3Ps no menu lateral, na tela de entrada e na aba do navegador. Versão com fundo escuro para o modo claro
 - **Resultado em:** banco local e Supabase; troca-se em Ajustes › Marca. Pedido do Guilherme, 22/12
