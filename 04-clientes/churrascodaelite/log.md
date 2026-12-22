@@ -550,3 +550,8 @@ A pedido do Guilherme, leitura da Kapso e do Genspark, sem alterar nada, para re
 - **Limite:** o acesso ao Genspark é só um contato no chat, e o Base44 pede login do Lucas
 - **Próximo passo:** chamada com o Lucas para ver o Genspark, as rotinas do Claude e o Base44
 
+## 22/12 · Custo atual e plano do atendimento novo
+- **Custo de hoje:** cerca de 155 € por mês; só os 64 € da Kapso com a IA são medidos, o resto é preço de tabela
+- **Base da Apex:** dá para replicar, com CRM, orçamento em PDF e follow-up por construir. Testado: o cadastro recusa telefone de Portugal e o envio oficial só manda texto
+- **Custo previsto:** cerca de 57 € por mês, se o Lucas cancelar Kapso, Claude, Genspark e Base44
+- **Aguarda:** o Lucas liberar o Base44, pedido pelo Guilherme em 22/12. Só depois da coleta completa se decide a adaptação da Apex e os custos. Plano guardado em [[entregas/2026-12-22-plano-atendimento-novo|nota]]

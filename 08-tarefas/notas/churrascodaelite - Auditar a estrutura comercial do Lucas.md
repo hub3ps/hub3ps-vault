@@ -1,6 +1,6 @@
 ---
 title: "Auditar a estrutura comercial do Lucas: fluxo de atendimento, custo das ferramentas e histórico de leads"
-status: fazendo
+status: aguardando-cliente
 cliente: churrascodaelite
 tags:
   - task
@@ -21,3 +21,7 @@ O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver 
 08/12: o Guilherme deixou a auditoria de lado ("deixa pra lá"); o funil será feito do zero.
 
 22/12: retomada pelo Guilherme. Fluxo atual lido na Kapso e mapeado em [[2026-12-22-atendimento-atual]]. Faltam: Genspark, rotinas do Claude dele, Base44, custo das outras ferramentas e quantos orçamentos fecharam ou se perderam.
+
+22/12: custo atual estimado e plano da estrutura nova em [[2026-12-22-plano-atendimento-novo]], à espera da decisão do Guilherme.
+
+22/12: o Guilherme pediu ao Lucas o acesso ao Base44. Ordem combinada: 1) terminar a coleta do funil atual (Base44, e ainda Genspark e rotinas do Claude); 2) ver como adaptar a base da Apex; 3) custos. O plano fica guardado até lá.
