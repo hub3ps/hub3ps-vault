@@ -12,6 +12,13 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Menus e preços geridos no painel
+- **O que:** item próprio no menu lateral, dividido por ano. Em cada ano, os preços por período, os pratos dos três menus, os acompanhamentos e os textos. Ao lado, extras, localidades com deslocação, e regras (taxa de mão de obra, sinal, validade, antecedência). O que se muda vale logo na página do cliente, no PDF e na IA
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e banco do Supabase. Testado no computador, editando pelo painel. Nada publicado, sem commit
+- **Decisões:** toda a gestão dos menus é feita por dentro do painel, numa página fora do funil e com seleção por ano (Guilherme, 22/12)
+- **Confirmar com o Lucas:** valores dos extras, da deslocação e da taxa de mão de obra, que estão vazios; e os preços, que continuam por conferir
+- **Próximo passo:** o mesmo das entradas abaixo
+
 ### 2026-12-22 · O cliente só vê o menu dele, nunca o geral
 - **O que:** o PDF geral de 2027 e 2028 saiu do site, da página de obrigado, da IA e do painel. O botão de descarregar e a IA entregam um PDF feito para aquele cliente, com os mesmos valores da página. O sistema corrige o link se a IA o escrever errado
 - **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e `clients/churrascodaelite/site/`. Testado com clientes fictícios. Nada publicado, sem commit
