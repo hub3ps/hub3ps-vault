@@ -1,6 +1,6 @@
 ---
 title: "Auditar a estrutura comercial do Lucas: fluxo de atendimento, custo das ferramentas e histórico de leads"
-status: a-fazer
+status: fazendo
 cliente: churrascodaelite
 tags:
   - task
@@ -19,3 +19,5 @@ O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver 
 08/12: o "acesso ao Genspark" dado na call é só uma conexão no GenTeam: a conta guilherme@hub3ps.com (plano grátis, 100 créditos) tem o Lucas como contato numa conversa vazia, sem ver as tarefas, os workflows, o GenMail nem o Claw dele. Para auditar, falta o Lucas pôr o Guilherme como membro do workspace dele (edição Business ou equipe) ou mostrar os workflows numa call com a tela aberta.
 
 08/12: o Guilherme deixou a auditoria de lado ("deixa pra lá"); o funil será feito do zero.
+
+22/12: retomada pelo Guilherme. Fluxo atual lido na Kapso e mapeado em [[2026-12-22-atendimento-atual]]. Faltam: Genspark, rotinas do Claude dele, Base44, custo das outras ferramentas e quantos orçamentos fecharam ou se perderam.
