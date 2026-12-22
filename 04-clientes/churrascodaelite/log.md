@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · CRM no Supabase e ficha de cliente
+- **O que:** banco no Supabase conferido e ligado ao painel; CRM em grupo próprio (`crm`); ficha do cliente com Dados, Eventos e Conversa; textos da clínica fora do painel
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos` (sem commit); [[entregas/2026-12-22-plano-atendimento-novo|plano]]
+- **Decisões:** CRM separado no banco; cadastro de cliente próprio do Lucas, diferente do da Apex
+- **Próximo passo:** chave de IA só do Lucas para testar a conversa; ele confirmar os campos da ficha e os preços
+
 ### 2026-12-22 · Estrutura da IA e do CRM, primeira versão local
 - **O que:** adaptei a base da Apex para o Lucas: banco de pedidos, funil em quadro, orçamento, preços e primeira versão do agente. Nada publicado, nada ligado ao WhatsApp
 - **Resultado em:** `entregas/2026-12-22-plano-atendimento-novo.md`, seção Situação
