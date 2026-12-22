@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Telas da Apex de volta no painel do Lucas
+- **O que:** Hoje, Encaminhamentos, Lembretes e Campanhas entraram no menu, adaptadas a eventos. Lembretes seguem a data do evento e estão desligados. A IA pergunta uma vez se a pessoa aceita novidades, e avisa a equipe no WhatsApp quando precisa dela
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos` (sem commit); [[entregas/2026-12-22-plano-atendimento-novo|plano]]
+- **Decisões:** entram todas as telas da Apex, menos a agenda (Guilherme, 22/12). Horários e Pagamento ficaram fora por só servirem à agenda
+- **Próximo passo:** Lucas aprovar os textos dos lembretes e dar o número que recebe os avisos; chave de IA só dele para testar a conversa
+
 ### 2026-12-22 · CRM no Supabase e ficha de cliente
 - **O que:** banco no Supabase conferido e ligado ao painel; CRM em grupo próprio (`crm`); ficha do cliente com Dados, Eventos e Conversa; textos da clínica fora do painel
 - **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos` (sem commit); [[entregas/2026-12-22-plano-atendimento-novo|plano]]

@@ -25,11 +25,13 @@ Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-c
 
 **Supabase criado em 22/12:** projeto `churrasco-da-elite` (`fpvxcvmabymcaumzolru`), Frankfurt, plano gratuito, 0 por mês. Tabelas criadas pelo Guilherme no mesmo dia e conferidas: 33 da base mais 4 da memória da conversa, todas fechadas para a chave pública. O painel local já usa esse banco. O `circulo-oracao` ficou como estava. Depois disso, o CRM foi para um grupo próprio no banco (`crm`: pedidos, histórico, orçamentos, preços e fichas), a ficha do cliente ganhou as abas Dados, Eventos e Conversa, e os textos da clínica saíram do painel. Os campos da ficha ainda precisam da confirmação do Lucas. Para abrir a vaga, o `hub3ps-ads-ops` foi pausado a pedido dele. Uma rotina ainda gravava lá às 03h, com dados do Google Ads parados em 22/07/2026, e vai passar a falhar. Antes de ir ao ar, rever o plano pago: o gratuito pausa quando fica parado.
 
+**Telas do painel, decisão do Guilherme em 22/12:** entram todas as da Apex, menos a agenda "a princípio". Hoje, Encaminhamentos, Lembretes e Campanhas já estão adaptadas a eventos. Horários e Pagamento ficaram fora: um só serve à agenda, o outro cobra sessões em reais pela InfinitePay. A "Agenda de eventos" da lista abaixo fica suspensa. Os lembretes estão desligados, com textos nossos à espera do Lucas. Template e campanha só saem depois de ligar o número na API oficial.
+
 **TOPHAWKS:** assinatura ativa, confirmada pelo Guilherme em 22/12. A licença exige repositório privado e crédito visível.
 
 **Falta confirmar:** os preços com o Lucas: enquanto a tabela não estiver marcada como conferida no painel, a IA não diz valor.
 
-**Falta construir:** menu em PDF como primeira mensagem, PDF do orçamento, retomada de quem não respondeu, reaproveitamento do texto fixo e os textos do painel que ainda dizem "Amanda" e "paciente".
+**Falta construir:** menu em PDF como primeira mensagem, PDF do orçamento, retomada de quem não respondeu e reaproveitamento do texto fixo.
 
 ## Resposta
 **Dá para replicar.** Aproveita a parte difícil (WhatsApp oficial, conversa, painel, atendimento humano, mensagens prontas). Não é copiar e ligar: o CRM não existe, o orçamento não existe e a base foi escrita para uma clínica no Brasil.
