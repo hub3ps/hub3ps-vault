@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Menu enviado com validade de 30 dias
+- **O que:** o menu do cliente fica travado com os preços e os pratos do dia em que lhe chegou. A página e o PDF dizem até quando valem. Ao mudar algo no painel, um aviso diz quantos clientes estão no prazo e não mudam, e quantos já passaram dele e mudam logo
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e `clients/churrascodaelite/site/src/pages/menu.astro`. Testado no computador, dentro e fora do prazo. Nada publicado, sem commit
+- **Decisões:** 30 dias por enquanto, editável em Regras; dentro do prazo o valor não muda (Guilherme, 22/12). Quem fechou fica com o preço que fechou, mesmo depois do prazo (escolha técnica, por validar)
+- **Próximo passo:** o mesmo das entradas abaixo
+
 ### 2026-12-22 · Menus e preços geridos no painel
 - **O que:** item próprio no menu lateral, dividido por ano. Em cada ano, os preços por período, os pratos dos três menus, os acompanhamentos e os textos. Ao lado, extras, localidades com deslocação, e regras (taxa de mão de obra, sinal, validade, antecedência). O que se muda vale logo na página do cliente, no PDF e na IA
 - **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e banco do Supabase. Testado no computador, editando pelo painel. Nada publicado, sem commit
