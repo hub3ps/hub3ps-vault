@@ -19,13 +19,15 @@ Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-c
 | Entrada do formulário do site direto no banco | pronta no servidor; o formulário novo do site fica para depois |
 | Telefone e fuso de Portugal | pronto |
 | Agente do Lucas | primeira versão escrita, com as ações testadas; **ainda não conversou com um modelo de IA real** |
-| Supabase | código adaptado e testado num banco que imita as restrições dele; **projeto ainda não criado** |
+| Supabase | código adaptado e testado num banco que imita as restrições dele; projeto criado, falta criar as tabelas |
 
 **Decisões do Guilherme em 22/12:** banco no Supabase, porque ele quer ver as tabelas; projeto separado no servidor, sobre a mesma base; a planilha sai do fluxo depois; o formulário do site fica só mapeado.
 
-**Falta decidir:** onde criar o projeto no Supabase. A conta `hub3ps` está no plano gratuito com dois projetos ativos, que parece ser o limite, e projeto gratuito é pausado quando fica parado. Confirmar o preço do plano pago antes de assinar.
+**Supabase criado em 22/12:** projeto `churrasco-da-elite` (`fpvxcvmabymcaumzolru`), Frankfurt, plano gratuito, 0 por mês. Ainda sem tabelas: falta o Guilherme gerar a senha do banco e rodar `scripts/configurar_supabase.py`. Para abrir a vaga, o `hub3ps-ads-ops` foi pausado a pedido dele. Uma rotina ainda gravava lá às 03h, com dados do Google Ads parados em 22/07/2026, e vai passar a falhar. Antes de ir ao ar, rever o plano pago: o gratuito pausa quando fica parado.
 
-**Falta confirmar:** a assinatura da comunidade TOPHAWKS, porque a licença da base só permite projeto novo a membro ativo e exige o repositório privado e o crédito visível. E os preços com o Lucas: enquanto a tabela não estiver marcada como conferida no painel, a IA não diz valor.
+**TOPHAWKS:** assinatura ativa, confirmada pelo Guilherme em 22/12. A licença exige repositório privado e crédito visível.
+
+**Falta confirmar:** os preços com o Lucas: enquanto a tabela não estiver marcada como conferida no painel, a IA não diz valor.
 
 **Falta construir:** menu em PDF como primeira mensagem, PDF do orçamento, retomada de quem não respondeu, reaproveitamento do texto fixo e os textos do painel que ainda dizem "Amanda" e "paciente".
 
