@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Estrutura da IA e do CRM, primeira versão local
+- **O que:** adaptei a base da Apex para o Lucas: banco de pedidos, funil em quadro, orçamento, preços e primeira versão do agente. Nada publicado, nada ligado ao WhatsApp
+- **Resultado em:** `entregas/2026-12-22-plano-atendimento-novo.md`, seção Situação
+- **Decisões:** Supabase no lugar do banco em Docker; formulário do site só mapeado; planilha sai do fluxo depois (Guilherme, 22/12)
+- **Próximo passo:** Guilherme decidir o projeto no Supabase; conversar com o agente com um modelo real; Lucas confirmar os preços
+
 ### 2026-12-22 · Grupo de 21/12, pela rotina
 - **O que:** a rotina WhatsApp diário registrou as mensagens de 21/12, 08h43 a 13h10. Sem áudio e sem imagem. Nada omitido
 - **Resultado em:** `fontes/2026-12-22-whatsapp-grupo.md`

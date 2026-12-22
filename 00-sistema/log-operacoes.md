@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-22 · churrascodaelite · Primeira versão da IA com CRM sobre a base da Apex, só local e pronta para Supabase · `04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo.md`
 - 2026-12-22 · churrascodaelite · Perguntas do formulário novo, do Google e da IA comparadas, com proposta do que entra no site · `04-clientes/churrascodaelite/entregas/2026-12-22-perguntas-formularios-e-ia.md`
 - 2026-12-22 · churrascodaelite · Fluxo atual do lead mensagem a mensagem e comparação do formulário do Google com as perguntas da IA · `04-clientes/churrascodaelite/entregas/2026-12-22-fluxo-atual-passo-a-passo.md`
 - 2026-12-22 · churrascodaelite · Custo mensal do atendimento atual e plano para replicar a base da Apex com CRM · `04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo.md`

@@ -16,3 +16,5 @@ Em 19/12, 18h34, o Lucas avisou que, com o link novo na bio, o lead cai num form
 Enquanto isso não se resolve, o link da bio não muda: [[churrascodaelite - Repaginar os links da bio do Instagram]]. O acesso ao Kapso segue pendente: [[churrascodaelite - Acesso ao Capsul e WhatsApp de teste]]. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-21-whatsapp-grupo|2026-12-21-whatsapp-grupo]].
 
 22/12: confirmado na Kapso que a IA não lê a planilha do site novo; ela só grava no formulário do Google do Lucas. Contexto: [[2026-12-22-atendimento-atual]].
+
+22/12: a entrada do formulário direto no banco novo está pronta e testada só localmente. Falta criar o formulário novo no site e publicar o servidor. Ver [[04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo|plano do atendimento novo]].

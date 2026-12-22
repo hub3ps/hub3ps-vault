@@ -1,7 +1,7 @@
 ---
 tipo: entrega
 cliente: churrascodaelite
-status: guardado, retomar depois da coleta do funil atual
+status: em construção, só no Mac do Guilherme
 atualizado: 2026-12-22
 autor: claude
 ---
@@ -9,11 +9,33 @@ autor: claude
 
 Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-captacao-clientes|funil de captação]]. Base conferida no código em 22/12/2026 (`~/Desktop/whatsapp-langchain`), sem alterar nada. Não entrei no servidor da Apex.
 
+## Situação em 22/12/2026
+**A estrutura começou, com o sim do Guilherme.** Está só neste Mac, em `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos`, sem commit e sem publicação. Kapso, Genspark e Apex não foram tocados.
+
+| Parte | Situação |
+|---|---|
+| Banco: pedidos, histórico, preços e orçamentos | pronto e testado |
+| Painel: funil em quadro, ficha do pedido, orçamento e preços | pronto e testado no navegador, com dados de exemplo |
+| Entrada do formulário do site direto no banco | pronta no servidor; o formulário novo do site fica para depois |
+| Telefone e fuso de Portugal | pronto |
+| Agente do Lucas | primeira versão escrita, com as ações testadas; **ainda não conversou com um modelo de IA real** |
+| Supabase | código adaptado e testado num banco que imita as restrições dele; **projeto ainda não criado** |
+
+**Decisões do Guilherme em 22/12:** banco no Supabase, porque ele quer ver as tabelas; projeto separado no servidor, sobre a mesma base; a planilha sai do fluxo depois; o formulário do site fica só mapeado.
+
+**Falta decidir:** onde criar o projeto no Supabase. A conta `hub3ps` está no plano gratuito com dois projetos ativos, que parece ser o limite, e projeto gratuito é pausado quando fica parado. Confirmar o preço do plano pago antes de assinar.
+
+**Falta confirmar:** a assinatura da comunidade TOPHAWKS, porque a licença da base só permite projeto novo a membro ativo e exige o repositório privado e o crédito visível. E os preços com o Lucas: enquanto a tabela não estiver marcada como conferida no painel, a IA não diz valor.
+
+**Falta construir:** menu em PDF como primeira mensagem, PDF do orçamento, retomada de quem não respondeu, reaproveitamento do texto fixo e os textos do painel que ainda dizem "Amanda" e "paciente".
+
 ## Resposta
 **Dá para replicar.** Aproveita a parte difícil (WhatsApp oficial, conversa, painel, atendimento humano, mensagens prontas). Não é copiar e ligar: o CRM não existe, o orçamento não existe e a base foi escrita para uma clínica no Brasil.
 
 ## O que aproveita
 API oficial da Meta junto com o aplicativo do celular, histórico do celular, áudio e imagem, memória, ritmo humano de envio, tela de conversas com assumir e devolver, ficha do cliente, mensagens prontas, campanhas com autorização, avisos à equipe, Google Agenda, horários, logo e ligar ou desligar a IA pelo painel.
+
+> As tabelas abaixo são o retrato de antes da construção.
 
 ## O que precisa de ajuste antes de atender em Portugal
 | Achado | Efeito se não mexer |
