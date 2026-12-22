@@ -12,9 +12,21 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Logo do Churrasco da Elite no painel
+- **O que:** a logo dele substitui a da Hub3Ps no menu lateral, na tela de entrada e na aba do navegador. Versão com fundo escuro para o modo claro
+- **Resultado em:** banco local e Supabase; troca-se em Ajustes › Marca. Pedido do Guilherme, 22/12
+- **Atenção:** o arquivo que temos foi recortado de uma foto e tem pouca definição. Pedir ao Lucas o original em vetor ou PNG grande
+
+### 2026-12-22 · Baixar e compartilhar menus pelo painel
+- **O que:** na ficha do pedido, a equipa abre a página do cliente, copia o link, baixa o PDF ou abre o WhatsApp com a mensagem escrita, por enviar. Em Menus e preços, cada ano tem um PDF geral marcado como uso interno, que só abre com login no painel
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco`. Testado no computador. Nada publicado, sem commit
+- **Decisões:** a opção de baixar e compartilhar é para uso interno (Guilherme, 22/12). O cliente continua sem acesso ao menu geral
+- **Próximo passo:** publicar a página do menu, porque até lá o link do cliente não abre fora do computador
+
 ### 2026-12-22 · Menu enviado com validade de 30 dias
 - **O que:** o menu do cliente fica travado com os preços e os pratos do dia em que lhe chegou. A página e o PDF dizem até quando valem. Ao mudar algo no painel, um aviso diz quantos clientes estão no prazo e não mudam, e quantos já passaram dele e mudam logo
 - **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e `clients/churrascodaelite/site/src/pages/menu.astro`. Testado no computador, dentro e fora do prazo. Nada publicado, sem commit
+- **Prazo por cliente:** na ficha do pedido, no Funil, dá para mudar a data de uma pessoa só (Guilherme, 22/12). Com o prazo já acabado, uma data nova devolve os preços que ela recebeu
 - **Decisões:** 30 dias por enquanto, editável em Regras; dentro do prazo o valor não muda (Guilherme, 22/12). Quem fechou fica com o preço que fechou, mesmo depois do prazo (escolha técnica, por validar)
 - **Próximo passo:** o mesmo das entradas abaixo
 
