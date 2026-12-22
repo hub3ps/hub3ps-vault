@@ -7,7 +7,7 @@ autor: claude
 ---
 # Atendimento do Churrasco da Elite, como é hoje
 
-Mapa visual: [[2026-12-22-mapa-atendimento-atual.canvas|mapa do atendimento atual]]. Lido na Kapso e no Genspark em 22/12/2026, só leitura, nada foi alterado. Horas de Portugal. Serve de base para a estrutura nova, que segue o [[2026-12-08-funil-captacao-clientes|funil de captação]].
+Conversa completa e perguntas repetidas: [[2026-12-22-fluxo-atual-passo-a-passo|fluxo passo a passo]]. Mapa visual: [[2026-12-22-mapa-atendimento-atual.canvas|mapa do atendimento atual]]. Lido na Kapso e no Genspark em 22/12/2026, só leitura, nada foi alterado. Horas de Portugal. Serve de base para a estrutura nova, que segue o [[2026-12-08-funil-captacao-clientes|funil de captação]].
 
 ## Resolver já
 1. **Crédito da Kapso em 1,21 US$** (era 1,33 no começo da manhã). Em zero, a IA para de responder. Recarga automática desligada.
@@ -104,6 +104,6 @@ Só a Kapso com a IA dá cerca de 64 €, três vezes os "20 € por mês" que o
 1. Quais rotinas existem no Claude dele e o texto de cada uma
 2. O que o Genspark faz, com a tela aberta
 3. Acesso ao Base44 e ao script do Google, para levar preços, memória e respostas aprendidas
-4. Como o pedido do formulário do Google chega à IA quando é o cliente que preenche
+4. Qual ferramenta lê o formulário do Google e envia o menu, por onde, e se os dados vão para o Base44. Em 03/12 ele disse que uma IA faz isso; na Kapso não está
 5. O plano e o valor do Claude, do Genspark e do Base44
 6. Quantos orçamentos fechou e perdeu este ano

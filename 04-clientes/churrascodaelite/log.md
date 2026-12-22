@@ -555,3 +555,10 @@ A pedido do Guilherme, leitura da Kapso e do Genspark, sem alterar nada, para re
 - **Base da Apex:** dá para replicar, com CRM, orçamento em PDF e follow-up por construir. Testado: o cadastro recusa telefone de Portugal e o envio oficial só manda texto
 - **Custo previsto:** cerca de 57 € por mês, se o Lucas cancelar Kapso, Claude, Genspark e Base44
 - **Aguarda:** o Lucas liberar o Base44, pedido pelo Guilherme em 22/12. Só depois da coleta completa se decide a adaptação da Apex e os custos. Plano guardado em [[entregas/2026-12-22-plano-atendimento-novo|nota]]
+
+## 22/12 · Fluxo atual passo a passo
+Conversa da IA mapeada mensagem a mensagem e comparada com o formulário do Google, em [[entregas/2026-12-22-fluxo-atual-passo-a-passo|nota]] e no bloco 9 do mapa. Nada alterado na Kapso.
+- **Repetição:** a IA não lê o formulário. Se o telefone não tem memória no Base44, pede de novo tipo, data, pessoas, local, crianças e e-mail
+- **Só a IA pergunta:** hora de servir, idade das crianças, vegetarianos, menu e acompanhamentos
+- **Direção do Guilherme para o fluxo novo:** recolher o máximo no formulário do site e a IA chamar no WhatsApp já com o menu
+- **Falta confirmar com o Lucas:** qual ferramenta lê o formulário do Google e por onde envia o menu

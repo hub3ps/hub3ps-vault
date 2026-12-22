@@ -31,7 +31,7 @@ API oficial da Meta junto com o aplicativo do celular, histórico do celular, á
 3. **Orçamento:** conta e PDF, com a tabela de preços editável no painel em vez de escrita em três lugares
 4. **Agenda de eventos:** até 3 por dia, com aprovação do Lucas acima disso
 5. **Follow-up por etapa:** 1, 3 e 7 dias, com parada automática quando o cliente responde. Substitui as rotinas do Claude
-6. **Entrada do formulário novo do site**, direto no CRM e com a IA chamando
+6. **Entrada do formulário novo do site**, direto no CRM e com a IA chamando no WhatsApp já com o menu, sem repetir perguntas (pedido do Guilherme em 22/12, detalhe no [[2026-12-22-fluxo-atual-passo-a-passo|fluxo passo a passo]])
 7. **Venda de volta para a Meta:** sinal pago vira `Purchase` com valor, para saber qual anúncio vendeu
 8. **Pós-evento:** pedido de avaliação e reativação
 9. **Painel do funil:** leads, orçamentos, reuniões, fechados, valor e perda por motivo

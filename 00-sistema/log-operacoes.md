@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-22 · churrascodaelite · Fluxo atual do lead mensagem a mensagem e comparação do formulário do Google com as perguntas da IA · `04-clientes/churrascodaelite/entregas/2026-12-22-fluxo-atual-passo-a-passo.md`
 - 2026-12-22 · churrascodaelite · Custo mensal do atendimento atual e plano para replicar a base da Apex com CRM · `04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo.md`
 - 2026-12-22 · churrascodaelite · Mapa do atendimento atual (Kapso, Base44, Claude do Lucas, Genspark), só leitura, com o que a base da Apex aproveita · `04-clientes/churrascodaelite/entregas/2026-12-22-atendimento-atual.md`
 - 2026-12-22 · churrascodaelite · WhatsApp diário: grupo de 21/12 registrado (verba dos anúncios vai a no máximo 15 € por dia no fim do ano, com o ok do Lucas; cartão parece sem saldo de novo; ideia do vídeo antes do menu aceita; "To fazendo" do Lucas sem dizer a quê); 1 tarefa nova, 3 atualizadas e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-22-whatsapp-grupo.md`

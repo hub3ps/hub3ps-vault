@@ -1,94 +1,1057 @@
 {
-	"nodes":[
-		{"id":"gia","type":"group","x":840,"y":-110,"width":1876,"height":1040,"color":"4","label":"3. Conversa conduzida pela IA Heloísa (Claude Sonnet 5.5)"},
-		{"id":"gsis","type":"group","x":840,"y":1058,"width":1876,"height":515,"color":"5","label":"5. O que trabalha por trás da IA"},
-		{"id":"ggen","type":"group","x":840,"y":1702,"width":1876,"height":442,"color":"3","label":"7. Genspark (o \"Spark\")"},
-		{"id":"grot","type":"group","x":0,"y":1058,"width":742,"height":1086,"color":"6","label":"6. Follow-up, feito fora da Kapso"},
-		{"id":"gdep","type":"group","x":2814,"y":1058,"width":700,"height":1086,"label":"8. O que isto pede à estrutura nova"},
-		{"id":"ghum","type":"group","x":2860,"y":-110,"width":392,"height":1040,"color":"2","label":"4. Fechamento, feito à mão"},
-		{"id":"gent","type":"group","x":0,"y":-110,"width":336,"height":1040,"label":"1. Por onde o cliente chega"},
-		{"id":"gkap","type":"group","x":434,"y":-110,"width":308,"height":1040,"label":"2. A porta de entrada"},
-		{"id":"gleg","type":"group","x":672,"y":-405,"width":1302,"height":202,"label":"Cores"},
-		{"id":"titulo","type":"text","text":"# Atendimento do Churrasco da Elite, como é hoje\nLido na Kapso em 22/12/2026, sem mexer em nada. Horas de Portugal. Detalhe, provas e dúvidas: [[2026-12-22-atendimento-atual]]","x":0,"y":-386,"width":630,"height":175},
-		{"id":"leg0","type":"text","text":"**IA Heloísa**\nresponde na Kapso","x":686,"y":-368,"width":200,"height":129,"color":"4"},
-		{"id":"leg1","type":"text","text":"**Lucas e equipe**\ntrabalho à mão","x":899,"y":-368,"width":200,"height":129,"color":"2"},
-		{"id":"leg2","type":"text","text":"**Sistema**\nguarda ou calcula","x":1113,"y":-368,"width":200,"height":129,"color":"5"},
-		{"id":"leg3","type":"text","text":"**Claude do Lucas**\nrotinas por fora","x":1326,"y":-368,"width":200,"height":129,"color":"6"},
-		{"id":"leg4","type":"text","text":"**A confirmar**\ncom o Lucas","x":1540,"y":-368,"width":200,"height":129,"color":"3"},
-		{"id":"leg5","type":"text","text":"**Problema**\nhoje","x":1754,"y":-368,"width":200,"height":129,"color":"1"},
-		{"id":"e1","type":"text","text":"**Bio, site antigo e indicação**\nchamam direto no WhatsApp","x":21,"y":-74,"width":294,"height":110},
-		{"id":"e2","type":"text","text":"**Anúncio com botão de WhatsApp**\n18 contatos desde 06/11","x":21,"y":64,"width":294,"height":110},
-		{"id":"e3","type":"text","text":"**Formulário do Google**\nIA manda o link se o cliente preferir preencher","x":21,"y":202,"width":294,"height":138,"color":"5"},
-		{"id":"e4","type":"text","text":"**E-mail**\nsegundo o Lucas, é o Genspark que cuida. Não aparece no nosso acesso","x":21,"y":368,"width":294,"height":138,"color":"3"},
-		{"id":"e5","type":"text","text":"**Formulário novo do site**\n`eventos.churrascodaelite.pt`\nGrava só na nossa planilha","x":21,"y":534,"width":294,"height":166,"color":"5"},
-		{"id":"e5r","type":"text","text":"**Buraco:** a IA não vê este pedido. O lead do anúncio novo fica sem resposta e sem acompanhamento da IA","x":21,"y":727,"width":294,"height":175,"color":"1"},
-		{"id":"num","type":"text","text":"**WhatsApp +351 936 608 889**\nAPI oficial da Meta, ligada pela Kapso. O Lucas também responde pelo aplicativo no celular","x":455,"y":-74,"width":266,"height":202},
-		{"id":"kapso","type":"text","text":"**Kapso**\nFluxo com 2 peças só: chegou mensagem → chama a IA","x":455,"y":175,"width":266,"height":184,"color":"5"},
-		{"id":"cred","type":"text","text":"**Crédito em 1,21 US$**\nEm zero, a IA para de responder. Recarga automática desligada","x":455,"y":405,"width":266,"height":184,"color":"1"},
-		{"id":"custo","type":"text","text":"**Custo por mês**\nPlano de 25 US$ e cerca de 43 US$ de IA","x":455,"y":635,"width":266,"height":156},
-		{"id":"h","type":"text","text":"## Heloísa\nSe apresenta como consultora de eventos. Lê a memória do cliente antes de cada conversa e grava no fim","x":861,"y":-74,"width":308,"height":230,"color":"4"},
-		{"id":"p1","type":"text","text":"**1. Recebe**\nApresenta-se e descobre se é evento, curso, parceria ou outro assunto","x":861,"y":202,"width":420,"height":175,"color":"4"},
-		{"id":"p2","type":"text","text":"**2. Recolhe os dados**\nTipo, data, hora de servir, local, pessoas, crianças, vegetarianos, nome e e-mail. Sem isso não fala de preço","x":1330,"y":202,"width":420,"height":175,"color":"4"},
-		{"id":"p3","type":"text","text":"**3. Confere a data**\nAté 3 eventos por dia. Dia cheio: só o Lucas aprova","x":1792,"y":202,"width":420,"height":175,"color":"4"},
-		{"id":"p4","type":"text","text":"**4. Manda o menu**\nResumo do pedido e PDF do ano certo, por WhatsApp e e-mail. Registra o pedido no formulário","x":2254,"y":202,"width":420,"height":175,"color":"4"},
-		{"id":"p5","type":"text","text":"**5. Ajuda a escolher**\nMenu 1, 2 ou 3 e 5 acompanhamentos. Tira dúvidas","x":2254,"y":432,"width":420,"height":175,"color":"4"},
-		{"id":"p6","type":"text","text":"**6. Faz o orçamento**\nPDF válido por 15 dias. Se a conta falhar, passa à equipe","x":1792,"y":432,"width":420,"height":175,"color":"4"},
-		{"id":"p7","type":"text","text":"**7. Oferece extras**\nEntradas, sobremesas, bar, foto, bolo, decoração, aluguel","x":1330,"y":432,"width":420,"height":175,"color":"4"},
-		{"id":"p8","type":"text","text":"**8. Pede o sinal**\n60% para reservar e 40% até 1 dia antes. Pede o comprovante","x":861,"y":432,"width":420,"height":175,"color":"4"},
-		{"id":"regras","type":"text","text":"**Regras da conversa**\nMínimo de 20 pessoas · 1 mês de antecedência, 4 meses de junho a setembro · até 5 anos grátis, 6 a 11 metade · preço por pessoa + IVA, muda por ano, por mês (dezembro) e no Porto · 2 a 3 perguntas por mensagem, com pausas para parecer gente","x":1218,"y":-74,"width":707,"height":230},
-		{"id":"curso","type":"text","text":"**Oferta vencida:** quem pergunta pelo curso ainda recebe \"Black Friday, 49,90 €\" e o link da página da Black. A regra está escrita dentro do código, não na base de conhecimento","x":1974,"y":-74,"width":700,"height":230,"color":"1"},
-		{"id":"desvio","type":"text","text":"**A IA para e passa à equipe quando:** o sinal foi enviado ou o evento já está fechado · pedem desconto ou reclamam · querem mudar data, hora ou menu · menu especial, feijoada ou Porto · mais de 150 pessoas · parceria, fornecedor ou imprensa · cliente antigo · suspeita de concorrente (recebe só uma resposta educada, sem menu nem preço)","x":861,"y":672,"width":1813,"height":221,"color":"2"},
-		{"id":"b44","type":"text","text":"## Base44, a calculadora\nNa prática, já é o CRM:\n- faz a conta e o PDF do orçamento\n- guarda a memória de cada cliente: nome, resumo, etapa, último orçamento\n- guarda mais de 50 respostas aprendidas com a equipe\n- guarda o estado do evento (fechado ou não)\n\nPede login do Lucas. Não entrei","x":861,"y":1104,"width":574,"height":432,"color":"5"},
-		{"id":"gs","type":"text","text":"## Script do Google\nPonte da IA com a conta Google do Lucas:\n- consulta quantos eventos há no dia\n- manda o menu por e-mail\n- alerta a equipe sobre oportunidades\n\nA agenda e a caixa por trás dele não são visíveis daqui","x":1477,"y":1104,"width":560,"height":432,"color":"5"},
-		{"id":"gf","type":"text","text":"## Formulário do Google\nA lista de pedidos do Lucas. A IA preenche por ele, com nome, contato, tipo, data, pessoas, crianças, local e bar.\n\nQuem preenche o formulário sozinho também cai aqui","x":2079,"y":1104,"width":595,"height":432,"color":"5"},
-		{"id":"cl","type":"text","text":"## Claude do Lucas, ligado à Kapso\nÉ a única ligação externa ativa. Lê a memória dos clientes sozinho: aos :12 de toda hora, dia e noite, e aos :26 desde as 9h26. É quase certo que são rotinas agendadas","x":21,"y":1104,"width":700,"height":212,"color":"6"},
-		{"id":"t1","type":"text","text":"**O que envia**\n\"Já conseguiste ver o menu?\", proposta depois da reunião, desconto especial, \"fecha hoje com 10%\", promoção de 2027. São 23 mensagens prontas na Meta, 22 aprovadas","x":21,"y":1362,"width":700,"height":193,"color":"6"},
-		{"id":"t2","type":"text","text":"**Quase metade não chega**\nDe 112 enviadas, 52 falharam, 60 foram entregues, 40 lidas e 12 respondidas. O erro que abri é da Meta: conta do WhatsApp com problema de pagamento (131042). Hoje a mesma pessoa foi tentada duas vezes, as duas falharam","x":21,"y":1601,"width":700,"height":248,"color":"1"},
-		{"id":"t3","type":"text","text":"**A confirmar com o Lucas**\nQuantas rotinas há, o que cada uma decide e se o Genspark também envia. Só dá para ver na conta Claude dele","x":21,"y":1895,"width":700,"height":212,"color":"3"},
-		{"id":"gen1","type":"text","text":"## O que sabemos\nO Lucas chama de \"cérebro do e-mail\". No WhatsApp há um \"Churrasco Agente\" que marca reuniões, manda o link do Meet e oferece lembrete","x":861,"y":1748,"width":574,"height":359,"color":"3"},
-		{"id":"gen2","type":"text","text":"## O que vimos\nNada dele. O nosso acesso é uma conta grátis com o Lucas como contato no chat. Sem agentes, fluxos ou e-mails compartilhados","x":1477,"y":1748,"width":560,"height":359,"color":"1"},
-		{"id":"gen3","type":"text","text":"## O que falta\nO Lucas mostrar a tela numa chamada curta, ou pôr o Guilherme na equipe dele no Genspark","x":2079,"y":1748,"width":595,"height":359,"color":"3"},
-		{"id":"d1","type":"text","text":"**Um lugar só.** Hoje são 6 peças: Kapso, Claude, Base44, script do Google, formulário e Genspark. Não achei aviso para quando uma falha","x":2835,"y":1104,"width":658,"height":212},
-		{"id":"d2","type":"text","text":"**CRM à vista.** As etapas existem, mas escondidas na memória da IA. Precisa de funil com etapa, valor e motivo de perda","x":2835,"y":1352,"width":658,"height":212},
-		{"id":"d3","type":"text","text":"**Base da Apex aproveita:** conversa com áudio e imagem, API oficial, atendimento humano no painel, mensagens prontas, lembretes, campanhas","x":2835,"y":1601,"width":658,"height":230,"color":"4"},
-		{"id":"d4","type":"text","text":"**Falta construir:** funil de vendas, orçamento em PDF, regra de 3 eventos por dia, follow-up por etapa, entrada do formulário novo, sinal em euro","x":2835,"y":1868,"width":658,"height":239,"color":"2"},
-		{"id":"lucas","type":"text","text":"## Lucas e equipe\nRespondem pelo WhatsApp do celular. Com evento fechado, a IA só avisa que a equipe responde","x":2881,"y":-74,"width":350,"height":202,"color":"2"},
-		{"id":"f1","type":"text","text":"**Reunião**\nsempre proposta em casamento; em Sintra ou online","x":2881,"y":175,"width":350,"height":147,"color":"2"},
-		{"id":"f2","type":"text","text":"**Confirma o pagamento**\nconfere o comprovante e responde ao cliente","x":2881,"y":368,"width":350,"height":147,"color":"2"},
-		{"id":"f3","type":"text","text":"**Evento marcado e feito**\nhá mensagens prontas de 3 dias antes e da véspera, sem envio registrado","x":2881,"y":561,"width":350,"height":147,"color":"2"},
-		{"id":"f4","type":"text","text":"**Depois do evento**\nnão achei pedido de avaliação nem reativação","x":2881,"y":754,"width":350,"height":147,"color":"1"}
+	"nodes": [
+		{
+			"id": "gia",
+			"type": "group",
+			"x": 840,
+			"y": -110,
+			"width": 1876,
+			"height": 1040,
+			"color": "4",
+			"label": "3. Conversa conduzida pela IA Heloísa (Claude Sonnet 5.5)"
+		},
+		{
+			"id": "gsis",
+			"type": "group",
+			"x": 840,
+			"y": 1058,
+			"width": 1876,
+			"height": 515,
+			"color": "5",
+			"label": "5. O que trabalha por trás da IA"
+		},
+		{
+			"id": "ggen",
+			"type": "group",
+			"x": 840,
+			"y": 1702,
+			"width": 1876,
+			"height": 442,
+			"color": "3",
+			"label": "7. Genspark (o \"Spark\")"
+		},
+		{
+			"id": "grot",
+			"type": "group",
+			"x": 0,
+			"y": 1058,
+			"width": 742,
+			"height": 1086,
+			"color": "6",
+			"label": "6. Follow-up, feito fora da Kapso"
+		},
+		{
+			"id": "gdep",
+			"type": "group",
+			"x": 2814,
+			"y": 1058,
+			"width": 700,
+			"height": 1086,
+			"label": "8. O que isto pede à estrutura nova"
+		},
+		{
+			"id": "ghum",
+			"type": "group",
+			"x": 2860,
+			"y": -110,
+			"width": 392,
+			"height": 1040,
+			"color": "2",
+			"label": "4. Fechamento, feito à mão"
+		},
+		{
+			"id": "gent",
+			"type": "group",
+			"x": 0,
+			"y": -110,
+			"width": 336,
+			"height": 1040,
+			"label": "1. Por onde o cliente chega"
+		},
+		{
+			"id": "gkap",
+			"type": "group",
+			"x": 434,
+			"y": -110,
+			"width": 308,
+			"height": 1040,
+			"label": "2. A porta de entrada"
+		},
+		{
+			"id": "gleg",
+			"type": "group",
+			"x": 672,
+			"y": -405,
+			"width": 1302,
+			"height": 202,
+			"label": "Cores"
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Atendimento do Churrasco da Elite, como é hoje\nLido na Kapso em 22/12/2026, sem mexer em nada. Horas de Portugal. Detalhe, provas e dúvidas: [[2026-12-22-atendimento-atual]]",
+			"x": 0,
+			"y": -386,
+			"width": 630,
+			"height": 175
+		},
+		{
+			"id": "leg0",
+			"type": "text",
+			"text": "**IA Heloísa**\nresponde na Kapso",
+			"x": 686,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "4"
+		},
+		{
+			"id": "leg1",
+			"type": "text",
+			"text": "**Lucas e equipe**\ntrabalho à mão",
+			"x": 899,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "2"
+		},
+		{
+			"id": "leg2",
+			"type": "text",
+			"text": "**Sistema**\nguarda ou calcula",
+			"x": 1113,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "5"
+		},
+		{
+			"id": "leg3",
+			"type": "text",
+			"text": "**Claude do Lucas**\nrotinas por fora",
+			"x": 1326,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "6"
+		},
+		{
+			"id": "leg4",
+			"type": "text",
+			"text": "**A confirmar**\ncom o Lucas",
+			"x": 1540,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "3"
+		},
+		{
+			"id": "leg5",
+			"type": "text",
+			"text": "**Problema**\nhoje",
+			"x": 1754,
+			"y": -368,
+			"width": 200,
+			"height": 129,
+			"color": "1"
+		},
+		{
+			"id": "e1",
+			"type": "text",
+			"text": "**Bio, site antigo e indicação**\nchamam direto no WhatsApp",
+			"x": 21,
+			"y": -74,
+			"width": 294,
+			"height": 110
+		},
+		{
+			"id": "e2",
+			"type": "text",
+			"text": "**Anúncio com botão de WhatsApp**\n18 contatos desde 06/11",
+			"x": 21,
+			"y": 64,
+			"width": 294,
+			"height": 110
+		},
+		{
+			"id": "e3",
+			"type": "text",
+			"text": "**Formulário do Google**\nIA manda o link se o cliente preferir preencher",
+			"x": 21,
+			"y": 202,
+			"width": 294,
+			"height": 138,
+			"color": "5"
+		},
+		{
+			"id": "e4",
+			"type": "text",
+			"text": "**E-mail**\nsegundo o Lucas, é o Genspark que cuida. Não aparece no nosso acesso",
+			"x": 21,
+			"y": 368,
+			"width": 294,
+			"height": 138,
+			"color": "3"
+		},
+		{
+			"id": "e5",
+			"type": "text",
+			"text": "**Formulário novo do site**\n`eventos.churrascodaelite.pt`\nGrava só na nossa planilha",
+			"x": 21,
+			"y": 534,
+			"width": 294,
+			"height": 166,
+			"color": "5"
+		},
+		{
+			"id": "e5r",
+			"type": "text",
+			"text": "**Buraco:** a IA não vê este pedido. O lead do anúncio novo fica sem resposta e sem acompanhamento da IA",
+			"x": 21,
+			"y": 727,
+			"width": 294,
+			"height": 175,
+			"color": "1"
+		},
+		{
+			"id": "num",
+			"type": "text",
+			"text": "**WhatsApp +351 936 608 889**\nAPI oficial da Meta, ligada pela Kapso. O Lucas também responde pelo aplicativo no celular",
+			"x": 455,
+			"y": -74,
+			"width": 266,
+			"height": 202
+		},
+		{
+			"id": "kapso",
+			"type": "text",
+			"text": "**Kapso**\nFluxo com 2 peças só: chegou mensagem → chama a IA",
+			"x": 455,
+			"y": 175,
+			"width": 266,
+			"height": 184,
+			"color": "5"
+		},
+		{
+			"id": "cred",
+			"type": "text",
+			"text": "**Crédito em 1,21 US$**\nEm zero, a IA para de responder. Recarga automática desligada",
+			"x": 455,
+			"y": 405,
+			"width": 266,
+			"height": 184,
+			"color": "1"
+		},
+		{
+			"id": "custo",
+			"type": "text",
+			"text": "**Custo por mês**\nPlano de 25 US$ e cerca de 43 US$ de IA",
+			"x": 455,
+			"y": 635,
+			"width": 266,
+			"height": 156
+		},
+		{
+			"id": "h",
+			"type": "text",
+			"text": "## Heloísa\nSe apresenta como consultora de eventos. Lê a memória do cliente antes de cada conversa e grava no fim",
+			"x": 861,
+			"y": -74,
+			"width": 308,
+			"height": 230,
+			"color": "4"
+		},
+		{
+			"id": "p1",
+			"type": "text",
+			"text": "**1. Recebe**\nApresenta-se e descobre se é evento, curso, parceria ou outro assunto",
+			"x": 861,
+			"y": 202,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p2",
+			"type": "text",
+			"text": "**2. Recolhe os dados**\nTipo, data, hora de servir, local, pessoas, crianças, vegetarianos, nome e e-mail. Sem isso não fala de preço",
+			"x": 1330,
+			"y": 202,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p3",
+			"type": "text",
+			"text": "**3. Confere a data**\nAté 3 eventos por dia. Dia cheio: só o Lucas aprova",
+			"x": 1792,
+			"y": 202,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p4",
+			"type": "text",
+			"text": "**4. Manda o menu**\nResumo do pedido e PDF do ano certo, por WhatsApp e e-mail. Registra o pedido no formulário",
+			"x": 2254,
+			"y": 202,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p5",
+			"type": "text",
+			"text": "**5. Ajuda a escolher**\nMenu 1, 2 ou 3 e 5 acompanhamentos. Tira dúvidas",
+			"x": 2254,
+			"y": 432,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p6",
+			"type": "text",
+			"text": "**6. Faz o orçamento**\nPDF válido por 15 dias. Se a conta falhar, passa à equipe",
+			"x": 1792,
+			"y": 432,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p7",
+			"type": "text",
+			"text": "**7. Oferece extras**\nEntradas, sobremesas, bar, foto, bolo, decoração, aluguel",
+			"x": 1330,
+			"y": 432,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "p8",
+			"type": "text",
+			"text": "**8. Pede o sinal**\n60% para reservar e 40% até 1 dia antes. Pede o comprovante",
+			"x": 861,
+			"y": 432,
+			"width": 420,
+			"height": 175,
+			"color": "4"
+		},
+		{
+			"id": "regras",
+			"type": "text",
+			"text": "**Regras da conversa**\nMínimo de 20 pessoas · 1 mês de antecedência, 4 meses de junho a setembro · até 5 anos grátis, 6 a 11 metade · preço por pessoa + IVA, muda por ano, por mês (dezembro) e no Porto · 2 a 3 perguntas por mensagem, com pausas para parecer gente",
+			"x": 1218,
+			"y": -74,
+			"width": 707,
+			"height": 230
+		},
+		{
+			"id": "curso",
+			"type": "text",
+			"text": "**Oferta vencida:** quem pergunta pelo curso ainda recebe \"Black Friday, 49,90 €\" e o link da página da Black. A regra está escrita dentro do código, não na base de conhecimento",
+			"x": 1974,
+			"y": -74,
+			"width": 700,
+			"height": 230,
+			"color": "1"
+		},
+		{
+			"id": "desvio",
+			"type": "text",
+			"text": "**A IA para e passa à equipe quando:** o sinal foi enviado ou o evento já está fechado · pedem desconto ou reclamam · querem mudar data, hora ou menu · menu especial, feijoada ou Porto · mais de 150 pessoas · parceria, fornecedor ou imprensa · cliente antigo · suspeita de concorrente (recebe só uma resposta educada, sem menu nem preço)",
+			"x": 861,
+			"y": 672,
+			"width": 1813,
+			"height": 221,
+			"color": "2"
+		},
+		{
+			"id": "b44",
+			"type": "text",
+			"text": "## Base44, a calculadora\nNa prática, já é o CRM:\n- faz a conta e o PDF do orçamento\n- guarda a memória de cada cliente: nome, resumo, etapa, último orçamento\n- guarda mais de 50 respostas aprendidas com a equipe\n- guarda o estado do evento (fechado ou não)\n\nPede login do Lucas. Não entrei",
+			"x": 861,
+			"y": 1104,
+			"width": 574,
+			"height": 432,
+			"color": "5"
+		},
+		{
+			"id": "gs",
+			"type": "text",
+			"text": "## Script do Google\nPonte da IA com a conta Google do Lucas:\n- consulta quantos eventos há no dia\n- manda o menu por e-mail\n- alerta a equipe sobre oportunidades\n\nA agenda e a caixa por trás dele não são visíveis daqui",
+			"x": 1477,
+			"y": 1104,
+			"width": 560,
+			"height": 432,
+			"color": "5"
+		},
+		{
+			"id": "gf",
+			"type": "text",
+			"text": "## Formulário do Google\nA lista de pedidos do Lucas. A IA preenche por ele, com nome, contato, tipo, data, pessoas, crianças, local e bar.\n\nQuem preenche o formulário sozinho também cai aqui",
+			"x": 2079,
+			"y": 1104,
+			"width": 595,
+			"height": 432,
+			"color": "5"
+		},
+		{
+			"id": "cl",
+			"type": "text",
+			"text": "## Claude do Lucas, ligado à Kapso\nÉ a única ligação externa ativa. Lê a memória dos clientes sozinho: aos :12 de toda hora, dia e noite, e aos :26 desde as 9h26. É quase certo que são rotinas agendadas",
+			"x": 21,
+			"y": 1104,
+			"width": 700,
+			"height": 212,
+			"color": "6"
+		},
+		{
+			"id": "t1",
+			"type": "text",
+			"text": "**O que envia**\n\"Já conseguiste ver o menu?\", proposta depois da reunião, desconto especial, \"fecha hoje com 10%\", promoção de 2027. São 23 mensagens prontas na Meta, 22 aprovadas",
+			"x": 21,
+			"y": 1362,
+			"width": 700,
+			"height": 193,
+			"color": "6"
+		},
+		{
+			"id": "t2",
+			"type": "text",
+			"text": "**Quase metade não chega**\nDe 112 enviadas, 52 falharam, 60 foram entregues, 40 lidas e 12 respondidas. O erro que abri é da Meta: conta do WhatsApp com problema de pagamento (131042). Hoje a mesma pessoa foi tentada duas vezes, as duas falharam",
+			"x": 21,
+			"y": 1601,
+			"width": 700,
+			"height": 248,
+			"color": "1"
+		},
+		{
+			"id": "t3",
+			"type": "text",
+			"text": "**A confirmar com o Lucas**\nQuantas rotinas há, o que cada uma decide e se o Genspark também envia. Só dá para ver na conta Claude dele",
+			"x": 21,
+			"y": 1895,
+			"width": 700,
+			"height": 212,
+			"color": "3"
+		},
+		{
+			"id": "gen1",
+			"type": "text",
+			"text": "## O que sabemos\nO Lucas chama de \"cérebro do e-mail\". No WhatsApp há um \"Churrasco Agente\" que marca reuniões, manda o link do Meet e oferece lembrete",
+			"x": 861,
+			"y": 1748,
+			"width": 574,
+			"height": 359,
+			"color": "3"
+		},
+		{
+			"id": "gen2",
+			"type": "text",
+			"text": "## O que vimos\nNada dele. O nosso acesso é uma conta grátis com o Lucas como contato no chat. Sem agentes, fluxos ou e-mails compartilhados",
+			"x": 1477,
+			"y": 1748,
+			"width": 560,
+			"height": 359,
+			"color": "1"
+		},
+		{
+			"id": "gen3",
+			"type": "text",
+			"text": "## O que falta\nO Lucas mostrar a tela numa chamada curta, ou pôr o Guilherme na equipe dele no Genspark",
+			"x": 2079,
+			"y": 1748,
+			"width": 595,
+			"height": 359,
+			"color": "3"
+		},
+		{
+			"id": "d1",
+			"type": "text",
+			"text": "**Um lugar só.** Hoje são 6 peças: Kapso, Claude, Base44, script do Google, formulário e Genspark. Não achei aviso para quando uma falha",
+			"x": 2835,
+			"y": 1104,
+			"width": 658,
+			"height": 212
+		},
+		{
+			"id": "d2",
+			"type": "text",
+			"text": "**CRM à vista.** As etapas existem, mas escondidas na memória da IA. Precisa de funil com etapa, valor e motivo de perda",
+			"x": 2835,
+			"y": 1352,
+			"width": 658,
+			"height": 212
+		},
+		{
+			"id": "d3",
+			"type": "text",
+			"text": "**Base da Apex aproveita:** conversa com áudio e imagem, API oficial, atendimento humano no painel, mensagens prontas, lembretes, campanhas",
+			"x": 2835,
+			"y": 1601,
+			"width": 658,
+			"height": 230,
+			"color": "4"
+		},
+		{
+			"id": "d4",
+			"type": "text",
+			"text": "**Falta construir:** funil de vendas, orçamento em PDF, regra de 3 eventos por dia, follow-up por etapa, entrada do formulário novo, sinal em euro",
+			"x": 2835,
+			"y": 1868,
+			"width": 658,
+			"height": 239,
+			"color": "2"
+		},
+		{
+			"id": "lucas",
+			"type": "text",
+			"text": "## Lucas e equipe\nRespondem pelo WhatsApp do celular. Com evento fechado, a IA só avisa que a equipe responde",
+			"x": 2881,
+			"y": -74,
+			"width": 350,
+			"height": 202,
+			"color": "2"
+		},
+		{
+			"id": "f1",
+			"type": "text",
+			"text": "**Reunião**\nsempre proposta em casamento; em Sintra ou online",
+			"x": 2881,
+			"y": 175,
+			"width": 350,
+			"height": 147,
+			"color": "2"
+		},
+		{
+			"id": "f2",
+			"type": "text",
+			"text": "**Confirma o pagamento**\nconfere o comprovante e responde ao cliente",
+			"x": 2881,
+			"y": 368,
+			"width": 350,
+			"height": 147,
+			"color": "2"
+		},
+		{
+			"id": "f3",
+			"type": "text",
+			"text": "**Evento marcado e feito**\nhá mensagens prontas de 3 dias antes e da véspera, sem envio registrado",
+			"x": 2881,
+			"y": 561,
+			"width": 350,
+			"height": 147,
+			"color": "2"
+		},
+		{
+			"id": "f4",
+			"type": "text",
+			"text": "**Depois do evento**\nnão achei pedido de avaliação nem reativação",
+			"x": 2881,
+			"y": 754,
+			"width": 350,
+			"height": 147,
+			"color": "1"
+		},
+		{
+			"id": "xg",
+			"type": "group",
+			"x": 0,
+			"y": 2270,
+			"width": 3514,
+			"height": 1010,
+			"label": "9. O fluxo de hoje, mensagem a mensagem",
+			"color": "4"
+		},
+		{
+			"id": "xa1",
+			"type": "text",
+			"x": 21,
+			"y": 2306,
+			"width": 670,
+			"height": 150,
+			"text": "**Entrada pelo formulário do Google**\nA pessoa preenche tipo, data, pessoas, nome, e-mail e telemóvel. Local, crianças e extras são opcionais",
+			"color": "5"
+		},
+		{
+			"id": "xa2",
+			"type": "text",
+			"x": 721,
+			"y": 2306,
+			"width": 670,
+			"height": 150,
+			"text": "**Alguém lê o pedido e manda o menu**\nO Lucas contou em 03/12 que uma IA faz isso. Não está na Kapso. Falta saber qual ferramenta e se vai por e-mail ou WhatsApp",
+			"color": "3"
+		},
+		{
+			"id": "xa3",
+			"type": "text",
+			"x": 1421,
+			"y": 2306,
+			"width": 670,
+			"height": 150,
+			"text": "**A pessoa escreve no WhatsApp**\nA IA procura o telefone na memória do Base44. Ela não lê o formulário",
+			"color": "4"
+		},
+		{
+			"id": "xa4",
+			"type": "text",
+			"x": 2121,
+			"y": 2306,
+			"width": 670,
+			"height": 150,
+			"text": "**Telefone sem memória: pergunta tudo de novo**\nÉ aqui que nasce a repetição",
+			"color": "1"
+		},
+		{
+			"id": "xa5",
+			"type": "text",
+			"x": 2821,
+			"y": 2306,
+			"width": 670,
+			"height": 150,
+			"text": "**Telefone com memória: continua**\n\"Olá de novo, Ana! Da última vez falámos do teu aniversário...\"",
+			"color": "4"
+		},
+		{
+			"id": "xb1",
+			"type": "text",
+			"x": 21,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**1. Apresentação**\n\"Olá\" com o primeiro nome, diz que é a Heloísa e pergunta que evento a pessoa está a planear. Quem chama direto no WhatsApp também começa aqui",
+			"color": "4"
+		},
+		{
+			"id": "xb2",
+			"type": "text",
+			"x": 458,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**2. Dados**\n2 a 3 perguntas por mensagem. \"E a que horas gostavam de começar a servir o churrasco?\"\nSem tudo, não fala de menu nem de preço",
+			"color": "4"
+		},
+		{
+			"id": "xb3",
+			"type": "text",
+			"x": 895,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**3. Agenda**\nConsulta sem comentar. Dia com 3 eventos: diz que o Lucas confirma",
+			"color": "4"
+		},
+		{
+			"id": "xb4",
+			"type": "text",
+			"x": 1332,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**4. Menu**\nResumo do pedido e PDF, que muda só pela data e pelo local. Depois grava o pedido no formulário do Google",
+			"color": "4"
+		},
+		{
+			"id": "xb5",
+			"type": "text",
+			"x": 1769,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**5. Escolha**\nPede menu 1, 2 ou 3 e os 5 acompanhamentos",
+			"color": "4"
+		},
+		{
+			"id": "xb6",
+			"type": "text",
+			"x": 2206,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**6. Orçamento**\n\"Excelente escolha! Vou já preparar o teu orçamento, só um momentinho.\"\nPDF válido por 15 dias",
+			"color": "4"
+		},
+		{
+			"id": "xb7",
+			"type": "text",
+			"x": 2643,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**7. Extras**\nAgora ou mais perto da data. \"E para brindar? Temos bar móvel com barman...\"",
+			"color": "4"
+		},
+		{
+			"id": "xb8",
+			"type": "text",
+			"x": 3080,
+			"y": 2520,
+			"width": 412,
+			"height": 210,
+			"text": "**8. Sinal**\n60% para reservar. Pede o comprovativo e passa à equipe",
+			"color": "4"
+		},
+		{
+			"id": "xc1",
+			"type": "text",
+			"x": 21,
+			"y": 2770,
+			"width": 1137,
+			"height": 310,
+			"text": "## O que se repete\nJá está no formulário do Google e a IA pergunta outra vez:\n- tipo de evento, data e número de pessoas\n- e-mail\n- local e crianças (pede mais detalhe)\n- bar e serviços extras, depois do orçamento\n\nO nome só repete se o perfil do WhatsApp não mostrar um",
+			"color": "1"
+		},
+		{
+			"id": "xc2",
+			"type": "text",
+			"x": 1188,
+			"y": 2770,
+			"width": 1137,
+			"height": 310,
+			"text": "## O que só a IA pergunta\n- hora de servir (sempre, é obrigatória)\n- idade das crianças\n- vegetarianos e veganos\n- menu 1, 2 ou 3\n- os 5 acompanhamentos\n\nÉ o que falta no formulário para o orçamento sair completo",
+			"color": "4"
+		},
+		{
+			"id": "xc3",
+			"type": "text",
+			"x": 2355,
+			"y": 2770,
+			"width": 1137,
+			"height": 310,
+			"text": "## Contradição no e-mail\nO texto da IA manda aceitar quem não quer dar o e-mail. A função que grava o formulário manda pedir outra vez.\n\n**O que não vi:** conversas reais de clientes. Este bloco mostra o que a IA está instruída a fazer",
+			"color": "3"
+		},
+		{
+			"id": "xd1",
+			"type": "text",
+			"x": 21,
+			"y": 3110,
+			"width": 3471,
+			"height": 145,
+			"text": "## Direção do Guilherme para o fluxo novo\nO formulário do site recolhe o máximo e a IA chama no WhatsApp já com o menu. O menu só precisa de data e local; para o orçamento faltam hora de servir, idade das crianças e vegetarianos. Precisa de mensagem aprovada pela Meta e do pagamento do WhatsApp resolvido. Detalhe: [[2026-12-22-fluxo-atual-passo-a-passo]]",
+			"color": "2"
+		}
 	],
-	"edges":[
-		{"id":"p1-p2","fromNode":"p1","fromSide":"right","toNode":"p2","toSide":"left"},
-		{"id":"p2-p3","fromNode":"p2","fromSide":"right","toNode":"p3","toSide":"left"},
-		{"id":"p3-p4","fromNode":"p3","fromSide":"right","toNode":"p4","toSide":"left"},
-		{"id":"p4-p5","fromNode":"p4","fromSide":"bottom","toNode":"p5","toSide":"top"},
-		{"id":"p5-p6","fromNode":"p5","fromSide":"left","toNode":"p6","toSide":"right"},
-		{"id":"p6-p7","fromNode":"p6","fromSide":"left","toNode":"p7","toSide":"right"},
-		{"id":"p7-p8","fromNode":"p7","fromSide":"left","toNode":"p8","toSide":"right"},
-		{"id":"h-p1","fromNode":"h","fromSide":"bottom","toNode":"p1","toSide":"top"},
-		{"id":"p8-desvio","fromNode":"p8","fromSide":"bottom","toNode":"desvio","toSide":"top"},
-		{"id":"lucas-f1","fromNode":"lucas","fromSide":"bottom","toNode":"f1","toSide":"top"},
-		{"id":"f1-f2","fromNode":"f1","fromSide":"bottom","toNode":"f2","toSide":"top"},
-		{"id":"f2-f3","fromNode":"f2","fromSide":"bottom","toNode":"f3","toSide":"top"},
-		{"id":"f3-f4","fromNode":"f3","fromSide":"bottom","toNode":"f4","toSide":"top"},
-		{"id":"e1-num","fromNode":"e1","fromSide":"right","toNode":"num","toSide":"left"},
-		{"id":"e2-num","fromNode":"e2","fromSide":"right","toNode":"num","toSide":"left"},
-		{"id":"e3-kapso","fromNode":"e3","fromSide":"right","toNode":"kapso","toSide":"left","color":"3","label":"a confirmar"},
-		{"id":"e5-e5r","fromNode":"e5","fromSide":"bottom","toNode":"e5r","toSide":"top","color":"1"},
-		{"id":"num-kapso","fromNode":"num","fromSide":"bottom","toNode":"kapso","toSide":"top"},
-		{"id":"kapso-h","fromNode":"kapso","fromSide":"right","toNode":"h","toSide":"left","label":"mensagem"},
-		{"id":"kapso-cred","fromNode":"kapso","fromSide":"bottom","toNode":"cred","toSide":"top","color":"1"},
-		{"id":"desvio-lucas","fromNode":"desvio","fromSide":"right","toNode":"lucas","toSide":"left","color":"2","label":"passa a conversa"},
-		{"id":"gia-b44","fromNode":"gia","fromSide":"bottom","toNode":"b44","toSide":"top","color":"5","label":"memória e orçamento"},
-		{"id":"gia-gs","fromNode":"gia","fromSide":"bottom","toNode":"gs","toSide":"top","color":"5","label":"agenda e e-mail"},
-		{"id":"gia-gf","fromNode":"gia","fromSide":"bottom","toNode":"gf","toSide":"top","color":"5","label":"pedido"},
-		{"id":"cl-t1","fromNode":"cl","fromSide":"bottom","toNode":"t1","toSide":"top"},
-		{"id":"t1-t2","fromNode":"t1","fromSide":"bottom","toNode":"t2","toSide":"top","color":"1"},
-		{"id":"t2-t3","fromNode":"t2","fromSide":"bottom","toNode":"t3","toSide":"top"},
-		{"id":"cl-b44","fromNode":"cl","fromSide":"right","toNode":"b44","toSide":"left","color":"6","label":"lê etapa"},
-		{"id":"grot-gkap","fromNode":"grot","fromSide":"top","toNode":"gkap","toSide":"bottom","color":"6","label":"envia pela Kapso"},
-		{"id":"gen1-gen2","fromNode":"gen1","fromSide":"right","toNode":"gen2","toSide":"left"},
-		{"id":"gen2-gen3","fromNode":"gen2","fromSide":"right","toNode":"gen3","toSide":"left"}
+	"edges": [
+		{
+			"id": "p1-p2",
+			"fromNode": "p1",
+			"fromSide": "right",
+			"toNode": "p2",
+			"toSide": "left"
+		},
+		{
+			"id": "p2-p3",
+			"fromNode": "p2",
+			"fromSide": "right",
+			"toNode": "p3",
+			"toSide": "left"
+		},
+		{
+			"id": "p3-p4",
+			"fromNode": "p3",
+			"fromSide": "right",
+			"toNode": "p4",
+			"toSide": "left"
+		},
+		{
+			"id": "p4-p5",
+			"fromNode": "p4",
+			"fromSide": "bottom",
+			"toNode": "p5",
+			"toSide": "top"
+		},
+		{
+			"id": "p5-p6",
+			"fromNode": "p5",
+			"fromSide": "left",
+			"toNode": "p6",
+			"toSide": "right"
+		},
+		{
+			"id": "p6-p7",
+			"fromNode": "p6",
+			"fromSide": "left",
+			"toNode": "p7",
+			"toSide": "right"
+		},
+		{
+			"id": "p7-p8",
+			"fromNode": "p7",
+			"fromSide": "left",
+			"toNode": "p8",
+			"toSide": "right"
+		},
+		{
+			"id": "h-p1",
+			"fromNode": "h",
+			"fromSide": "bottom",
+			"toNode": "p1",
+			"toSide": "top"
+		},
+		{
+			"id": "p8-desvio",
+			"fromNode": "p8",
+			"fromSide": "bottom",
+			"toNode": "desvio",
+			"toSide": "top"
+		},
+		{
+			"id": "lucas-f1",
+			"fromNode": "lucas",
+			"fromSide": "bottom",
+			"toNode": "f1",
+			"toSide": "top"
+		},
+		{
+			"id": "f1-f2",
+			"fromNode": "f1",
+			"fromSide": "bottom",
+			"toNode": "f2",
+			"toSide": "top"
+		},
+		{
+			"id": "f2-f3",
+			"fromNode": "f2",
+			"fromSide": "bottom",
+			"toNode": "f3",
+			"toSide": "top"
+		},
+		{
+			"id": "f3-f4",
+			"fromNode": "f3",
+			"fromSide": "bottom",
+			"toNode": "f4",
+			"toSide": "top"
+		},
+		{
+			"id": "e1-num",
+			"fromNode": "e1",
+			"fromSide": "right",
+			"toNode": "num",
+			"toSide": "left"
+		},
+		{
+			"id": "e2-num",
+			"fromNode": "e2",
+			"fromSide": "right",
+			"toNode": "num",
+			"toSide": "left"
+		},
+		{
+			"id": "e3-kapso",
+			"fromNode": "e3",
+			"fromSide": "right",
+			"toNode": "kapso",
+			"toSide": "left",
+			"color": "3",
+			"label": "a confirmar"
+		},
+		{
+			"id": "e5-e5r",
+			"fromNode": "e5",
+			"fromSide": "bottom",
+			"toNode": "e5r",
+			"toSide": "top",
+			"color": "1"
+		},
+		{
+			"id": "num-kapso",
+			"fromNode": "num",
+			"fromSide": "bottom",
+			"toNode": "kapso",
+			"toSide": "top"
+		},
+		{
+			"id": "kapso-h",
+			"fromNode": "kapso",
+			"fromSide": "right",
+			"toNode": "h",
+			"toSide": "left",
+			"label": "mensagem"
+		},
+		{
+			"id": "kapso-cred",
+			"fromNode": "kapso",
+			"fromSide": "bottom",
+			"toNode": "cred",
+			"toSide": "top",
+			"color": "1"
+		},
+		{
+			"id": "desvio-lucas",
+			"fromNode": "desvio",
+			"fromSide": "right",
+			"toNode": "lucas",
+			"toSide": "left",
+			"color": "2",
+			"label": "passa a conversa"
+		},
+		{
+			"id": "gia-b44",
+			"fromNode": "gia",
+			"fromSide": "bottom",
+			"toNode": "b44",
+			"toSide": "top",
+			"color": "5",
+			"label": "memória e orçamento"
+		},
+		{
+			"id": "gia-gs",
+			"fromNode": "gia",
+			"fromSide": "bottom",
+			"toNode": "gs",
+			"toSide": "top",
+			"color": "5",
+			"label": "agenda e e-mail"
+		},
+		{
+			"id": "gia-gf",
+			"fromNode": "gia",
+			"fromSide": "bottom",
+			"toNode": "gf",
+			"toSide": "top",
+			"color": "5",
+			"label": "pedido"
+		},
+		{
+			"id": "cl-t1",
+			"fromNode": "cl",
+			"fromSide": "bottom",
+			"toNode": "t1",
+			"toSide": "top"
+		},
+		{
+			"id": "t1-t2",
+			"fromNode": "t1",
+			"fromSide": "bottom",
+			"toNode": "t2",
+			"toSide": "top",
+			"color": "1"
+		},
+		{
+			"id": "t2-t3",
+			"fromNode": "t2",
+			"fromSide": "bottom",
+			"toNode": "t3",
+			"toSide": "top"
+		},
+		{
+			"id": "cl-b44",
+			"fromNode": "cl",
+			"fromSide": "right",
+			"toNode": "b44",
+			"toSide": "left",
+			"color": "6",
+			"label": "lê etapa"
+		},
+		{
+			"id": "grot-gkap",
+			"fromNode": "grot",
+			"fromSide": "top",
+			"toNode": "gkap",
+			"toSide": "bottom",
+			"color": "6",
+			"label": "envia pela Kapso"
+		},
+		{
+			"id": "gen1-gen2",
+			"fromNode": "gen1",
+			"fromSide": "right",
+			"toNode": "gen2",
+			"toSide": "left"
+		},
+		{
+			"id": "gen2-gen3",
+			"fromNode": "gen2",
+			"fromSide": "right",
+			"toNode": "gen3",
+			"toSide": "left"
+		},
+		{
+			"id": "xxa1xa2",
+			"fromNode": "xa1",
+			"fromSide": "right",
+			"toNode": "xa2",
+			"toSide": "left"
+		},
+		{
+			"id": "xxa2xa3",
+			"fromNode": "xa2",
+			"fromSide": "right",
+			"toNode": "xa3",
+			"toSide": "left"
+		},
+		{
+			"id": "xxa3xa4",
+			"fromNode": "xa3",
+			"fromSide": "right",
+			"toNode": "xa4",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb1xb2",
+			"fromNode": "xb1",
+			"fromSide": "right",
+			"toNode": "xb2",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb2xb3",
+			"fromNode": "xb2",
+			"fromSide": "right",
+			"toNode": "xb3",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb3xb4",
+			"fromNode": "xb3",
+			"fromSide": "right",
+			"toNode": "xb4",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb4xb5",
+			"fromNode": "xb4",
+			"fromSide": "right",
+			"toNode": "xb5",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb5xb6",
+			"fromNode": "xb5",
+			"fromSide": "right",
+			"toNode": "xb6",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb6xb7",
+			"fromNode": "xb6",
+			"fromSide": "right",
+			"toNode": "xb7",
+			"toSide": "left"
+		},
+		{
+			"id": "xxb7xb8",
+			"fromNode": "xb7",
+			"fromSide": "right",
+			"toNode": "xb8",
+			"toSide": "left"
+		},
+		{
+			"id": "xxa4xb1",
+			"fromNode": "xa4",
+			"fromSide": "bottom",
+			"toNode": "xb1",
+			"toSide": "top",
+			"label": "começa do zero"
+		}
 	]
 }
