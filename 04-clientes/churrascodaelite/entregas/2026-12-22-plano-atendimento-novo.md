@@ -19,11 +19,11 @@ Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-c
 | Entrada do formulário do site direto no banco | pronta no servidor; o formulário novo do site fica para depois |
 | Telefone e fuso de Portugal | pronto |
 | Agente do Lucas | primeira versão escrita, com as ações testadas; **ainda não conversou com um modelo de IA real** |
-| Supabase | código adaptado e testado num banco que imita as restrições dele; projeto criado, falta criar as tabelas |
+| Supabase | código adaptado e testado num banco que imita as restrições dele; no ar e ligado ao painel local |
 
 **Decisões do Guilherme em 22/12:** banco no Supabase, porque ele quer ver as tabelas; projeto separado no servidor, sobre a mesma base; a planilha sai do fluxo depois; o formulário do site fica só mapeado.
 
-**Supabase criado em 22/12:** projeto `churrasco-da-elite` (`fpvxcvmabymcaumzolru`), Frankfurt, plano gratuito, 0 por mês. Ainda sem tabelas: falta o Guilherme gerar a senha do banco e rodar `scripts/configurar_supabase.py`. Para abrir a vaga, o `hub3ps-ads-ops` foi pausado a pedido dele. Uma rotina ainda gravava lá às 03h, com dados do Google Ads parados em 22/07/2026, e vai passar a falhar. Antes de ir ao ar, rever o plano pago: o gratuito pausa quando fica parado.
+**Supabase criado em 22/12:** projeto `churrasco-da-elite` (`fpvxcvmabymcaumzolru`), Frankfurt, plano gratuito, 0 por mês. Tabelas criadas pelo Guilherme no mesmo dia e conferidas: 33 da base mais 4 da memória da conversa, todas fechadas para a chave pública. O painel local já usa esse banco. O `circulo-oracao` ficou como estava. Para abrir a vaga, o `hub3ps-ads-ops` foi pausado a pedido dele. Uma rotina ainda gravava lá às 03h, com dados do Google Ads parados em 22/07/2026, e vai passar a falhar. Antes de ir ao ar, rever o plano pago: o gratuito pausa quando fica parado.
 
 **TOPHAWKS:** assinatura ativa, confirmada pelo Guilherme em 22/12. A licença exige repositório privado e crédito visível.
 
