@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Primeira conversa da IA com modelo real
+- **O que:** quatro conversas simuladas, com clientes fictícios e sem WhatsApp. Corrigidos: negar ser robô, ficar sem responder, prometer a equipe sem avisar, perguntar o que o formulário já tinha, tom seco
+- **Resultado em:** `scripts/simular_conversa.py` em `~/Desktop/whatsapp-langchain-churrasco` (sem commit)
+- **Decisões:** chave do OpenRouter só do Lucas, criada pelo Guilherme. Está sem limite de gasto
+- **Próximo passo:** conteúdo dos menus de 2027 e 2028; Lucas confirmar preços e tom; pôr limite na chave
+
 ### 2026-12-22 · Telas da Apex de volta no painel do Lucas
 - **O que:** Hoje, Encaminhamentos, Lembretes e Campanhas entraram no menu, adaptadas a eventos. Lembretes seguem a data do evento e estão desligados. A IA pergunta uma vez se a pessoa aceita novidades, e avisa a equipe no WhatsApp quando precisa dela
 - **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos` (sem commit); [[entregas/2026-12-22-plano-atendimento-novo|plano]]
