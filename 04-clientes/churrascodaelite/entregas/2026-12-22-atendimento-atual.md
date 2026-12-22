@@ -29,6 +29,8 @@ Mapa visual: [[2026-12-22-mapa-atendimento-atual.canvas|mapa do atendimento atua
 
 **Por que o follow-up parece vir do Claude:** o fluxo da Kapso não envia nada sozinho, não há transmissões nem webhooks no número, o log de API das últimas 24 h está vazio e o Claude é a única ligação externa ativa, com uma leitura de memória no mesmo minuto dos follow-ups de hoje (12h20 e 12h21).
 
+**O Base44 é separado da Kapso:** é outro site, com login próprio e plano próprio. A Kapso só o chama pela internet, de dentro da função `aguardar_antes_menu`. Sair da Kapso não apaga o Base44, mas a estrutura nova precisa se ligar a ele ou trazer de lá preços, memória e respostas.
+
 ## O caminho do cliente
 1. **Recebe:** a IA lê a memória, se apresenta e separa evento, curso, parceria ou outro assunto
 2. **Dados:** tipo, data, hora de servir, local, pessoas, crianças com idade, vegetarianos, nome e e-mail. Sem isso não fala de preço
@@ -65,7 +67,21 @@ Mínimo de 20 pessoas. Até 5 anos não paga, 6 a 11 paga metade. Antecedência 
 | Menu com promoção de 2027 | 1 | 0 | 1 | 0 |
 | Orçamento em PDF | 1 | 0 | 1 | 0 |
 
-- **Custo:** Kapso a 25 US$ por mês, mais o crédito da IA. Claude, Genspark e Base44: valor a pedir ao Lucas
+
+## Custo por mês
+Câmbio de cerca de 1,07 US$ por euro, sem IVA nem taxa de cartão.
+
+| Item | Por mês | Certeza |
+|---|---|---|
+| Kapso, plano Pro | 25 US$ (23 €) | medido na Kapso |
+| Crédito da IA na Kapso | cerca de 43 US$ (40 €) | medido: 38,96 US$ em 27 dias, de 25/11 a 21/12. Nos últimos 7 dias o ritmo subiu para cerca de 66 US$ por mês |
+| Mensagens prontas, cobradas pela Meta | cerca de 3 € | estimado: 60 entregues a uns 0,05 € |
+| Claude | 20 US$ (19 €) no Pro, 100 US$ no Max | preço de tabela, plano a confirmar |
+| Genspark | 25 US$ (23 €) no Plus | preço de tabela, plano a confirmar |
+| Base44 | 50 US$ (47 €) no Builder | preço de tabela; suposto porque a função que a IA chama pede esse plano, segundo um guia |
+| **Total provável** | **cerca de 155 €** | de 140 € (planos anuais) a 230 € (Claude Max) |
+
+Só a Kapso com a IA dá cerca de 64 €, três vezes os "20 € por mês" que o Lucas disse em 03/12: ele contou o plano e não o crédito. Fora da conta: anúncios, a mensalidade da Hub3Ps, Google e domínio.
 
 ## Fraquezas do desenho
 - As regras estão em três lugares: no texto da IA, no Base44 e dentro do código. Mudar um preço ou oferta exige lembrar dos três
@@ -89,5 +105,5 @@ Mínimo de 20 pessoas. Até 5 anos não paga, 6 a 11 paga metade. Antecedência 
 2. O que o Genspark faz, com a tela aberta
 3. Acesso ao Base44 e ao script do Google, para levar preços, memória e respostas aprendidas
 4. Como o pedido do formulário do Google chega à IA quando é o cliente que preenche
-5. Quanto paga por mês em cada ferramenta
+5. O plano e o valor do Claude, do Genspark e do Base44
 6. Quantos orçamentos fechou e perdeu este ano
