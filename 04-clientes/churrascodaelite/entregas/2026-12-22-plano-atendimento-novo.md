@@ -10,7 +10,7 @@ autor: claude
 Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-captacao-clientes|funil de captação]]. Base conferida no código em 22/12/2026 (`~/Desktop/whatsapp-langchain`), sem alterar nada. Não entrei no servidor da Apex.
 
 ## Situação em 22/12/2026
-**A estrutura começou, com o sim do Guilherme.** Está só neste Mac, em `~/Desktop/whatsapp-langchain-churrasco`, ramo `churrasco/crm-de-eventos`, sem commit e sem publicação. Kapso, Genspark e Apex não foram tocados.
+**A estrutura começou, com o sim do Guilherme.** O código está em `~/Desktop/whatsapp-langchain-churrasco` e no repositório privado `hub3ps/churrasco-da-elite`, `main` (22/12). Ainda não está no ar. Kapso, Genspark e Apex não foram tocados.
 
 | Parte | Situação |
 |---|---|
