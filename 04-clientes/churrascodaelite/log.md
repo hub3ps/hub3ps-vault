@@ -15,7 +15,8 @@ Formato:
 ### 2026-12-22 · Sistema preparado para o EasyPanel
 - **O que:** código no GitHub em repositório próprio e privado, `hub3ps/churrasco-da-elite`, ramificação `main`, separado do da Apex a pedido do Guilherme. Foi sem o histórico e sem os documentos da Apex. As três imagens foram montadas e testadas em modo de produção no computador, com o Supabase
 - **Decisões:** Guilherme mandou subir em 22/12. A lista de preços e pendências ele trata com o Lucas em reunião, sem mensagem antes
-- **Falta:** criar o projeto no EasyPanel, colar as variáveis e apontar os domínios. Passos em `docs/SUPABASE.md` do repositório
+- **EasyPanel:** projeto `churrasco` criado em 22/12 com `api`, `worker` e `frontend`. O plano grátis só aceita 3 projetos, por isso o `radar-criadores`, parado havia 2 meses, foi apagado de lá com o OK do Guilherme (as chaves dele não foram guardadas; o código segue no GitHub)
+- **Falta:** colar as variáveis dos três serviços e criar na Cloudflare `churrasco.hub3ps.com` e `churrasco-api.hub3ps.com`. Passos em `docs/SUPABASE.md` do repositório
 - **Envio de WhatsApp:** simulado até ligar o número dele
 
 ### 2026-12-22 · Logo do Churrasco da Elite no painel
