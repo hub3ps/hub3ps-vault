@@ -12,6 +12,12 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · O cliente só vê o menu dele, nunca o geral
+- **O que:** o PDF geral de 2027 e 2028 saiu do site, da página de obrigado, da IA e do painel. O botão de descarregar e a IA entregam um PDF feito para aquele cliente, com os mesmos valores da página. O sistema corrige o link se a IA o escrever errado
+- **Resultado em:** `~/Desktop/whatsapp-langchain-churrasco` e `clients/churrascodaelite/site/`. Testado com clientes fictícios. Nada publicado, sem commit
+- **Decisões:** o cliente não tem acesso ao menu geral do ano (Guilherme, 22/12). A página do menu é exclusiva: sem rodapé nem links para o resto do site (Guilherme, 22/12). Os PDFs originais ficam só no Drive, para uso da equipa
+- **Próximo passo:** o mesmo da entrada abaixo
+
 ### 2026-12-22 · Menu de cada cliente, calculado pelo formulário
 - **O que:** as páginas fixas de 2027 e 2028 saíram. Cada cliente tem o seu link, com o nome dele, o evento e os três menus com o total calculado pela data, local, adultos e crianças. Se o pedido muda, a página acompanha. A IA manda esse link e envia o PDF a quem pedir. Porto e norte, e preço por confirmar, aparecem como "Valor a confirmar"
 - **Resultado em:** `clients/churrascodaelite/site/src/pages/menu.astro` e `~/Desktop/whatsapp-langchain-churrasco`. Testado no computador com clientes fictícios. Nada publicado, sem commit
