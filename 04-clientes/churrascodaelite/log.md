@@ -12,6 +12,13 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Menus de 2027 e 2028 na IA
+- **O que:** baixei os dois PDFs, com o OK do Guilherme. Os menus 1, 2 e 3 têm as mesmas carnes nos dois anos; só mudam os preços, que batem com a tabela do painel. O conteúdo entrou nas instruções da IA nova. Kapso só lida, nada alterado
+- **Resultado em:** `~/Downloads/menus-churrasco-da-elite/` no Mac do Guilherme (falta pôr no Drive); os links dos PDFs estão nas instruções da IA na Kapso, seção "Envio do menu em PDF"
+- **Decisões:** testes da IA com modelo barato e só o necessário (Guilherme, 22/12)
+- **Confirmar com o Lucas:** se os PDFs são os atuais; se a taxa de mão de obra vale até 20 ou até 19 pessoas, porque o PDF diz as duas coisas
+- **Atenção:** a Kapso avisava 0,90 US$ de crédito restante em 22/12. A zero, a IA atual dele para de responder
+
 ### 2026-12-22 · Primeira conversa da IA com modelo real
 - **O que:** quatro conversas simuladas, com clientes fictícios e sem WhatsApp. Corrigidos: negar ser robô, ficar sem responder, prometer a equipe sem avisar, perguntar o que o formulário já tinha, tom seco
 - **Resultado em:** `scripts/simular_conversa.py` em `~/Desktop/whatsapp-langchain-churrasco` (sem commit)

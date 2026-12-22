@@ -18,7 +18,7 @@ Parte de [[2026-12-22-atendimento-atual|como é hoje]] e do [[2026-12-08-funil-c
 | Painel: funil em quadro, ficha do pedido, orçamento e preços | pronto e testado no navegador, com dados de exemplo |
 | Entrada do formulário do site direto no banco | pronta no servidor; o formulário novo do site fica para depois |
 | Telefone e fuso de Portugal | pronto |
-| Agente do Lucas | testado com modelo real em 4 conversas simuladas em 22/12; falta o conteúdo dos menus e o Lucas aprovar o tom |
+| Agente do Lucas | testado com modelo real em 4 conversas simuladas em 22/12; menus de 2027 e 2028 já nas instruções; falta o Lucas aprovar o tom |
 | Supabase | código adaptado e testado num banco que imita as restrições dele; no ar e ligado ao painel local |
 
 **Decisões do Guilherme em 22/12:** banco no Supabase, porque ele quer ver as tabelas; projeto separado no servidor, sobre a mesma base; a planilha sai do fluxo depois; o formulário do site fica só mapeado.
