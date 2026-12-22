@@ -12,6 +12,16 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-22 · Grupo de 21/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 21/12, 08h43 a 13h10. Sem áudio e sem imagem. Nada omitido
+- **Resultado em:** `fontes/2026-12-22-whatsapp-grupo.md`
+- **Vídeo antes do menu:** o Guilherme topou a ideia do Lucas e perguntou se ele já tem algum vídeo assim pronto (08h43 e 08h44)
+- **Cartão:** o Guilherme avisou que "acho que acabou o saldo no cartão de novo" (08h47)
+- **Verba:** o Guilherme disse que vai baixar o orçamento dos anúncios no fim do ano, "no máximo 15/dia", enquanto ajeitam tudo (08h47). O Lucas: "Faz isso" (13h10)
+- **"To fazendo":** o Lucas escreveu só isso às 13h10, sem dizer a quê. Pode ser o vídeo ou o saldo do cartão
+- **Decisões:** verba de no máximo 15 € por dia no fim do ano (Guilherme, com o ok do Lucas, 21/12). A mensagem diz "15/dia", sem a moeda; a conta é em euro. Não está dito como dividir entre as campanhas
+- **Próximo passo:** confirmar com o Lucas a que se refere o "To fazendo". Baixar a verba na CA01 e conferir o pagamento. Nada disso foi conferido pela API nesta rodada
+
 ### 2026-12-21 · Report dos anúncios enviado no grupo
 - **O que:** com o OK do Guilherme, enviei no grupo o resultado de 01/12 a 20/12. Seguidores (01 a 19/12): 205,39 €, 265 seguidores, 0,78 € cada. Pedidos de orçamento (12 a 19/12): 63,41 €, 46 leads, 1,38 € cada. Total das duas: 268,80 €
 - **Fora do report, a pedido do Guilherme:** lista de espera do curso e Black Week (19,89 € em 01 e 02/12, por isso a conta mostra 288,69 €)

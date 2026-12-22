@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-22 · churrascodaelite · WhatsApp diário: grupo de 21/12 registrado (verba dos anúncios vai a no máximo 15 € por dia no fim do ano, com o ok do Lucas; cartão parece sem saldo de novo; ideia do vídeo antes do menu aceita; "To fazendo" do Lucas sem dizer a quê); 1 tarefa nova, 3 atualizadas e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-22-whatsapp-grupo.md`
 - 2026-12-21 · hub3ps · Rotina dos hubs assina como o Guilherme e publica o DS; hub do DS publicado com dados até 18/12; conector da Meta na nuvem recusou o login em 21/12 e precisa ser reconectado · `08-tarefas/notas/hub3ps - Migrar os sites da Vercel para o Cloudflare Pages.md`
 - 2026-12-21 · hub3ps · Consumo da Vercel conferido e decisão de ficar no gratuito até migrar para o Cloudflare; plano guardado · `08-tarefas/notas/hub3ps - Migrar os sites da Vercel para o Cloudflare Pages.md`
 - 2026-12-21 · churrascodaelite · WhatsApp diário: grupo de 18 a 20/12 registrado (troca do link da bio suspensa até a IA do WhatsApp receber os pedidos do formulário novo; fluxo do Kapso trava quando o pagamento da Meta falha; ideia de vídeo institucional antes do menu; anúncios ainda pausados em 18/12 pelo cartão); 4 tarefas novas, 5 atualizadas e cliente.md; marjorie sem mensagem nova · `04-clientes/churrascodaelite/fontes/2026-12-21-whatsapp-grupo.md`
