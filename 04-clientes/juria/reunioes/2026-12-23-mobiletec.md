@@ -13,7 +13,7 @@ Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de market
 
 ## Objetivo
 Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repetir isso em escala. Sair com:
-1. Data para corrigir a importação acima de 50 processos.
+1. A causa das carteiras zeradas na importação e a data da correção.
 2. Dois testes para ampliar o que deu certo, com responsável.
 3. A verba dos anúncios durante o recesso.
 
@@ -55,13 +55,18 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 ### 3. O que precisa ser feito (20 min)
 Não são testes. São correções no caminho que já funciona.
 
-**3.1 Importação acima de 50 processos · o assunto principal**
-- Desde 26/11, 12 escritórios importaram e receberam o e-mail "Seus N processos já estão no JurIA". Só 5 aparecem com processos.
-- Com até 50 processos, a carteira aparece. Com mais de 50, ficou zerada. Contando um de 25/11, foram 11 casos: três carteiras surgiram entre 14 e 21/12, com 202, 139 e 70 processos, e **oito seguem com zero**, conferido em 22/12.
+**3.1 Importação com carteira zerada · o assunto principal**
+- Desde 26/11, 12 escritórios receberam o e-mail "Seus N processos já estão no JurIA". **Sete deles aparecem com zero processos no painel**, conferido em 22/12. Com um de 25/11, são oito.
+- Os 2 com até 50 processos aparecem. Dos 10 com mais de 50, só 3 apareceram, dias depois, com 202, 139 e 70.
+- **O limite do teste não explica tudo.** A regra que temos (02/12) é: quem atinge o limite sobe de plano ou compra créditos. Mas nos sete nem os primeiros 50 entraram, e dois escritórios ainda em teste mostram 139 e 202.
+- **O que não sabemos:** a causa, e o que o advogado vê. Ninguém da Hub3Ps entrou nessas contas, então o erro pode ser só do painel.
+- **Efeito na venda:** quem tem mais processos recebe o aviso de que deu certo e, depois, um "já importou seus processos?".
 - **Ninguém mais importou depois de 10/12.**
-- O teste tem limite de 50 processos. Nossa hipótese é que a importação maior não entra. Falta confirmar.
-- **Efeito na venda:** quem tem mais processos entra, encontra o sistema vazio e recebe um "já importou seus processos?".
-- **Perguntas:** o limite barra a importação inteira? O que mudou entre 14 e 21/12? Dá para liberar os oito e reabrir o teste deles?
+- **Perguntas para a Mobiletec:**
+  1. O que aconteceu com os sete? Dá para abrir as contas e ver?
+  2. Quem passa de 50 no teste deveria ver os primeiros 50, um aviso para subir de plano ou nada?
+  3. O que mudou entre 14 e 21/12, quando três carteiras apareceram?
+  4. Dá para liberar essas carteiras e reabrir o teste deles?
 - **Nossa sugestão:** no teste, a carteira entra inteira, e o limite vale na hora de assinar.
 
 | Cadastro | Processos no aviso | No painel em 22/12 |
@@ -128,7 +133,7 @@ Preencher com a gravação, na mesma ordem da pauta.
 |---|---|---|---|---|
 | 1. Resultado do período | | | | |
 | 2. O que deu certo | | | | |
-| 3.1 Importação acima de 50 | | | | |
+| 3.1 Importação com carteira zerada | | | | |
 | 3.2 E-mail "já importou?" | | | | |
 | 3.3 Importação na API de Conversões | | | | |
 | 4. Teste 1, apresentação na 1ª mensagem | | | | |
