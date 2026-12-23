@@ -54,7 +54,7 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
   1. Os dois assinantes do Solo receberam a abordagem A ou a B?
   2. A reunião foi oferecida por ela ou pedida pelo lead?
   3. Dos 28 leads do teste, quantos receberam a A e a B, e quantos responderam em cada uma?
-  4. O que trava os que respondem e não marcam?
+  4. O que os leads que responderam costumam perguntar ou pedir?
 
 ### 3. O que precisa ser feito (20 min)
 Não são testes. São correções no caminho que já funciona.
@@ -85,7 +85,10 @@ Não são testes. São correções no caminho que já funciona.
 | 08/12 | 78 | 0 |
 
 **3.2 E-mail "já importou seus processos?"**
-- Foi para 12 dos 13 que já tinham importado. Tirar da régua quem já importou.
+- **Conferido no histórico de envios até 14/12:** 11 dos 13 que importaram receberam este e-mail **depois** do aviso "Seus N processos já estão no JurIA", entre 12 e 31 horas depois. Dos outros dois, um recebeu antes de importar, e o outro não recebeu.
+- **Vai até para quem deu certo:** os 2 com até 50 processos, que aparecem no painel, também receberam.
+- **O segundo e-mail, "posso importar seus processos com você?",** foi depois do aviso para 10 dos 11 com mais de 50 processos, e para nenhum dos 2 com até 50. O sistema parece tratar essas carteiras como não importadas, o mesmo problema do item 3.1.
+- **Pedido:** tirar dos dois e-mails quem já importou.
 
 **3.3 Importação concluída enviada à Meta, pela API de Conversões**
 - O pedido de importação já chega à Meta e bate com as importações. Falta o número de processos, que mostra qual anúncio traz escritório com carteira.
