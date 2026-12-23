@@ -50,7 +50,11 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 
 - **O caminho que vende:** OAB, WhatsApp, apresentação, assinatura.
 - **Onde ele estreita:** só 2 dos 13 com OAB tiveram apresentação, e os 2 assinaram.
-- **Perguntar à Isadora:** o que levou as três pessoas a assinar? O que trava os que respondem e não marcam?
+- **Perguntar à Isadora:**
+  1. Os dois assinantes do Solo receberam a abordagem A ou a B?
+  2. A reunião foi oferecida por ela ou pedida pelo lead?
+  3. Dos 28 leads do teste, quantos receberam a A e a B, e quantos responderam em cada uma?
+  4. O que trava os que respondem e não marcam?
 
 ### 3. O que precisa ser feito (20 min)
 Não são testes. São correções no caminho que já funciona.
