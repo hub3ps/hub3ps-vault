@@ -4,12 +4,12 @@ cliente: juria
 data: 2026-12-23
 hora: "10:30 às 11:30"
 participantes: [Guilherme, Mobiletec]
-status: pauta em revisão, v5
+status: pauta definida, v5
 autor: claude
 ---
 # Reunião 2026-12-23 · Mobiletec
 
-Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de marketing e reports da Isadora até 17/12. As perguntas para eles responderem depois, pelo WhatsApp, estão em [[2026-12-23-perguntas-mobiletec]].
+Pauta definida com o Guilherme em 22/12 e publicada em `juria.hub3ps.com/#reunioes`. Esta nota é a versão interna: o apoio, a ata e as notas internas não vão para o hub. Dados até 21/12: Meta, painel de marketing e reports da Isadora até 17/12. As perguntas para eles responderem depois, pelo WhatsApp, estão em [[2026-12-23-perguntas-mobiletec]].
 
 ## Pauta
 
@@ -28,7 +28,7 @@ Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de market
 |---|---|---|
 | 26/11 | **Onboarding novo**, com WhatsApp no fim | Mais cadastros concluídos e todos com WhatsApp. Menos gente informou a OAB |
 | 26/11 | **Evento de importação** na Meta e no GA4 | Funcionando |
-| 01/12 | **Mensagens da Isadora no WhatsApp** | 28 leads. Dos 24 primeiros, 7 responderam, e 2 assinaram depois da apresentação |
+| 01/12 | **Mensagens da Isadora no WhatsApp** | 28 leads. Dos 24 primeiros, 7 responderam, e 2 deles assinaram depois da apresentação. A terceira assinatura veio de uma apresentação em 30/11, antes de as mensagens começarem |
 | 02/12 | **Vídeos na campanha principal** | Sem vencedor: R$ 32 por conta no estático e R$ 42 no vídeo com locução |
 
 **Os 26 dias antes contra os 26 dias depois do onboarding novo:**
@@ -43,14 +43,12 @@ Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de market
 | Importaram processos | 10 (20%) | 12 (21%) | Igual |
 | Concluíram informando a OAB | 21 | 13 | Piorou |
 
-- **Ressalvas:** as mudanças entraram quase juntas, então não dá para dizer quanto cada uma ajudou. O custo por conta subiu para R$ 50,36 na semana de 14 a 20/12. O escritório do Ceará, um dos 3 assinantes, se cadastrou em 20/11, antes do onboarding novo.
-
 ### 2. O que deu certo e o que não deu (10 min)
 
 **Deu certo:**
-- **Apresentação da Isadora:** 4 feitas, 3 assinaturas. A quarta foi com um advogado que ainda não tinha testado o sistema.
-- **WhatsApp depois do cadastro:** foi o caminho até 2 das 3 assinaturas.
-- **Lead com OAB:** dos 13 que informaram, 12 importaram e 2 assinaram. Só 2 dos 13 tiveram apresentação, e foram os 2 que assinaram.
+- **Apresentação da Isadora:** 4 feitas, 3 assinaturas. A outra foi com um advogado que ainda não tinha testado o sistema.
+- **WhatsApp depois do cadastro:** foi o caminho até 2 das 3 assinaturas. A terceira também veio de apresentação, mas antes das mensagens.
+- **Lead com OAB:** dos 13 que informaram desde 26/11, 12 importaram e 2 assinaram. Só 2 dos 13 tiveram apresentação, e foram os 2 que assinaram. O terceiro assinante se cadastrou antes, em 20/11.
 
 **Não deu certo:**
 - **OAB:** 20 dos 33 cadastros concluídos pularam essa etapa. Nenhum deles importou nem assinou.
@@ -102,6 +100,9 @@ Sem a OAB, ninguém importou nem assinou. Por isso ela vem antes de aumentar as 
 ---
 
 ## Apoio, se alguém perguntar
+
+**Sobre a comparação do item 1 (saiu da pauta a pedido do Guilherme, 22/12):**
+- **Ressalvas:** as mudanças entraram quase juntas, então não dá para dizer quanto cada uma ajudou. O custo por conta subiu para R$ 50,36 na semana de 14 a 20/12. O escritório do Ceará, um dos 3 assinantes, se cadastrou em 20/11, antes do onboarding novo.
 
 **As 4 apresentações, conferidas nos reports da Isadora:**
 

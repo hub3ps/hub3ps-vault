@@ -1,6 +1,6 @@
 ---
 title: "Preparar a pauta da reunião de 23/12 com a Mobiletec"
-status: a-fazer
+status: feito
 cliente: juria
 due: 2026-12-22
 tags:
@@ -20,3 +20,5 @@ Leitura da tela da OAB (14/12, painel pessoa por pessoa, 26/11 a 13/12): 46 pess
 Atualização de 21/12 (painel e e-mails), para revisar com o Guilherme: a pergunta da importação mudou. De 26/11 a 13/12, 12 escritórios importaram e receberam o e-mail "Seus N processos já estão no JurIA", não 2. Os que tinham mais de 50 processos ficaram com 0 no painel, e 8 ainda estão assim em 21/12. Perguntar: o limite de 50 do teste bloqueia a importação inteira? O que mudou entre 14 e 21/12, quando 3 deles ganharam a carteira? Dá para liberar os 8? Terceira assinatura confirmada no painel, a primeira da Meta. Verba em R$ 46 por dia desde 17/12.
 
 **Reunião transferida para quarta, 23/12, às 10:30 (Guilherme, 21/12).** Agenda dele atualizada. Pauta v2 em [[2026-12-23-mobiletec]]. Terminar com ele na terça, 22/12: aprovar ou ajustar os dois testes, incluir reports da Isadora de 18/12 em diante e atualizar a Meta até 21/12.
+
+**22/12:** pauta definida com o Guilherme e publicada em https://juria.hub3ps.com/#reunioes.

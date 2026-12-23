@@ -1,6 +1,6 @@
 ---
 title: "Aprovação da Isadora nos 4 criativos de dezembro"
-status: aguardando-cliente
+status: a-fazer
 cliente: juria
 tags:
   - task
@@ -13,3 +13,5 @@ Criativos aprovados pelo Guilherme em 16/12: vídeo INST-VID-04 e estáticos INS
 Depois da aprovação: decidir campanha e conjunto, montar os anúncios com OK explícito e cadastrar os `utm_content` nos geradores do hub.
 
 **21/12:** a Isadora revisou; ajustes feitos e no hub (E-01 já aprovado). O Guilherme vai pedir a ela o OK final. Com ele, definir campanha, conjunto e UTM e montar na Meta.
+
+**22/12:** a Isadora aprovou os 4 anúncios (informado pelo Guilherme). Falta ele definir campanha, conjunto e UTM. Nada sobe na Meta sem o OK explícito dele.
