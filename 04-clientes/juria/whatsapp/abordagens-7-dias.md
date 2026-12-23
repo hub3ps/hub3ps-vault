@@ -6,7 +6,7 @@ autor: claude
 ---
 # WhatsApp nos 7 dias do teste: duas sequências
 
-**Estado:** rascunho de 22/12/2026, em revisão com o Guilherme (dias 0 e 1 com OAB aprovados por ele; os outros refeitos no mesmo tom, falta a aprovação), para a reunião de 23/12. Nada enviado e nada no hub. As mensagens em uso seguem em [[04-clientes/juria/whatsapp/abordagens-onboarding]].
+**Estado:** mensagens aprovadas pelo Guilherme em 22/12/2026. Falta apresentar à Mobiletec em 23/12. Nada enviado e nada no hub. As mensagens em uso seguem em [[04-clientes/juria/whatsapp/abordagens-onboarding]].
 
 ## O que muda
 | | Hoje | Proposta |
@@ -168,19 +168,3 @@ Uma linha por lead, preenchida pela Isadora:
 3. **Número usado:** se for pela API do WhatsApp, a mensagem fora das 24 horas depois da última resposta precisa de modelo aprovado. No aplicativo comum, essa regra não vale. Perguntar à Isadora.
 4. **Texto da tela do cadastro:** hoje diz que o número é para o suporte ajudar. Sugerir que cite também o contato durante o teste.
 5. **Recesso:** o movimento dos escritórios cai no fim do ano. Ler esse período com cuidado.
-
----
-
-## De onde vieram as escolhas
-Quase todos os estudos são de **e-mail**, dos Estados Unidos, e publicados por empresas que vendem ferramenta de vendas. Servem de direção. Não achei pesquisa confiável sobre quantas mensagens de WhatsApp funcionam melhor.
-
-| Escolha | O que a fonte diz | Limite |
-|---|---|---|
-| Convidar com dia e hora | Em conversas já iniciadas, pedir um horário específico teve 37% de sucesso, contra 25% de só perguntar o interesse. No contato frio, perguntar o interesse foi melhor ([Gong](https://www.gong.io/blog/this-surprising-cold-email-cta-will-help-you-book-a-lot-more-meetings), 304 mil e-mails, 2020) | O nosso lead fica no meio: se cadastrou, mas não conversou. Por isso o convite explica para que serve a apresentação |
-| Uma pessoa acompanhando o teste | A empresa mediana converte 15,5% dos testes com vendedor e 4% sem ([pesquisa da Redpoint](https://www.tomtunguz.com/top-10-learnings-from-the-redpoint-free-trial-survey/), cerca de 600 empresas, 2018) | Mostra relação, não prova a causa |
-| Insistir, com teto | Um contato a mais já aumenta a resposta, e o melhor número foi 2 a 3 retornos, com 2 a 3 dias entre eles ([Woodpecker](https://woodpecker.co/blog/follow-up-statistics/), 2025). A resposta cai de cerca de 31% no 2º retorno para 14% no 8º ([Gong](https://www.gong.io/blog/7-tips-for-writing-the-perfect-follow-up-sales-email-according-to-science), 2021) | Usamos 4 retornos porque o teste dura só 7 dias |
-| Cada mensagem com um motivo novo | "Não tive retorno" aumentou as respostas, mas baixou as reuniões em 14%. Cobrança curta, sem contexto, foi a que menos marcou reunião (mesmo estudo da Gong, 2021) | E-mail, não WhatsApp |
-| Última mensagem de despedida, uma só | Prática comum de encerramento ([Mixmax](https://www.mixmax.com/blog/breakup-email-templates-that-get-replies), 2026) | Sem dado confiável de resultado |
-| Parar quando pedem | O WhatsApp exige permissão, respeito a quem pede para parar, e trata contato repetido e indesejado como spam ([diretrizes](https://www.whatsapp.com/legal/messaging-guidelines), [política](https://whatsappbusiness.com/pt-br/policy/)) | Não há número oficial de mensagens |
-
-As mensagens foram escritas para o JurIA. Nenhuma foi copiada das fontes.
