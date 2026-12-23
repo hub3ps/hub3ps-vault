@@ -38,9 +38,22 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 
 | O que fizemos | O que mostrou |
 |---|---|
-| **Apresentação da Isadora** | 4 desde 30/11, e 3 viraram assinatura |
+| **Apresentação da Isadora** | 4 entre 30/11 e 08/12, e 3 viraram assinatura. A quarta foi com um advogado que ainda não tinha testado o sistema |
 | **WhatsApp depois do cadastro** | Dos 24 primeiros leads, 7 responderam, 2 foram para a apresentação e os 2 assinaram |
 | **Onboarding novo** | Todo cadastro completo deixa o WhatsApp: 32 desde 26/11, contra 1 antes |
+
+**As 4 apresentações, conferidas nos reports da Isadora:**
+
+| Apresentação | Quem | Resultado |
+|---|---|---|
+| 30/11, segunda | Advogados do Ceará, vindos do ChatGPT | Assinaram o Plus em 03/12 |
+| 04/12, sexta | Advogado que ainda não testou o sistema | Não assinou. Quer testar no recesso, e a Isadora vai retomar |
+| 07/12, segunda | Advogado que veio direto pelo site | Assinou o Solo em 10/12 |
+| 08/12, terça | Advogada da Meta, com 32 processos | Escolheu o Solo em 11/12, boleto pago em 14/12 |
+
+Os reports vão até 17/12. **Perguntar à Isadora:**
+- Houve outra apresentação depois disso?
+- O advogado de 04/12: de onde ele veio, e já criou conta? O report não diz nome nem origem, então não dá para conferir OAB e importação no painel.
 
 **Quem é o lead bom: o que informa a OAB.** Dos 32 que deixaram o WhatsApp desde 26/11:
 
