@@ -6,7 +6,7 @@ autor: claude
 ---
 # WhatsApp nos 7 dias do teste: três sequências
 
-**Estado:** rascunho de 22/12/2026, para revisão do Guilherme e para a reunião de 23/12. Nada enviado e nada no hub. As mensagens em uso seguem em [[04-clientes/juria/whatsapp/abordagens-onboarding]].
+**Estado:** rascunho de 22/12/2026, em revisão com o Guilherme (dias 0 e 1 da Direta já refeitos com ele), para a reunião de 23/12. Nada enviado e nada no hub. As mensagens em uso seguem em [[04-clientes/juria/whatsapp/abordagens-onboarding]].
 
 ## O que muda
 | | Hoje | Proposta |
@@ -37,15 +37,18 @@ Com OAB são poucos leads: 13 em 26 dias, com verba maior que a de hoje. Por iss
 **Dia 0, no cadastro**
 > Oi, [nome], tudo bem? Sou a Isadora, do time do JurIA.
 >
-> Vi que você começou o teste e já informou sua OAB. Quero te mostrar, em 15 minutos e com os seus processos na tela, como acompanhar seus prazos e publicações por lá. Fica melhor [dia] às [hora] ou [dia] às [hora]?
+> Vi que você começou o teste e já informou sua OAB. Queria fazer uma apresentação rápida do JurIA para você, coisa de 15 minutos, para te mostrar como o sistema funciona, tirar suas dúvidas e te ajudar a aproveitar bem os 7 dias de teste.
+>
+> Tenho [dia] às [hora] ou [dia] às [hora]. Qual fica melhor para você?
 
 **Dia 1**
-> [nome], deixei dois horários separados para você:
+> Bom dia, [nome], tudo bem?
 >
-> 1) [dia], [hora]
-> 2) [dia], [hora]
+> Hoje estou com alguns horários livres para te mostrar como o JurIA funciona por dentro. Tenho às [hora] e às [hora]. Qual fica melhor para você?
 >
-> Me responde só 1 ou 2 que eu te mando o link. Se nenhum servir, me diz um que dê certo.
+> Se hoje estiver corrido, me diz um dia bom que eu me organizo por aqui.
+
+À tarde, trocar por "Boa tarde".
 
 **Dia 3**
 > Uma pergunta rápida, [nome]: hoje, o que mais toma seu tempo no escritório, prazos, publicações ou financeiro?

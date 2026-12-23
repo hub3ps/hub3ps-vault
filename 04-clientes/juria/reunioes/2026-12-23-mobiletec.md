@@ -14,8 +14,8 @@ Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de market
 ## Objetivo
 Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repetir isso em escala. Sair com:
 1. A causa das carteiras zeradas na importação e a data da correção.
-2. Dois testes para ampliar o que deu certo, com responsável.
-3. A verba dos anúncios durante o recesso.
+2. O teste das mensagens no WhatsApp aprovado, com responsável.
+3. Um caminho para trazer mais lead com OAB de verdade.
 
 ## Pauta
 
@@ -25,7 +25,7 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 | 10:35 | 2. O que deu certo em dezembro | Concordar no que vamos repetir |
 | 10:45 | 3. O que precisa ser feito | Responsável e data de cada item |
 | 11:05 | 4. Próximo teste e qualidade dos leads | Aprovar o teste e escolher um caminho para a OAB |
-| 11:15 | 5. Anúncios no recesso e aprovações | Verba, 4 anúncios e 3 posts |
+| 11:15 | 5. Aprovações | 4 anúncios e 3 posts |
 | 11:25 | 6. Fechamento | Prazos e próxima reunião |
 
 ### 1. Resultado do período (5 min)
@@ -100,7 +100,7 @@ Não são testes. São correções no caminho que já funciona.
   - **OAB correta** (encontrada pelo sistema, com o nome do cadastro): objetivo é a apresentação. Temos duas abordagens escritas: **Direta**, que convida com dois horários já na primeira mensagem, e **Tranquila**, que começa por uma pergunta sobre a rotina e convida depois.
   - **Sem OAB:** objetivo é terminar os primeiros passos, informar a OAB e importar. Informou, passa para a Direta.
 - **Para decidir juntos: só a Direta ou as duas ao mesmo tempo?**
-  - **Volume:** nos últimos 30 dias, 38 escritórios concluíram o cadastro, 18 com OAB e 20 sem. De 14 a 21/12 foram 6, e só 1 com OAB, com a verba menor e o fim de ano.
+  - **Volume:** nos últimos 30 dias, 38 escritórios concluíram o cadastro, 18 com OAB e 20 sem. De 14 a 21/12 foram 6, e só 1 com OAB.
   - **As duas:** compara uma com a outra, mas precisa de uns 20 leads com OAB. No ritmo de 26/11 a 21/12, uns 40 dias. No da última semana, bem mais.
   - **Só a Direta (nossa sugestão):** todos com OAB recebem a mesma, e a comparação é com o que já temos, 2 apresentações em 13 leads. A Tranquila fica para depois.
 - **Como medir:** apresentações feitas entre os leads com OAB e, no outro grupo, quantos informaram a OAB.
@@ -122,8 +122,7 @@ Não são testes. São correções no caminho que já funciona.
 - **WhatsApp antes da tela da OAB:** desde 26/11, 21 escritórios pararam na OAB sem deixar número. Saiu dos testes de agora porque traz mais contato, e não contato mais qualificado.
 - **Google:** campanha de pesquisa no Google. O ChatGPT trouxe só 11 visitas, e por ele vieram a primeira assinatura e 3 das 12 importações. Quem procura uma solução chega mais pronto.
 
-### 5. Anúncios no recesso e aprovações (10 min)
-- A verba está em R$ 23 por dia desde 21/12, só com o vídeo com locução: o estático e o vídeo com música foram pausados. Eram R$ 46 desde 17/12 e R$ 64 antes. **A rever pelo Guilherme:** a sugestão anterior era manter R$ 46 durante o recesso e subir depois da importação corrigida.
+### 5. Aprovações (10 min)
 - Quatro anúncios novos: `juria.hub3ps.com/anuncios`
 - Três posts do Instagram: `juria.hub3ps.com/instagram`
 - **Já ajustados com a revisão da Isadora de 21/12.** O anúncio dos prazos com a Jú foi aprovado sem ajustes.
@@ -155,7 +154,6 @@ Preencher com a gravação, na mesma ordem da pauta.
 | 3.3 Importação na API de Conversões | | | | |
 | 4. Teste: WhatsApp nos 7 dias, só a Direta ou as duas | | | | |
 | 4. Caminho para a qualidade da OAB | | | | |
-| 5. Verba no recesso | | | | |
 | 5. Anúncios e posts | | | | |
 | 5. Dúvidas do produto (Jú e jurisprudência) | | | | |
 
