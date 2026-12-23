@@ -11,6 +11,7 @@ A entrada mais recente fica no topo, uma por sessão de trabalho.
   - [ ] Tirar "Importação concluída enviada pela API de Conversões" (p14) dos próximos testes propostos. É tarefa, não teste: criar a tarefa no TaskNotes.
   - [ ] Aprovado por ele: na visão geral, trocar "acima de 50, a carteira fica zerada" por "7 dos 12 que importaram aparecem com zero processos, causa em apuração". Conferido: 7 dos 12 que importaram desde 26/11 estão com zero no painel. A causa ainda é hipótese.
     - A mesma afirmação está na nota do funil da visão geral (`funil_nota`: "carteira acima de 50 processos não aparece no sistema"). Ajustar junto, com o mesmo sentido.
+- **OAB antes e depois do onboarding novo (pergunta do Guilherme na ligação):** escritórios criados, por data de cadastro, sem contas internas. De 31/10 a 25/11: 49 criados, 21 concluíram, 21 com OAB. De 26/11 a 21/12: 56 criados, 33 concluíram, 13 com OAB e 20 sem. A tela da OAB passou a ter "Continuar sem importar agora", que segue sem buscar a OAB. O "40 cadastros concluídos" do hub conta visitas, não escritórios. Falta decidir com ele se o hub muda.
 - **Pauta de 23/12:** item 3.1 reescrito a pedido dele, com os sete escritórios zerados e as perguntas para a Mobiletec.
 - **Pedido (Guilherme, pelo celular):** atualizar o hub com as campanhas e o painel de marketing. Os reports novos da Isadora ele manda depois.
 - **Publicado (commit `3d9d9a0`):** Performance até 21/12, com R$ 8.009,12 e 157 contas a R$ 51,01; últimos 7 dias, 8 contas a R$ 46,57. Página de anúncios e m18 ajustados.
