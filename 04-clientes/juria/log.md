@@ -6,6 +6,13 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
+### 2026-12-22 · Hub com a Meta até 21/12, falta o painel de marketing
+- **Pedido (Guilherme, pelo celular):** atualizar o hub com as campanhas e o painel de marketing. Os reports novos da Isadora ele manda depois.
+- **Publicado (commit `3d9d9a0`):** Performance até 21/12, com R$ 8.009,12 e 157 contas a R$ 51,01; últimos 7 dias, 8 contas a R$ 46,57. Página de anúncios e m18 ajustados.
+- **Mudança na conta:** em 21/12, às 9h19 e 9h22, o conjunto dos estáticos e o INST-VID-02 foram pausados pelo usuário Gustavo Silva Campos. Só o INST-VID-03 segue no ar, a R$ 23 por dia. O histórico da API vem em UTC.
+- **Falta:** o painel de marketing pede senha, que só o Guilherme digita. Funil e visão geral seguem até 20/12.
+- **Pauta de 23/12:** números e verba atualizados em [[2026-12-23-mobiletec]]. A sugestão de verba para o recesso precisa da revisão dele.
+
 ### 2026-12-21 · Hub atualizado para a reunião de 22/12
 - **Pedido (Guilherme, 21/12):** hub com as métricas até 20/12, painel de marketing, reports novos da Isadora (o último registrado é o da semana de 07 a 13/12) e, no fim, revisar juntos a pauta de 22/12.
 - **Meta, publicado:** série até 20/12 e leitura do gestor (commit `f6f17fb`). Semana de 14 a 20/12: R$ 402,90 e 8 contas, a R$ 50,36, contra 16 contas a R$ 30,58 na anterior. De 14 a 16/12, 7 contas; de 17 a 20/12, 1 conta com R$ 188,40. Nenhum pedido de importação na semana.

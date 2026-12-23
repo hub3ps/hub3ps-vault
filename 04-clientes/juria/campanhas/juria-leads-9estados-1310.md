@@ -6,10 +6,10 @@ plataforma: meta
 id-campanha: "120249475110530208"
 status: ativa
 inicio: 2026-10-13
-verba-diaria: 46
+verba-diaria: 23
 evento-otimizacao: LEAD
 lp: https://www.juria.app.br
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 autor: claude
 origem: agencia_marketing, clients/juria/campanhas/9estados-lead-1310.md (anexado em 27/11/2026)
 ---
@@ -21,7 +21,7 @@ Nome no Meta: **JurIA - Leads - 9 Estados - Institucional - Lead**. A ficha comp
 Conferida na API em 04/11/2026.
 
 - **Objetivo:** Leads, otimizando conversão no site com o evento `LEAD` (conta criada, `form_submit_trial`, antes do onboarding) do Pixel `1009120801605718`
-- **Conjunto:** `120249475110560208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos - Lead, ativo, R$ 23/dia desde 17/12 (ABO)
+- **Conjunto:** `120249475110560208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Estáticos - Lead, **pausado em 21/12 às 9h19**, R$ 23/dia desde 17/12 (ABO)
 - **Conjunto:** `120250198540690208`, Ad Set-INST - Aberto - 9 Estados - 28-60 - Vídeos - Lead, criado em 02/12/2026 e ativado no mesmo dia com o OK do Guilherme, R$ 23/dia desde 17/12 (ABO). Cópia do conjunto de estáticos, sem os anúncios. Verba da campanha somada: R$ 46/dia, conferida na API em 21/12
 - **Público:** de 28 a 60 anos, aberto, sem Advantage+ Audience, em BA, DF, GO, MG, PR, RJ, RS, SC e SP
 - **Posicionamento:** manual, só Facebook e Instagram, só no celular
@@ -31,12 +31,13 @@ Conferida na API em 04/11/2026.
 ## Criativos no ar
 | ID | Anúncio | Desde |
 |---|---|---|
-| `120249475110570208` | INST-B-01_inst_sistemas_v2 | 13/10/2026 |
+| `120249475110570208` | INST-B-01_inst_sistemas_v2, **pausado em 21/12** | 13/10/2026 |
 | `120249475110540208` | INST-B-02_inst_mudanca_v1, **pausado** (conferido na API em 02/12) | 13/10/2026 |
-| `120250198549370208` | INST-VID-02-Vídeo-Categoria-Música, conjunto de vídeos (em análise na Meta ao ativar) | 02/12/2026 |
+| `120250198549370208` | INST-VID-02-Vídeo-Categoria-Música, conjunto de vídeos, **pausado em 21/12** | 02/12/2026 |
 | `120250198550940208` | INST-VID-03-Vídeo-Categoria-Locução, conjunto de vídeos | 02/12/2026 |
 
 ## Histórico de otimizações
+- 2026-12-21 · 9h19 e 9h22 · pausados o conjunto dos estáticos, o INST-B-01 e o INST-VID-02 (usuário Gustavo Silva Campos) · só o INST-VID-03 segue no ar, a R$ 23/dia · motivo não registrado
 - 2026-10-13 · publicada a R$ 37/dia · teste do evento `LEAD` contra o `ViewRegister`
 - TODO · verba alterada para R$ 57/dia, segundo a ficha do repo em 28/10
 - TODO · verba alterada para R$ 42/dia, conforme a API em 04/11. Registrar quando e por quê

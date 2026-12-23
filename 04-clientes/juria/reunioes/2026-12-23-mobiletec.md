@@ -9,7 +9,7 @@ autor: claude
 ---
 # Reunião 2026-12-23 · Mobiletec
 
-Documento interno, não vai para o hub. Dados até 20/12: Meta, painel de marketing, histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
+Documento interno, não vai para o hub. Dados da Meta até 21/12; do painel de marketing até 20/12; histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
 
 ## Objetivo
 Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repetir isso em escala. Sair com:
@@ -31,7 +31,7 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 ### 1. Resultado do período (5 min)
 - **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três têm processos no sistema e voltaram a usar na semana passada.
 - **Cadastro:** com o onboarding novo, 64% de quem chega à tela da OAB passa dela. Antes eram 44%.
-- **Anúncios:** 155 contas criadas a R$ 51,45 desde o início, dentro da meta de R$ 100. A última semana foi fraca: 8 contas a R$ 50,36, contra 16 a R$ 30,58.
+- **Anúncios:** 157 contas criadas a R$ 51,01 desde o início, dentro da meta de R$ 100. A semana de 14 a 20/12 foi fraca: 8 contas a R$ 50,36, contra 16 a R$ 30,58. Na segunda, 21/12, vieram mais 2.
 
 ### 2. O que deu certo em dezembro (10 min)
 
@@ -100,7 +100,7 @@ Os dois partem do que já trouxe assinatura.
 **Na fila, para depois do recesso:** campanha de pesquisa no Google. O ChatGPT trouxe só 11 visitas, e por ele vieram a primeira assinatura e 3 das 12 importações. Quem procura uma solução chega mais pronto.
 
 ### 5. Anúncios no recesso e aprovações (10 min)
-- A verba está em R$ 46 por dia desde 17/12. Antes eram R$ 64. **Nossa sugestão:** manter durante o recesso e subir depois da importação corrigida.
+- A verba está em R$ 23 por dia desde 21/12, só com o vídeo com locução: o estático e o vídeo com música foram pausados. Eram R$ 46 desde 17/12 e R$ 64 antes. **A rever pelo Guilherme:** a sugestão anterior era manter R$ 46 durante o recesso e subir depois da importação corrigida.
 - Quatro anúncios novos: `juria.hub3ps.com/anuncios`
 - Três posts do Instagram: `juria.hub3ps.com/instagram`
 - **Já ajustados com a revisão da Isadora de 21/12.** O anúncio dos prazos com a Jú foi aprovado sem ajustes.
