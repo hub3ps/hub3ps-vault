@@ -24,13 +24,13 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 | 10:30 | 1. Resultado do período | Todos com o mesmo retrato |
 | 10:35 | 2. O que deu certo em dezembro | Concordar no que vamos repetir |
 | 10:45 | 3. O que precisa ser feito | Responsável e data de cada item |
-| 11:05 | 4. Próximos testes | Aprovar ou ajustar os dois |
+| 11:05 | 4. Próximo teste e qualidade dos leads | Aprovar o teste e escolher um caminho para a OAB |
 | 11:15 | 5. Anúncios no recesso e aprovações | Verba, 4 anúncios e 3 posts |
 | 11:25 | 6. Fechamento | Prazos e próxima reunião |
 
 ### 1. Resultado do período (5 min)
 - **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três têm processos no sistema. O escritório do Ceará e o que veio direto pelo site usam quase todo dia; a advogada que veio da Meta não entra desde 15/12.
-- **Cadastro:** com o onboarding novo, 64% de quem chega à tela da OAB passa dela. Antes eram 44%.
+- **Cadastro:** 33 escritórios concluíram desde 26/11, contra 21 nos 26 dias anteriores. Mas 20 dos 33 pularam a OAB. Os 13 que informaram são os que importam e assinam.
 - **Anúncios:** 157 contas criadas a R$ 51,01 desde o início, dentro da meta de R$ 100. A semana de 14 a 20/12 foi fraca: 8 contas a R$ 50,36, contra 16 a R$ 30,58. Na segunda, 21/12, vieram mais 2.
 
 ### 2. O que deu certo em dezembro (10 min)
@@ -87,23 +87,31 @@ Não são testes. São correções no caminho que já funciona.
 - O pedido de importação já chega à Meta e bate com as importações. Falta o número de processos, que mostra qual anúncio traz escritório com carteira.
 - Mobiletec envia pelo servidor, Hub3Ps cria a conversão.
 
-### 4. Próximos testes (10 min)
-Os dois partem do que já trouxe assinatura.
+### 4. Próximo teste e qualidade dos leads (10 min)
+**A rever pelo Guilherme antes da reunião.** Um teste por vez, partindo do que já trouxe assinatura: apresentação para quem é advogado de verdade.
 
-**Teste 1 · Oferecer a apresentação já na primeira mensagem, para quem informou a OAB**
-- **O que muda:** a primeira mensagem da Isadora traz dois horários para uma apresentação de 15 minutos com os processos da pessoa na tela.
-- **O que esperamos:** mais gente na apresentação, que é onde a venda acontece.
-- **Como medir:** apresentações por lead com OAB. Hoje, 2 de 13.
-- **Por onde começar:** 11 escritórios que importaram e ainda não tiveram apresentação, os zerados depois da correção. E o advogado que pediu para testar no recesso.
-- **Quem:** Isadora. A Hub3Ps escreve as mensagens.
+**Proposta principal · Convidar para a apresentação já na primeira mensagem, só para lead qualificado**
+- **Lead qualificado:** a busca encontrou a OAB, e o nome dela bate com o do cadastro. O painel já mostra "OAB encontrada" em cada visita, então não depende de desenvolvimento.
+- **O que muda:** a mensagem traz dois horários para uma apresentação de 15 minutos com os processos da pessoa na tela. Hoje ela oferece ajuda "por aqui ou numa chamada rápida".
+- **Quem não informou a OAB:** recebe a pergunta da abordagem 2B, se já acompanha processos com a OAB. Só vai para a apresentação se responder que advoga.
+- **Como medir:** apresentações feitas sobre leads com OAB. Hoje, 2 de 13.
+- **Por onde começar:** os 11 escritórios que importaram e ainda não tiveram apresentação. Os zerados, só depois que a Mobiletec conferir a conta.
+- **Quando:** com esses 11, já. Com os cadastros novos, depois da leitura do teste atual das mensagens, em 30/12.
+- **Textos sugeridos:** [[04-clientes/juria/whatsapp/proposta-convite-apresentacao]].
+- **Quem:** Isadora envia, Hub3Ps escreve.
 
-**Teste 2 · Pedir o WhatsApp antes da tela da OAB**
-- **O que muda:** o WhatsApp sai da última tela e vai para antes da OAB.
-- **O que esperamos:** contato com quem hoje some. Desde 26/11, 21 escritórios pararam na OAB sem deixar número, para 32 que deixaram.
-- **Como medir:** escritórios com WhatsApp sobre escritórios criados, hoje 32 de 55. E conferir se a passagem da tela não cai.
-- **Quem:** Mobiletec.
+**Para pensar juntos · Como trazer mais lead com OAB de verdade**
+- **O que aconteceu:** antes de 26/11, todos informavam a OAB, mas qualquer número passava. Agora dá para pular a tela, e 20 de 33 pularam. O botão era para pular só a importação, e estava na nossa proposta.
+- **Já descartado por questões técnicas:** aceitar só OAB encontrada (conversado na reunião de 24/11). Não propor de novo.
+- **Caminhos:**
+  1. **Perguntar na tela da OAB:** "Sou advogado", "Trabalho num escritório" ou "Ainda não tenho OAB". Separa sem forçar número falso. **Nossa sugestão.**
+  2. **Voltar a pedir a OAB de todos** e deixar pular só a importação. Risco: o número falso volta.
+  3. **Enviar "OAB encontrada" como evento.** Mostra qual anúncio traz advogado de verdade.
+- **O que precisa sair:** um caminho só, com data. Entra depois do teste das apresentações.
 
-**Na fila, para depois do recesso:** campanha de pesquisa no Google. O ChatGPT trouxe só 11 visitas, e por ele vieram a primeira assinatura e 3 das 12 importações. Quem procura uma solução chega mais pronto.
+**Na fila, para depois do recesso:**
+- **WhatsApp antes da tela da OAB:** desde 26/11, 21 escritórios pararam na OAB sem deixar número. Saiu dos testes de agora porque traz mais contato, e não contato mais qualificado.
+- **Google:** campanha de pesquisa no Google. O ChatGPT trouxe só 11 visitas, e por ele vieram a primeira assinatura e 3 das 12 importações. Quem procura uma solução chega mais pronto.
 
 ### 5. Anúncios no recesso e aprovações (10 min)
 - A verba está em R$ 23 por dia desde 21/12, só com o vídeo com locução: o estático e o vídeo com música foram pausados. Eram R$ 46 desde 17/12 e R$ 64 antes. **A rever pelo Guilherme:** a sugestão anterior era manter R$ 46 durante o recesso e subir depois da importação corrigida.
@@ -136,8 +144,8 @@ Preencher com a gravação, na mesma ordem da pauta.
 | 3.1 Importação com carteira zerada | | | | |
 | 3.2 E-mail "já importou?" | | | | |
 | 3.3 Importação na API de Conversões | | | | |
-| 4. Teste 1, apresentação na 1ª mensagem | | | | |
-| 4. Teste 2, WhatsApp antes da OAB | | | | |
+| 4. Teste: convite para apresentação, só lead com OAB | | | | |
+| 4. Caminho para a qualidade da OAB | | | | |
 | 5. Verba no recesso | | | | |
 | 5. Anúncios e posts | | | | |
 | 5. Dúvidas do produto (Jú e jurisprudência) | | | | |
