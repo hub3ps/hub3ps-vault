@@ -12,6 +12,15 @@ Formato:
 - **Decisões:** 
 - **Próximo passo:** 
 
+### 2026-12-23 · Grupo de 22/12, pela rotina
+- **O que:** a rotina WhatsApp diário registrou as mensagens de 22/12, 10h51 a 18h29. Sem áudio e sem imagem. Link de convite do Base44 omitido da fonte
+- **Resultado em:** `fontes/2026-12-23-whatsapp-grupo.md`
+- **Base44:** o Guilherme pediu o login (10h51), e o Lucas mandou um link de convite (18h29). A rotina não abriu o link
+- **Funil:** o Guilherme disse ao Lucas que o funil "já está quase todo pronto", "Com a IA nova" (17h46)
+- **Sem resposta no grupo:** saldo do cartão dos anúncios e vídeo antes do menu
+- **Decisões:** nenhuma no grupo
+- **Próximo passo:** o Guilherme aceitar o convite do Base44, para levar preços, memória e respostas aprendidas para a estrutura nova
+
 ### 2026-12-22 · Sistema preparado para o EasyPanel
 - **O que:** código no GitHub em repositório próprio e privado, `hub3ps/churrasco-da-elite`, ramificação `main`, separado do da Apex a pedido do Guilherme. Foi sem o histórico e sem os documentos da Apex. As três imagens foram montadas e testadas em modo de produção no computador, com o Supabase
 - **Decisões:** Guilherme mandou subir em 22/12. A lista de preços e pendências ele trata com o Lucas em reunião, sem mensagem antes

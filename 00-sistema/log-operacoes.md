@@ -7,6 +7,7 @@ Uma linha por sessão de trabalho, a mais recente no topo.
 
 Formato: `- AAAA-MM-DD · <slug ou agencia> · <tarefa> · <onde está o resultado>`
 
+- 2026-12-23 · churrascodaelite · WhatsApp diário: grupo de 22/12 registrado (Lucas mandou o convite do Base44, omitido da fonte; Guilherme disse que o funil com a IA nova está quase pronto); 1 tarefa nova, 2 atualizadas e cliente.md; marjorie sem mensagem nova; resumo enviado ao Guilherme · `04-clientes/churrascodaelite/fontes/2026-12-23-whatsapp-grupo.md`
 - 2026-12-22 · churrascodaelite · Projeto do Lucas criado no Supabase e hub3ps-ads-ops pausado, a pedido do Guilherme · `04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo.md`
 - 2026-12-22 · churrascodaelite · Primeira versão da IA com CRM sobre a base da Apex, só local e pronta para Supabase · `04-clientes/churrascodaelite/entregas/2026-12-22-plano-atendimento-novo.md`
 - 2026-12-22 · churrascodaelite · Perguntas do formulário novo, do Google e da IA comparadas, com proposta do que entra no site · `04-clientes/churrascodaelite/entregas/2026-12-22-perguntas-formularios-e-ia.md`

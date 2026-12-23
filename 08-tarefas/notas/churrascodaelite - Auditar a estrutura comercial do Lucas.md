@@ -25,3 +25,5 @@ O Guilherme vai: entender o fluxo, calcular o custo mensal das ferramentas, ver 
 22/12: custo atual estimado e plano da estrutura nova em [[2026-12-22-plano-atendimento-novo]], à espera da decisão do Guilherme.
 
 22/12: o Guilherme pediu ao Lucas o acesso ao Base44. Ordem combinada: 1) terminar a coleta do funil atual (Base44, e ainda Genspark e rotinas do Claude); 2) ver como adaptar a base da Apex; 3) custos. O plano fica guardado até lá.
+
+23/12: o Lucas mandou o convite do Base44 no grupo em 22/12, 18h29. Falta o Guilherme aceitar: [[churrascodaelite - Aceitar o convite do Base44]]. Seguem pendentes do Lucas o Genspark e as rotinas do Claude dele. Fonte: [[04-clientes/churrascodaelite/fontes/2026-12-23-whatsapp-grupo|2026-12-23-whatsapp-grupo]].
