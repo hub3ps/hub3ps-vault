@@ -6,11 +6,15 @@ autor: claude
 
 A entrada mais recente fica no topo, uma por sessão de trabalho.
 
-### 2026-12-22 · Hub com a Meta até 21/12, falta o painel de marketing
+### 2026-12-22 · Hub com a Meta e o painel de marketing até 21/12
 - **Pedido (Guilherme, pelo celular):** atualizar o hub com as campanhas e o painel de marketing. Os reports novos da Isadora ele manda depois.
 - **Publicado (commit `3d9d9a0`):** Performance até 21/12, com R$ 8.009,12 e 157 contas a R$ 51,01; últimos 7 dias, 8 contas a R$ 46,57. Página de anúncios e m18 ajustados.
 - **Mudança na conta:** em 21/12, às 9h19 e 9h22, o conjunto dos estáticos e o INST-VID-02 foram pausados pelo usuário Gustavo Silva Campos. Só o INST-VID-03 segue no ar, a R$ 23 por dia. O histórico da API vem em UTC.
-- **Falta:** o painel de marketing pede senha, que só o Guilherme digita. Funil e visão geral seguem até 20/12.
+- **Painel de marketing (22/12, só leitura, depois do login do Guilherme):** 209 escritórios, 3 pagantes e 1.464 processos no painel. No hub, sem as contas internas: 198 escritórios criados, 32 com processos. Funil e visão geral publicados até 21/12.
+- **Sem importação desde 10/12:** desde o onboarding novo, 12 de 56 escritórios importaram, e nenhum depois de 10/12. As 8 carteiras zeradas seguem zeradas.
+- **Assinantes:** Grace Kelly (a que veio da Meta) está como "esfriando" no painel, sem acesso desde 15/12. Os outros dois acessaram em 22/12.
+- **Reports da Isadora:** o Guilherme confirmou que o de 17/12 é o último. Já estavam em [[reports-isadora]].
+- **Exportações de 22/12 apagadas do Mac.** O menu do funil mudou: a planilha completa agora é "Tudo do período, sem filtros".
 - **Pauta de 23/12:** números e verba atualizados em [[2026-12-23-mobiletec]]. A sugestão de verba para o recesso precisa da revisão dele.
 
 ### 2026-12-21 · Hub atualizado para a reunião de 22/12

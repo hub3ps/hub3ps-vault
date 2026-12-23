@@ -9,7 +9,7 @@ autor: claude
 ---
 # Reunião 2026-12-23 · Mobiletec
 
-Documento interno, não vai para o hub. Dados da Meta até 21/12; do painel de marketing até 20/12; histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
+Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de marketing, histórico de e-mails e reports da Isadora até 17/12. Os gráficos estão em `juria.hub3ps.com`.
 
 ## Objetivo
 Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repetir isso em escala. Sair com:
@@ -29,7 +29,7 @@ Dezembro trouxe as três primeiras assinaturas do teste. A reunião é para repe
 | 11:25 | 6. Fechamento | Prazos e próxima reunião |
 
 ### 1. Resultado do período (5 min)
-- **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três têm processos no sistema e voltaram a usar na semana passada.
+- **Três assinaturas vindas do teste**, as primeiras. A terceira é a primeira que veio dos anúncios. As três têm processos no sistema. O escritório do Ceará e o que veio direto pelo site usam quase todo dia; a advogada que veio da Meta não entra desde 15/12.
 - **Cadastro:** com o onboarding novo, 64% de quem chega à tela da OAB passa dela. Antes eram 44%.
 - **Anúncios:** 157 contas criadas a R$ 51,01 desde o início, dentro da meta de R$ 100. A semana de 14 a 20/12 foi fraca: 8 contas a R$ 50,36, contra 16 a R$ 30,58. Na segunda, 21/12, vieram mais 2.
 
@@ -57,13 +57,14 @@ Não são testes. São correções no caminho que já funciona.
 
 **3.1 Importação acima de 50 processos · o assunto principal**
 - Desde 26/11, 12 escritórios importaram e receberam o e-mail "Seus N processos já estão no JurIA". Só 5 aparecem com processos.
-- Com até 50 processos, a carteira aparece. Com mais de 50, ficou zerada. Contando um de 25/11, foram 11 casos: três carteiras surgiram entre 14 e 21/12, com 202, 139 e 70 processos, e **oito seguem com zero**.
+- Com até 50 processos, a carteira aparece. Com mais de 50, ficou zerada. Contando um de 25/11, foram 11 casos: três carteiras surgiram entre 14 e 21/12, com 202, 139 e 70 processos, e **oito seguem com zero**, conferido em 22/12.
+- **Ninguém mais importou depois de 10/12.**
 - O teste tem limite de 50 processos. Nossa hipótese é que a importação maior não entra. Falta confirmar.
 - **Efeito na venda:** quem tem mais processos entra, encontra o sistema vazio e recebe um "já importou seus processos?".
 - **Perguntas:** o limite barra a importação inteira? O que mudou entre 14 e 21/12? Dá para liberar os oito e reabrir o teste deles?
 - **Nossa sugestão:** no teste, a carteira entra inteira, e o limite vale na hora de assinar.
 
-| Cadastro | Processos no aviso | No painel em 21/12 |
+| Cadastro | Processos no aviso | No painel em 22/12 |
 |---|---|---|
 | 25/11 | 100 | 0 |
 | 26/11 | 100 | 0 |
