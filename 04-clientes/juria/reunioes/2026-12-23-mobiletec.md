@@ -4,7 +4,7 @@ cliente: juria
 data: 2026-12-23
 hora: "10:30 às 11:30"
 participantes: [Guilherme, Mobiletec]
-status: pauta em revisão, v4
+status: pauta em revisão, v5
 autor: claude
 ---
 # Reunião 2026-12-23 · Mobiletec
@@ -60,14 +60,14 @@ Documento interno, não vai para o hub. Dados até 21/12: Meta, painel de market
 Sem a OAB, ninguém importou nem assinou. Por isso ela vem antes de aumentar as importações.
 
 **Nossa proposta, as duas partes juntas:**
-1. **Tirar a opção de pular a OAB,** mesmo que a tela aceite qualquer número. O botão era para pular só a importação.
-2. **Enviar "OAB encontrada" à Meta,** para saber qual anúncio traz advogado e qual traz curioso.
+1. **Tirar a opção de pular a OAB,** mesmo que a tela aceite qualquer número. O botão era para pular só a importação, e quem não quer importar agora continua podendo pular essa parte.
+2. **Enviar "OAB encontrada" à Meta,** para saber qual anúncio traz advogado e qual traz curioso. Assim dá para levar a verba para o anúncio que traz advogado.
 
-**Para discutir:**
+**Riscos que a gente aceita:**
 - Os cadastros concluídos podem cair, porque parte de quem pulava pode desistir antes de deixar o WhatsApp.
-- A OAB encontrada pode ser de outro advogado, e a Isadora já viu um caso. Dá para comparar o nome da OAB com o do cadastro antes de enviar?
+- A OAB encontrada pode ser de outro advogado, e a Isadora já viu um caso. Se der, comparar o nome da OAB com o do cadastro antes de enviar.
 
-**Definir:** se aprovam, quem faz e a data.
+**Definir:** a aprovação e a data.
 
 *Interno: aceitar só OAB encontrada já foi descartado por questões técnicas. Não propor de novo.*
 
@@ -88,7 +88,7 @@ Sem a OAB, ninguém importou nem assinou. Por isso ela vem antes de aumentar as 
 | Descobrir a causa das carteiras zeradas, corrigir e liberar os escritórios | Mobiletec |
 | Tirar quem já importou dos e-mails "Já importou seus processos?" e "Posso importar seus processos com você?" | Mobiletec |
 | Enviar à Meta a importação concluída, com o número de processos | Mobiletec envia, Hub3Ps cria a conversão |
-| Aprovar os 4 anúncios (`juria.hub3ps.com/anuncios`) e os 3 posts (`juria.hub3ps.com/instagram`) | Isadora |
+| Aprovar os 3 posts do Instagram (`juria.hub3ps.com/instagram`). Os 4 anúncios já estão aprovados | Isadora |
 | Responder as perguntas enviadas pelo WhatsApp | Isadora e Mobiletec |
 
 ### 6. Fechamento (5 min)
@@ -96,7 +96,6 @@ Sem a OAB, ninguém importou nem assinou. Por isso ela vem antes de aumentar as 
 - Marcar a próxima reunião.
 
 ### Se sobrar tempo
-- Como está a gravação com o profissional.
 - Erro na tela do escritório separado por motivo, pedido desde outubro.
 - Limite de 100 clientes do Plus.
 
@@ -154,7 +153,7 @@ Preencher com a gravação, na mesma ordem da pauta.
 | 5. Carteiras zeradas | | | | |
 | 5. E-mails para quem já importou | | | | |
 | 5. Importação enviada à Meta | | | | |
-| 5. Anúncios e posts | | | | |
+| 5. Posts do Instagram | | | | |
 
 **Ficou de fora ou para a próxima:**
 

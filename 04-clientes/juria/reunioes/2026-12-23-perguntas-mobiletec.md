@@ -21,14 +21,15 @@ autor: claude
 > 6. Teve alguma apresentação depois do dia 17/12?
 > 7. Você usa o WhatsApp Business no celular ou o número está ligado a algum sistema?
 > 8. Quem pulou a OAB no cadastro informa ela por onde depois?
+> 9. Nos 7 dias do teste, o lead também recebe os seus e-mails. Você consegue pausar esses e-mails para quem estiver recebendo as mensagens no WhatsApp?
 >
 > *Sistema, para conferir os anúncios e o site*
-> 9. O alerta de prazos da Jú chega sozinho ou o advogado precisa programar?
-> 10. A Jú avisa ou responde sobre publicações e intimações?
-> 11. A pesquisa de jurisprudência fica vinculada ao processo ou só salva em Julgados salvos?
-> 12. O resumo da publicação por IA gasta créditos?
-> 13. A Jú entende áudio?
-> 14. Ela ainda é ativada em Configurações > Integrações?
+> 10. O alerta de prazos da Jú chega sozinho ou o advogado precisa programar?
+> 11. A Jú avisa ou responde sobre publicações e intimações?
+> 12. A pesquisa de jurisprudência fica vinculada ao processo ou só salva em Julgados salvos?
+> 13. O resumo da publicação por IA gasta créditos?
+> 14. A Jú entende áudio?
+> 15. Ela ainda é ativada em Configurações > Integrações?
 
 ## Para o time técnico
 
